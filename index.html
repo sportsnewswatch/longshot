@@ -102,7 +102,7 @@ footer{padding:1.5rem 0;color:var(--muted);font-family:"Archivo",Arial,sans-seri
       <div class="grid" id="grid"></div>
     </section>
     <section id="watch" aria-labelledby="wt" hidden>
-      <h2 id="wt" class="sans" style="margin:1rem 0 .75rem;font-size:1.1rem">Watch Video Highlights and more</h2>
+      <h2 id="wt" class="sans" style="margin:1rem 0 .75rem;font-size:1.1rem">Watch</h2>
       <div class="grid" id="vgrid"></div>
     </section>
     <section id="about" class="about" aria-labelledby="ab">
@@ -117,4 +117,48 @@ footer{padding:1.5rem 0;color:var(--muted);font-family:"Archivo",Arial,sans-seri
 
 <script>
 (function(){
-  var items=[],vids=[],cur='all',btns=document.
+  var items=[],vids=[],cur='all',btns=document.querySelectorAll('.filters button'),grid=document.getElementById('grid');
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+  function meta(it){var d=new Date(it.published);return it.source+(isNaN(d)?'':' · '+d.toLocaleDateString(undefined,{month:'short',day:'numeric'}))}
+  function renderVideos(){
+    var sec=document.getElementById('watch'),g=document.getElementById('vgrid');g.textContent='';
+    var list=vids.filter(function(v){return cur==='all'||v.sport===cur});
+    sec.hidden=!list.length;
+    list.forEach(function(v){
+      var c=el('article','vcard'),b=el('button','vthumb');b.type='button';b.setAttribute('aria-label','Play: '+v.title);
+      var im=document.createElement('img');im.src='https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg';im.alt='';im.loading='lazy';
+      b.appendChild(im);b.appendChild(el('span','vplay','\u25B6'));
+      b.addEventListener('click',function(){var f=document.createElement('iframe');
+        f.src='https://www.youtube-nocookie.com/embed/'+v.id+'?autoplay=1';f.title=v.title;
+        f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.replaceWith(f)});
+      c.appendChild(b);c.appendChild(el('span','sport',v.sport));c.appendChild(el('h3','',v.title));
+      var a=el('a','vlink','Watch on YouTube');a.href='https://www.youtube.com/watch?v='+v.id;a.rel='noopener';
+      c.appendChild(a);c.appendChild(el('div','by',v.channel));g.appendChild(c);
+    });
+  }
+  function render(){renderVideos();
+    var list=items.filter(function(i){return cur==='all'||i.sport===cur}),f=list[0];
+    grid.textContent='';
+    if(!f){document.getElementById('l-tag').textContent='News';document.getElementById('l-link').textContent='No headlines yet. Check back soon.';document.getElementById('l-sum').textContent='';document.getElementById('l-by').textContent='';return}
+    document.getElementById('l-tag').textContent=f.sport;
+    var a=document.getElementById('l-link');a.textContent=f.title;a.href=f.link;
+    document.getElementById('l-sum').textContent=f.summary;
+    document.getElementById('l-by').textContent=meta(f);
+    list.slice(1).forEach(function(it){
+      var c=el('article','card');c.appendChild(el('span','sport',it.sport));
+      var h=el('h3'),l=el('a','',it.title);l.href=it.link;l.rel='noopener';h.appendChild(l);c.appendChild(h);
+      c.appendChild(el('p','',it.summary));c.appendChild(el('div','by',meta(it)));grid.appendChild(c);
+    });
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    cur=b.getAttribute('data-f');render();
+  })});
+  fetch('news.json').then(function(r){return r.json()}).then(function(d){
+    items=d.items||[];vids=d.videos||[];render();
+    if(d.updated){document.getElementById('upd').textContent=' Updated '+new Date(d.updated).toLocaleString(undefined,{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+'.'}
+  }).catch(function(){render()});
+})();
+</script>
+</body>
+</html>
