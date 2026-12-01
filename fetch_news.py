@@ -6,11 +6,14 @@ from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone
 
 FEEDS = {
-    "NBA": [("ESPN", "https://www.espn.com/espn/rss/nba/news")],
+    "NBA": [("CBS Sports", "https://www.cbssports.com/rss/headlines/nba/"),
+            ("The Athletic", "https://www.nytimes.com/athletic/rss/nba/")],
     "Soccer": [("BBC Sport", "https://feeds.bbci.co.uk/sport/football/rss.xml"),
-               ("ESPN", "https://www.espn.com/espn/rss/soccer/news")],
-    "NFL": [("ESPN", "https://www.espn.com/espn/rss/nfl/news")],
-    "College Football": [("ESPN", "https://www.espn.com/espn/rss/ncf/news")],
+               ("CBS Sports", "https://www.cbssports.com/rss/headlines/soccer/")],
+    "NFL": [("CBS Sports", "https://www.cbssports.com/rss/headlines/nfl/"),
+            ("The Athletic", "https://www.nytimes.com/athletic/rss/nfl/")],
+    "College Football": [("CBS Sports", "https://www.cbssports.com/rss/headlines/college-football/"),
+                         ("The Athletic", "https://www.nytimes.com/athletic/rss/college-football/")],
 }
 PER_SPORT = 8
 
@@ -41,8 +44,14 @@ for sport, sources in FEEDS.items():
                                   "published": d.isoformat(), "_d": d})
         except Exception as e:
             print(f"Skipped {name} ({sport}): {e}")
+            continue
     found.sort(key=lambda x: x["_d"], reverse=True)
-    items += found[:PER_SPORT]
+    seen, unique = set(), []
+    for f in found:
+        key = f["title"].lower()
+        if key not in seen and f["link"] not in seen:
+            seen.add(key); seen.add(f["link"]); unique.append(f)
+    items += unique[:PER_SPORT]
 
 items.sort(key=lambda x: x["_d"], reverse=True)
 for i in items:
