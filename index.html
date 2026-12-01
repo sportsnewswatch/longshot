@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Longshot: Sports news and blog</title>
+<title>Sports News Watch: NBA, soccer, NFL and college football headlines</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
@@ -27,7 +27,7 @@ a{color:inherit}
 h1,h2,h3,.sans{font-family:"Archivo","Helvetica Neue",Arial,sans-serif}
 
 header.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem 0;border-bottom:3px solid var(--ink)}
-.logo{font-family:"Archivo",Arial,sans-serif;font-weight:900;font-stretch:125%;font-size:1.6rem;letter-spacing:-.02em;text-decoration:none}
+.logo{font-family:"Archivo",Arial,sans-serif;font-weight:900;font-stretch:112%;font-size:clamp(1.15rem,4.5vw,1.55rem);white-space:nowrap;letter-spacing:-.02em;text-decoration:none}
 .logo span{color:var(--accent)}
 .top nav{display:flex;gap:1.25rem;font-family:"Archivo",Arial,sans-serif;font-weight:600;font-size:.95rem}
 .top nav a{text-decoration:none;color:var(--muted)}
@@ -73,13 +73,14 @@ footer{padding:1.5rem 0;color:var(--muted);font-family:"Archivo",Arial,sans-seri
 }
 @media (max-width:34rem){.grid{grid-template-columns:1fr}}
 .lead{grid-template-columns:1fr}.card h3 a{text-decoration:none}.card h3 a:hover{text-decoration:underline}
+.about{border-top:3px solid var(--ink);padding:1.5rem 0 3rem;max-width:42rem}.about h2{font-size:1.3rem;margin:0 0 .5rem}.about p{margin:0}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="top">
-    <a class="logo" href="#top">Long<span>shot</span></a>
-    <nav aria-label="Main"><a href="#stories">Stories</a></nav>
+    <a class="logo" href="#top">Sports News <span>Watch</span></a>
+    <nav aria-label="Main"><a href="#stories">Stories</a><a href="#about">About</a></nav>
   </header>
 
   <main id="top">
@@ -99,11 +100,15 @@ footer{padding:1.5rem 0;color:var(--muted);font-family:"Archivo",Arial,sans-seri
       </div>
       <div class="grid" id="grid"></div>
     </section>
+    <section id="about" class="about" aria-labelledby="ab">
+      <h2 id="ab" class="sans">About Sports News Watch</h2>
+      <p>Sports News Watch collects the latest headlines on the NBA, soccer, the NFL and college football in one place. Every headline links to the original publisher, so you can read the full story at its source. The page refreshes itself every few hours.</p>
+    </section>
   </main>
 </div>
 
 
-<div class="wrap"><footer>© 2026 Longshot. Headlines link to their original publishers.<span id="upd"></span></footer></div>
+<div class="wrap"><footer>© 2026 Sports News Watch. Headlines link to their original publishers.<span id="upd"></span></footer></div>
 
 <script>
 (function(){
