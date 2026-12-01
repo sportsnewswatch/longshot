@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Longshot: Sports news and blog</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef1f5;--surface:#ffffff;--ink:#12182b;--muted:#566079;--line:#cfd6e2;
+  --accent:#2447f5;--on-accent:#ffffff;--hi:#ffd23f;--on-hi:#12182b;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0e1322;--surface:#171e33;--ink:#eaeefb;--muted:#9aa5c4;--line:#2b3556;--accent:#6f89ff;--on-accent:#0e1322;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0e1322;--surface:#171e33;--ink:#eaeefb;--muted:#9aa5c4;--line:#2b3556;--accent:#6f89ff;--on-accent:#0e1322;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Serif 4",Georgia,serif;font-size:1.0625rem;line-height:1.6}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3,.sans{font-family:"Archivo","Helvetica Neue",Arial,sans-serif}
+
+header.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem 0;border-bottom:3px solid var(--ink)}
+.logo{font-family:"Archivo",Arial,sans-serif;font-weight:900;font-stretch:125%;font-size:1.6rem;letter-spacing:-.02em;text-decoration:none}
+.logo span{color:var(--accent)}
+.top nav{display:flex;gap:1.25rem;font-family:"Archivo",Arial,sans-serif;font-weight:600;font-size:.95rem}
+.top nav a{text-decoration:none;color:var(--muted)}
+.top nav a:hover{color:var(--ink)}
+
+.lead{display:grid;grid-template-columns:1.5fr 1fr;gap:2rem;padding:2.5rem 0 2rem;border-bottom:1px solid var(--line)}
+.lead h1{font-weight:900;font-stretch:112%;font-size:clamp(2.2rem,6vw,4.4rem);line-height:.98;letter-spacing:-.03em;margin:.6rem 0 1rem}
+.lead p{font-size:1.2rem;max-width:34rem;margin:0 0 1rem}
+.tag{display:inline-block;font-family:"Archivo",Arial,sans-serif;font-weight:700;font-size:.85rem;background:var(--hi);color:var(--on-hi);padding:.15rem .6rem;border-radius:999px}
+.by{font-family:"Archivo",Arial,sans-serif;font-size:.9rem;color:var(--muted)}
+
+.score{background:var(--ink);color:var(--bg);border-radius:.4rem;padding:1.25rem;align-self:start}
+.score h2{margin:0 0 .75rem;font-size:1rem;font-weight:700;color:var(--hi)}
+.score ol{list-style:none;margin:0;padding:0}
+.score li{display:grid;grid-template-columns:1fr auto;gap:.5rem;padding:.65rem 0;border-top:1px solid rgba(255,255,255,.18);font-family:"Archivo",Arial,sans-serif;font-weight:600}
+.score li small{grid-column:1/-1;font-weight:500;opacity:.7;font-size:.8rem}
+.score b{font-weight:900;font-stretch:112%;font-variant-numeric:tabular-nums}
+
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;padding:1.5rem 0 1rem}
+.filters button{font:600 .95rem "Archivo",Arial,sans-serif;padding:.45rem 1rem;border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;padding-bottom:3rem}
+.card{border-top:3px solid var(--ink);padding-top:.9rem}
+.card[hidden]{display:none}
+.card h3{font-size:1.35rem;line-height:1.15;font-weight:800;letter-spacing:-.015em;margin:.5rem 0}
+.card p{margin:0 0 .6rem;color:var(--muted);font-size:1rem}
+.card .sport{font-family:"Archivo",Arial,sans-serif;font-weight:700;font-size:.9rem;color:var(--accent)}
+
+.sign{background:var(--accent);color:var(--on-accent);padding:2.5rem 0}
+.sign h2{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:900;margin:0 0 .4rem;letter-spacing:-.02em}
+.sign p{margin:0 0 1.2rem;max-width:34rem}
+.sign .row{display:flex;gap:.6rem;flex-wrap:wrap}
+.sign input{flex:1 1 14rem;font:inherit;padding:.7rem 1rem;border:0;border-radius:.3rem;background:var(--surface);color:var(--ink)}
+.sign button{font:700 1rem "Archivo",Arial,sans-serif;padding:.7rem 1.4rem;border:0;border-radius:.3rem;background:var(--ink);color:var(--bg);cursor:pointer}
+#msg{margin-top:.8rem;font-family:"Archivo",Arial,sans-serif;font-weight:600;min-height:1.5em}
+footer{padding:1.5rem 0;color:var(--muted);font-family:"Archivo",Arial,sans-serif;font-size:.85rem}
+
+@media (max-width:52rem){
+  .lead{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr 1fr}
+  .top nav{display:none}
+}
+@media (max-width:34rem){.grid{grid-template-columns:1fr}}
+.lead{grid-template-columns:1fr}.card h3 a{text-decoration:none}.card h3 a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="#top">Long<span>shot</span></a>
+    <nav aria-label="Main"><a href="#stories">Stories</a></nav>
+  </header>
+
+  <main id="top">
+    <section class="lead" aria-labelledby="lead-title"><article>
+        <span class="tag" id="l-tag">Loading</span>
+        <h1 id="lead-title"><a id="l-link" href="#" rel="noopener" style="text-decoration:none">Loading the latest headlines…</a></h1>
+        <p id="l-sum"></p><div class="by" id="l-by"></div></article></section>
+
+    <section id="stories" aria-labelledby="st">
+      <h2 id="st" class="sans" style="margin:1.75rem 0 0;font-size:1.1rem">Latest stories</h2>
+      <div class="filters" role="group" aria-label="Filter by sport">
+        <button type="button" data-f="all" aria-pressed="true">All</button>
+        <button type="button" data-f="NBA" aria-pressed="false">NBA</button>
+        <button type="button" data-f="Soccer" aria-pressed="false">Soccer</button>
+        <button type="button" data-f="NFL" aria-pressed="false">NFL</button>
+        <button type="button" data-f="College Football" aria-pressed="false">College Football</button>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+  </main>
+</div>
+
+
+<div class="wrap"><footer>© 2026 Longshot. Headlines link to their original publishers.<span id="upd"></span></footer></div>
+
+<script>
+(function(){
+  var items=[],cur='all',btns=document.querySelectorAll('.filters button'),grid=document.getElementById('grid');
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+  function meta(it){var d=new Date(it.published);return it.source+(isNaN(d)?'':' · '+d.toLocaleDateString(undefined,{month:'short',day:'numeric'}))}
+  function render(){
+    var list=items.filter(function(i){return cur==='all'||i.sport===cur}),f=list[0];
+    grid.textContent='';
+    if(!f){document.getElementById('l-tag').textContent='News';document.getElementById('l-link').textContent='No headlines yet. Check back soon.';document.getElementById('l-sum').textContent='';document.getElementById('l-by').textContent='';return}
+    document.getElementById('l-tag').textContent=f.sport;
+    var a=document.getElementById('l-link');a.textContent=f.title;a.href=f.link;
+    document.getElementById('l-sum').textContent=f.summary;
+    document.getElementById('l-by').textContent=meta(f);
+    list.slice(1).forEach(function(it){
+      var c=el('article','card');c.appendChild(el('span','sport',it.sport));
+      var h=el('h3'),l=el('a','',it.title);l.href=it.link;l.rel='noopener';h.appendChild(l);c.appendChild(h);
+      c.appendChild(el('p','',it.summary));c.appendChild(el('div','by',meta(it)));grid.appendChild(c);
+    });
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    cur=b.getAttribute('data-f');render();
+  })});
+  fetch('news.json').then(function(r){return r.json()}).then(function(d){
+    items=d.items||[];render();
+    if(d.updated){document.getElementById('upd').textContent=' Updated '+new Date(d.updated).toLocaleString(undefined,{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+'.'}
+  }).catch(function(){render()});
+})();
+</script>
+</body>
+</html>
