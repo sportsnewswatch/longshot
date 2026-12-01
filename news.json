@@ -1,13 +1,109 @@
 {
- "updated": "2026-12-01T04:14:42.044958+00:00",
+ "updated": "2026-12-01T08:16:53.164804+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "Celtic seek SFA answers over lack of penalty - gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjzx9n3v2enwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Celtic seek answers over controversial decision as Rangers players attract interest.",
+   "published": "2026-12-01T07:28:00+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "'I have team-mates whose families are on the front line'",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Injured Ukraine striker Nicola Kozlova tells BBC Sport what reaching the Women's World Cup for the first team would mean to her country.",
+   "published": "2026-12-01T07:20:44+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "College Football Playoff rankings predictions: Will Alabama fall out of the bracket?",
+   "link": "https://www.nytimes.com/athletic/7826197/2026/12/01/college-football-rankings-bracket-prediction-alabama/",
+   "source": "The Athletic",
+   "summary": "How our model predicts the College Football Playoff selection committee will treat Alabama, Iowa in the penultimate rankings and more.",
+   "published": "2026-12-01T07:00:59+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "After yet more VAR controversy - is a challenge system the answer?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "After yet more VAR controversy, the EFL Trophy might be about to offer a solution - manager challenges. Could it be the answer?",
+   "published": "2026-12-01T06:47:55+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cke893pq901no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "published": "2026-12-01T06:15:39+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "JJ Redick says opponents use 'football rules' against Luka Dončić: 'Gotta get used to it'",
+   "link": "https://www.nytimes.com/athletic/7827009/2026/12/01/jj-redick-luka-doncic-football-rules-lakers-fouls-nba/",
+   "source": "The Athletic",
+   "summary": "Dončić shot 11.1 free throws per game over his first 12 appearances this season, but that's since dipped to 6.4.",
+   "published": "2026-12-01T05:14:56+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "2027 NFL Draft order: Full list of first-round picks, team needs after Week 12",
+   "link": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-team-needs-after-week-12/",
+   "source": "CBS Sports",
+   "summary": "Tennessee leads a three-way race with the Chargers and Dolphins for the No. 1 overall pick, while the Jets control three selections in the top 12",
+   "published": "2026-12-01T04:39:13+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL playoff picture, Week 12: 49ers sweep Super Bowl champs to stay ahead of Bears in NFC",
+   "link": "https://www.nytimes.com/athletic/7817228/2026/11/30/nfl-playoff-picture-week-12-49ers-bears-update/",
+   "source": "The Athletic",
+   "summary": "Will any team catch the Bills or the 49ers in the races for the No. 1 seeds? Can the surging Rams hang on to their playoff spot?",
+   "published": "2026-12-01T04:34:05+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Can Wales shock Grainger in World Cup play-off?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crz6qn97ydjdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "A reunion with former boss Gemma Grainger is an interesting subplot in Wales' Women's World Cup play-off final against Norway.",
+   "published": "2026-12-01T04:29:25+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL Week 12 grades: Buccaneers fail in NFC South showdown, 49ers earn high marks for stunning comeback",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-12-grades-giants-colts-bengals-saints/",
+   "source": "CBS Sports",
+   "summary": "John Harbaugh orchestrated a comeback win, but it wasn't pretty for the Giants",
+   "published": "2026-12-01T04:27:55+00:00"
+  },
   {
    "sport": "NFL",
    "title": "2026 NFL playoff picture, standings: Bills, 49ers reach 10 wins; Panthers have firm grip on NFC South",
    "link": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-bills-49ers-10-wins-rams-patriots-wild-card/",
    "source": "CBS Sports",
    "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
-   "published": "2026-12-01T03:59:12+00:00"
+   "published": "2026-12-01T04:18:55+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Chuba Hubbard, Panthers take command of NFC South; Bucs fall flat in must-win game",
+   "link": "https://www.nytimes.com/athletic/7826895/2026/11/30/panthers-buccaneers-nfl-mnf-week-12-score-takeaways/",
+   "source": "The Athletic",
+   "summary": "Hubbard runs over Tampa Bay for a career-high 198 yards and three TDs as Carolina moves three games clear of the rest of the division.",
+   "published": "2026-12-01T04:18:41+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "How Trail Blazers parlayed Damian Lillard, Jrue Holiday into becoming surprise contender in West",
+   "link": "https://www.cbssports.com/nba/news/trail-blazers-damian-lillard-jrue-holiday-western-conference-contender/",
+   "source": "CBS Sports",
+   "summary": "Portland has turned into one of the NBA's all-time recycle jobs",
+   "published": "2026-12-01T04:16:07+00:00"
   },
   {
    "sport": "NFL",
@@ -98,52 +194,12 @@
    "published": "2026-12-01T00:15:15+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "Use FanDuel promo code to get $250 bonus bets for Buccaneers vs. Panthers, NFL Week 12 Monday Night Football",
-   "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-250-bonus-bets-for-buccaneers-vs-panthers-nfl-week-12-monday-night-football/",
-   "source": "CBS Sports",
-   "summary": "Sign up to wager on Monday Night Football games with the latest FanDuel promo code to get your bonus bets",
-   "published": "2026-12-01T00:07:42+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Panthers vs. Buccaneers, NFL Monday Night Football",
-   "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-panthers-vs-buccaneers-nfl-monday-night-football/",
-   "source": "CBS Sports",
-   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Monday's games",
-   "published": "2026-12-01T00:05:21+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Panthers vs. Buccaneers odds: Monday Night Football first touchdown scorer picks, predictions for NFL Week 12",
-   "link": "https://www.cbssports.com/prediction/news/panthers-vs-buccaneers-odds-monday-night-football-first-touchdown-scorer-picks-predictions-for-nfl-week-12/",
-   "source": "CBS Sports",
-   "summary": "Here are our top picks for first touchdown prediction markets on Panthers vs. Buccaneers in NFL Week 11 on Monday Night Football",
-   "published": "2026-11-30T23:48:51+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Panthers vs. Buccaneers on Monday Night Football",
-   "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-panthers-vs-buccaneers-monday-night-football/",
-   "source": "CBS Sports",
-   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on the Panthers vs. Bucs MNF matchup in NFL Week 12",
-   "published": "2026-11-30T23:44:00+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "Inside the week Deion Sanders' future at Colorado was in doubt",
    "link": "https://www.cbssports.com/college-football/news/why-deion-sanders-returning-colorado-football-2027/",
    "source": "CBS Sports",
    "summary": "Days before Colorado announced Sanders would return, coaches were telling players they weren't sure he'd be back. A win over UCF, a $25.5 million buyout and a fading shot at…",
    "published": "2026-11-30T23:28:42+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Texas A&M hiring former Florida State head coach Mike Norvell as new offensive coordinator",
-   "link": "https://www.nytimes.com/athletic/7826114/2026/11/30/mike-norvell-texas-am-offensive-coordinator/",
-   "source": "The Athletic",
-   "summary": "Additional staff changes are likely to come, and the Aggies are also expected to be active in the transfer market, especially at QB.",
-   "published": "2026-11-30T23:01:37+00:00"
   },
   {
    "sport": "NBA",
@@ -187,14 +243,6 @@
   },
   {
    "sport": "NBA",
-   "title": "How Trail Blazers parlayed Damian Lillard, Jrue Holiday into becoming surprise contender in West",
-   "link": "https://www.cbssports.com/nba/news/trail-blazers-damian-lillard-jrue-holiday-western-conference-contender/",
-   "source": "CBS Sports",
-   "summary": "Portland has turned into one of the NBA's all-time recycle jobs",
-   "published": "2026-11-30T20:35:33+00:00"
-  },
-  {
-   "sport": "NBA",
    "title": "Today's top games to watch, best bets, odds: Panthers vs. Buccaneers on MNF, Pelicans vs. Kings and more",
    "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-panthers-vs-buccaneers-on-mnf-pelicans-vs-kings-and-more/",
    "source": "CBS Sports",
@@ -208,112 +256,64 @@
    "source": "The Athletic",
    "summary": "The Pacers have struggled without their star, going just 4-12 in the 16 games he missed this season.",
    "published": "2026-11-30T20:09:20+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Miami Heat to host 2028 NBA All-Star Weekend, first time since 1990",
-   "link": "https://www.cbssports.com/nba/news/nba-all-star-weekend-2028-miami-heat/",
-   "source": "CBS Sports",
-   "summary": "This will mark just the second time Miami has hosted the annual event in franchise history",
-   "published": "2026-11-30T20:08:04+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Nicholson denies Desmond has 'undue influence' at Celtic",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ckjwj9zwd4d5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Celtic chief executive Michael Nicholson refutes claims that principal shareholder Dermot Desmond has \"undue influence\" on the day-to-day running of the club and claims comments…",
-   "published": "2026-11-30T20:06:34+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Footy Fix: USWNT advance to semifinals to face Jamaica in Concacaf W Championship",
-   "link": "https://www.cbssports.com/soccer/news/footy-fix-uswnt-advance-to-semifinals-to-face-jamaica-in-concacaf-w-championship/",
-   "source": "CBS Sports",
-   "summary": "Elsewhere on the Golazo Starting XI newsletter, Premier League midweek action kicks off with Coventry City vs. Ipswich Town",
-   "published": "2026-11-30T19:55:52+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Mauricio Pochettino's spiraling Manchester United will need help to avoid relegation from Premier League",
-   "link": "https://www.cbssports.com/soccer/news/mauricio-pochettinos-spiraling-manchester-united-need-help-avoid-relegation-premier-league/",
-   "source": "CBS Sports",
-   "summary": "The arrival of Mauricio Pochettino hasn't changed Manchester United's outlook. Could the unthinkable really happen?",
-   "published": "2026-11-30T19:29:35+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "BBC Women's Football Weekly",
-   "link": "https://www.bbc.co.uk/sounds/play/p0pqplqd?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Ben Haines, Fran Kirby, Lisa Evans & Nia Jones preview a big week of World Cup play-offs!",
-   "published": "2026-11-30T19:14:00+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Millwall release Baker-Boaitey after social media posts",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c64gnp3nxlpeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Millwall terminate the contract of forward Benicio Baker-Boaitey after social media posts critical of senior figures at the club.",
-   "published": "2026-11-30T19:00:59+00:00"
   }
  ],
  "videos": [
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "esiHKlt13Fg",
-   "title": "CELTICS at MAVERICKS | FULL GAME HIGHLIGHTS | November 30, 2026",
-   "published": "2026-12-01T03:51:56+00:00"
+   "id": "HUg3uxNP3k8",
+   "title": "NBA's Nightly Recap | November 30, 2026",
+   "published": "2026-12-01T07:36:45+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "9ENvOG2qOng",
-   "title": "SPURS at BUCKS | FULL GAME HIGHLIGHTS | November 30, 2026",
-   "published": "2026-12-01T03:29:06+00:00"
+   "id": "IIYcICUTJ6g",
+   "title": "NBA's Top 10 Plays of the Night | November 30, 2026",
+   "published": "2026-12-01T07:22:07+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "Y_uMwhjrAw0",
-   "title": "Shai Gilgeous-Alexander Took OVER with 31 PTS in Thunder’s 20-Point Comeback | November 30, 2026",
-   "published": "2026-12-01T03:26:23+00:00"
+   "id": "H5jl7P9MOz4",
+   "title": "Luka Dončić Surprises Young Fan with the ULTIMATE Birthday Gift ❤️",
+   "published": "2026-12-01T06:05:46+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "eTZyU0ErSjI",
-   "title": "LAKERS at ROCKETS | FULL GAME HIGHLIGHTS | November 30, 2026",
-   "published": "2026-12-01T03:20:33+00:00"
+   "id": "62pxrkvwH-I",
+   "title": "PELICANS at KINGS | FULL GAME HIGHLIGHTS | November 30, 2026",
+   "published": "2026-12-01T05:54:53+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "RGxnS4e5fpI",
-   "title": "add it to the gunner teach tape 📼",
-   "published": "2026-12-01T04:00:52+00:00"
+   "id": "QRbUqnTPvBU",
+   "title": "Top 15 Plays of Week 12! | 2026 NFL Season",
+   "published": "2026-12-01T05:05:12+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "2dD5JAKQvFY",
-   "title": "Lots of smiles from Bryce Young after that play 😃",
-   "published": "2026-12-01T04:00:03+00:00"
+   "id": "ahNjax6SuFc",
+   "title": "Every Team's Best Play of Week 12 | 2026 NFL Season",
+   "published": "2026-12-01T05:04:34+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "k3nA3UlF47w",
-   "title": "nice play rook 😌",
-   "published": "2026-12-01T03:58:42+00:00"
+   "id": "Ez4snkFZvAs",
+   "title": "Every Touchdown of Week 12 | 2026 NFL Season",
+   "published": "2026-12-01T05:04:11+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "HG1nkLzs9k4",
-   "title": "Bucky Irving 69-yards to the house on the first play of the second half 😳",
-   "published": "2026-12-01T03:56:28+00:00"
+   "id": "XswluuiNrvI",
+   "title": "Top 5 Plays of Week 12!",
+   "published": "2026-12-01T04:33:10+00:00"
   },
   {
    "sport": "Soccer",
@@ -346,6 +346,13 @@
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
+   "id": "u6D08ApajdA",
+   "title": "RIVALRY WEEK 🔥 BEST PLAYS & MOMENTS from Week 13 of the 2026-27 season | ESPN College Football",
+   "published": "2026-12-01T05:41:21+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
    "id": "BqEEaj8eLzU",
    "title": "From wideout to flight training ⚡✈️ (📍@WearetheAirForce)",
    "published": "2026-12-01T02:30:10+00:00"
@@ -363,13 +370,6 @@
    "id": "ySw7l5fg3I4",
    "title": "What happened with Trev Alberts at Michigan?",
    "published": "2026-12-01T01:51:25+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "cmRbppyRDWY",
-   "title": "Football's role when going pro isn't the end goal | Duty Bound",
-   "published": "2026-12-01T01:30:24+00:00"
   }
  ]
 }
