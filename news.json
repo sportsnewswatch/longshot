@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-01T11:14:48.187763+00:00",
+ "updated": "2026-12-01T13:58:08.809156+00:00",
  "items": [
+  {
+   "sport": "NFL",
+   "title": "Broncos players, coaches mourn the loss of DL coach Jamar Cain",
+   "link": "https://www.cbssports.com/nfl/news/broncos-players-coaches-mourn-loss-dl-coach-jamar-cain/",
+   "source": "CBS Sports",
+   "summary": "Denver announced the death of Cain on Monday, saying he died unexpectedly at 46-years-old",
+   "published": "2026-12-01T13:35:12+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Projected 2027 NFL Draft order: Will Jeremiah Smith be headed to Chargers or Titans?",
+   "link": "https://www.nytimes.com/athletic/7826621/2026/12/01/projected-2027-nfl-draft-order-jeremiah-smith/",
+   "source": "The Athletic",
+   "summary": "It's a three-team race for the No. 1 pick, but will the team that lands there opt to take with a QB over the current Heisman favorite?",
+   "published": "2026-12-01T13:30:07+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Littler would pick Man Utd staying up over third world title",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/cwp9dk587v43o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Luke Littler says he would prefer Manchester United avoiding Premier League relegation to winning a third world darts title in a row.",
+   "published": "2026-12-01T13:21:28+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Early predictions for top 2027 NFL free agents: Potential landing spots for Puka Nacua, George Pickens, more",
+   "link": "https://www.cbssports.com/nfl/news/early-predictions-top-2027-nfl-free-agents-landing-spots-puka-nacua-george-pickens/",
+   "source": "CBS Sports",
+   "summary": "Where these standouts land will define the free agency cycle",
+   "published": "2026-12-01T12:48:25+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "6 lessons learned in NFL Week 12: Underrated rookie to keep eye on, plus messy AFC playoff hunt",
+   "link": "https://www.cbssports.com/nfl/news/6-lessons-learned-nfl-week-12-malachi-fields-giants-afc-playoff-hunt/",
+   "source": "CBS Sports",
+   "summary": "The Giants finding a mid-round gem who looks like a big-time contributor for their offense is among the many things we learned in Week 12",
+   "published": "2026-12-01T12:47:20+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Worry meter for AFC contenders hitting midseason slumps: Broncos, Jaguars have big concerns",
+   "link": "https://www.cbssports.com/nfl/news/worry-meter-for-afc-contenders-hitting-midseason-slumps-broncos-jaguars/",
+   "source": "CBS Sports",
+   "summary": "The Bills have put some distance between themselves and the rest of the pack",
+   "published": "2026-12-01T12:45:23+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Amen Thompson, Houston's unconventional star, got it done vs. Lakers: 'Phenomenal for us'",
+   "link": "https://www.nytimes.com/athletic/7827177/2026/12/01/amen-thompson-rockets-lakers-alperen-sengun-nba/",
+   "source": "The Athletic",
+   "summary": "Thompson's dominance is becoming more undeniable than ever. And the scary part is there’s still more room to improve.",
+   "published": "2026-12-01T12:00:25+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "What are the rules on red-card suspensions?",
+   "link": "https://www.bbc.co.uk/sport/articles/c64gnpek0ljdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "For players receiving red cards in football, the nature of their offence determines how long the suspension they serve will be",
+   "published": "2026-12-01T11:56:02+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Entire world needs VAR explanation - Maresca",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c63eg0jq2x24o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Manchester City manager Enzo Maresca says the \"entire world\" needs an explanation about the descisions made during his side's 2-2 draw with Arsenal.",
+   "published": "2026-12-01T11:39:46+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Mark Daigneault's college roommate is a viral UConn football superfan: 'He's one of one'",
+   "link": "https://www.nytimes.com/athletic/7826948/2026/12/01/mark-daigneault-uconn-superfan-roommate/",
+   "source": "The Athletic",
+   "summary": "\"He's pretty well adjusted for someone who is still painting himself at football games,\" Daigneault said.",
+   "published": "2026-12-01T11:30:13+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "The NFL’s weirdest division, plus MLB’s final gambit",
+   "link": "https://www.nytimes.com/athletic/7825488/2026/12/01/panthers-buccaneers-mlb-lockout-the-pulse/",
+   "source": "The Athletic",
+   "summary": "Welcome to The Pulse, The Athletic's daily newsletter.",
+   "published": "2026-12-01T11:19:05+00:00"
+  },
   {
    "sport": "College Football",
    "title": "College football fandom is all about hating your rival, not cheering for your conference",
@@ -74,14 +162,6 @@
    "published": "2026-12-01T10:34:56+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "NFL QB stock report, Week 13: Is Browns QB Shedeur Sanders ready for his now-or-never moment?",
-   "link": "https://www.nytimes.com/athletic/7825620/2026/12/01/nfl-qb-rankings-stock-browns-shedeur-sanders/",
-   "source": "The Athletic",
-   "summary": "Not only does Sanders have a chance to lead the Browns to the playoffs, but he can also solidify his standing in Cleveland's future.",
-   "published": "2026-12-01T10:31:34+00:00"
-  },
-  {
    "sport": "Soccer",
    "title": "What next for Arsenal after Slegers' departure?",
    "link": "https://www.bbc.co.uk/sport/football/articles/cxvg27glmqmdo?at_medium=RSS&at_campaign=rss",
@@ -98,28 +178,12 @@
    "published": "2026-12-01T10:30:22+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "NFL Week 13 power rankings: 49ers, Bills, Bears on top, but questions remain for everyone",
-   "link": "https://www.nytimes.com/athletic/7825374/2026/12/01/nfl-power-rankings-week-13-49ers-bills-bears-questions/",
-   "source": "The Athletic",
-   "summary": "This week sees the NFL's elite continuing to separate themselves from the pack as we ask an important question about each of the 32 teams.",
-   "published": "2026-12-01T10:30:11+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "Why Deion Sanders is back at Colorado after a season on the brink",
    "link": "https://www.nytimes.com/athletic/7826524/2026/12/01/deion-sanders-colorado-football-returns/",
    "source": "The Athletic",
    "summary": "Instead of paying Sanders' $25 million buyout, Colorado is giving the coach a fifth season with an eye on modifying how things are run.",
    "published": "2026-12-01T10:00:27+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Prisco's NFL Week 13 Power Rankings: Bills retain top spot, but 49ers a very close second",
-   "link": "https://www.cbssports.com/nfl/news/priscos-nfl-week-13-power-rankings-bills-retain-top-spot-49ers-second/",
-   "source": "CBS Sports",
-   "summary": "Pete Prisco shares his Week 13 Power Rankings for the 2026 NFL season, including the Packers falling three spots",
-   "published": "2026-12-01T09:55:17+00:00"
   },
   {
    "sport": "College Football",
@@ -162,30 +226,6 @@
    "published": "2026-12-01T09:15:56+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Play or play-off? Conflicting priorities in Ward household",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqwy01wg5gkjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Republic of Ireland manager Carla Ward speaks of her daughter's dilemma and her hopes that her side can focus on themselves in the two legs of their World Cup play-off against…",
-   "published": "2026-12-01T08:59:01+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Podcast: Celtic's civil war and Swede dreams for Scotland",
-   "link": "https://www.bbc.co.uk/sounds/play/p0pqrbg2?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Celtic's AGM showdown, Scotland's Swedish test and the Pars' promotion push.",
-   "published": "2026-12-01T08:00:00+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "'I have team-mates whose families are on the front line'",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Injured Ukraine striker Nicola Kozlova tells BBC Sport what reaching the Women's World Cup for the first team would mean to her country.",
-   "published": "2026-12-01T07:20:44+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "College Football Playoff rankings predictions: Will Alabama fall out of the bracket?",
    "link": "https://www.nytimes.com/athletic/7826197/2026/12/01/college-football-rankings-bracket-prediction-alabama/",
@@ -202,30 +242,6 @@
    "published": "2026-12-01T05:14:56+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "2027 NFL Draft order: Full list of first-round picks, team needs after Week 12",
-   "link": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-team-needs-after-week-12/",
-   "source": "CBS Sports",
-   "summary": "Tennessee leads a three-way race with the Chargers and Dolphins for the No. 1 overall pick, while the Jets control three selections in the top 12",
-   "published": "2026-12-01T04:39:13+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL playoff picture, Week 12: 49ers sweep Super Bowl champs to stay ahead of Bears in NFC",
-   "link": "https://www.nytimes.com/athletic/7817228/2026/11/30/nfl-playoff-picture-week-12-49ers-bears-update/",
-   "source": "The Athletic",
-   "summary": "Will any team catch the Bills or the 49ers in the races for the No. 1 seeds? Can the surging Rams hang on to their playoff spot?",
-   "published": "2026-12-01T04:34:05+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL Week 12 grades: Buccaneers fail in NFC South showdown, 49ers earn high marks for stunning comeback",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-12-grades-giants-colts-bengals-saints/",
-   "source": "CBS Sports",
-   "summary": "John Harbaugh orchestrated a comeback win, but it wasn't pretty for the Giants",
-   "published": "2026-12-01T04:27:55+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "How Trail Blazers parlayed Damian Lillard, Jrue Holiday into becoming surprise contender in West",
    "link": "https://www.cbssports.com/nba/news/trail-blazers-damian-lillard-jrue-holiday-western-conference-contender/",
@@ -240,22 +256,6 @@
    "source": "The Athletic",
    "summary": "Ngata played 13 NFL seasons, made five All-Pro teams and won Super Bowl XLVII with the Baltimore Ravens.",
    "published": "2026-12-01T03:15:05+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "U.S. clinches spot in 2027 FIBA World Cup, Erik Spoelstra gives thanks",
-   "link": "https://www.nytimes.com/athletic/7826805/2026/11/30/united-states-fiba-world-cup-columbia/",
-   "source": "The Athletic",
-   "summary": "Americans earn a berth in tournament despite not having any current NBA players, setting the stage for the stars next summer.",
-   "published": "2026-12-01T02:56:30+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Fan who shoved Luka Dončić won't face further discipline from Spurs, NBA",
-   "link": "https://www.nytimes.com/athletic/7826699/2026/11/30/luka-doncic-fan-shove-no-discipline-spurs/",
-   "source": "The Athletic",
-   "summary": "Dončić, according to a source, reached out to the fan and communicated to the NBA and the Spurs that no further discipline should occur.",
-   "published": "2026-12-01T02:10:46+00:00"
   }
  ],
  "videos": [
@@ -290,6 +290,13 @@
   {
    "sport": "NFL",
    "channel": "NFL",
+   "id": "21sFh9Pdk9A",
+   "title": "Top Plays of November! | 2026 NFL Season",
+   "published": "2026-12-01T13:00:38+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
    "id": "QRbUqnTPvBU",
    "title": "Top 15 Plays of Week 12! | 2026 NFL Season",
    "published": "2026-12-01T05:05:12+00:00"
@@ -307,13 +314,6 @@
    "id": "Ez4snkFZvAs",
    "title": "Every Touchdown of Week 12 | 2026 NFL Season",
    "published": "2026-12-01T05:04:11+00:00"
-  },
-  {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "XswluuiNrvI",
-   "title": "Top 5 Plays of Week 12!",
-   "published": "2026-12-01T04:33:10+00:00"
   },
   {
    "sport": "Soccer",
@@ -346,6 +346,20 @@
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
+   "id": "w5ifl1ujifA",
+   "title": "What will the final CFP bracket look like? 👀",
+   "published": "2026-12-01T13:00:17+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "Y7F2BY6g7ck",
+   "title": "CFP Selection Day: What to Watch For | College GameDay Podcast",
+   "published": "2026-12-01T12:00:03+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
    "id": "u6D08ApajdA",
    "title": "RIVALRY WEEK 🔥 BEST PLAYS & MOMENTS from Week 13 of the 2026-27 season | ESPN College Football",
    "published": "2026-12-01T05:41:21+00:00"
@@ -356,20 +370,6 @@
    "id": "BqEEaj8eLzU",
    "title": "From wideout to flight training ⚡✈️ (📍@WearetheAirForce)",
    "published": "2026-12-01T02:30:10+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "78tZkQL05w8",
-   "title": "Legend from Alabama SOUNDS OFF on Kalen DeBoer & the Tide after Iron Bowl | Paul Finebaum Show",
-   "published": "2026-12-01T02:01:43+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "ySw7l5fg3I4",
-   "title": "What happened with Trev Alberts at Michigan?",
-   "published": "2026-12-01T01:51:25+00:00"
   }
  ]
 }
