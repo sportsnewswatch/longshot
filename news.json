@@ -1,13 +1,245 @@
 {
- "updated": "2026-12-01T16:49:49.079603+00:00",
+ "updated": "2026-12-01T19:50:48.211797+00:00",
  "items": [
   {
+   "sport": "NBA",
+   "title": "Knicks players decided to skip White House visit on group text thread before season: Sources",
+   "link": "https://www.nytimes.com/athletic/7828659/2026/12/01/knicks-white-house-visit-group-text-trump-dolan/",
+   "source": "The Athletic",
+   "summary": "Knicks players made decision to skip White House visit before the start of training camp.",
+   "published": "2026-12-01T19:43:54+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
+   "published": "2026-12-01T19:34:05+00:00"
+  },
+  {
    "sport": "College Football",
-   "title": "Ron Rivera hired as next Cal coach: Bears GM, Ex-NFL coach will fill role vacated by Tosh Lupoi firing",
+   "title": "Bob Chesney signs 6-year extension with UCLA: Source",
+   "link": "https://www.nytimes.com/athletic/7828640/2026/12/01/bob-chesney-ucla-football-contract/",
+   "source": "The Athletic",
+   "summary": "Chesney’s Bruins are 10-2 in his first season and are heading to the Big Ten championship.",
+   "published": "2026-12-01T19:31:06+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL coaches hot seat rankings: Is Mike McCarthy's job really safe? Are Cowboys looking for new HC?",
+   "link": "https://www.cbssports.com/nfl/news/nfl-coaches-hot-seat-rankings-mike-mccarthys-steelers-cowboys/",
+   "source": "CBS Sports",
+   "summary": "McCarthy is one of several coaches who are under the microscope",
+   "published": "2026-12-01T19:26:59+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Tyler Shough injury update: Saints QB reportedly out indefinitely, Spencer Rattler to start",
+   "link": "https://www.cbssports.com/nfl/news/tyler-shough-injury-update-saints-qb-spencer-rattler/",
+   "source": "CBS Sports",
+   "summary": "Shough sustained a significant AC joint injury in his throwing shoulder, leaving Rattler to take over for the 3-8 Saints",
+   "published": "2026-12-01T19:21:43+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Bowl projection intel: Behind the curtain on the CFP domino effect and the scramble to fill all 47 games",
+   "link": "https://www.cbssports.com/college-football/news/bowl-projection-intel-cfp-47-games/",
+   "source": "CBS Sports",
+   "summary": "As CFP bubble teams like Alabama, Iowa and Indiana await their fate, bowl games are making a ton of moves behind the scenes ahead of the last college football postseason as we…",
+   "published": "2026-12-01T19:21:09+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "NWSL coaching carousel: Arsenal opening newest battleground in NWSL's tug-of-war with European leagues",
+   "link": "https://www.cbssports.com/soccer/news/nwsl-coaching-carousel-arsenal-job-newest-battleground-tug-of-war-european-leagues/",
+   "source": "CBS Sports",
+   "summary": "The head coaching roles at the Washington Spirit, Gotham FC and Arsenal all became available in the span of a week, potentially kicking off a search that could see candidates in…",
+   "published": "2026-12-01T19:09:38+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Underwhelming and overpaid: Texas A&M, Michigan among biggest disappointments of 2026 college football season",
+   "link": "https://www.cbssports.com/college-football/news/college-football-most-disappointing-teams-2026-season/",
+   "source": "CBS Sports",
+   "summary": "These 10 teams would rather forget the 2026 season ever happened",
+   "published": "2026-12-01T19:08:21+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Let's catch up on the coaching carousel, plus the best Playoff bubble team",
+   "link": "https://www.nytimes.com/athletic/7828540/2026/12/01/college-football-coaching-carousel-until-saturday-3/",
+   "source": "The Athletic",
+   "summary": "Subscribe to Until Saturday, The Athletic's college football newsletter.",
+   "published": "2026-12-01T19:02:44+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Highlights: Northern Ireland beat Greece in friendly",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cm04wvn0n41po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Watch highlights as Northern Ireland beat Greece 4-1 in a friendly international at Inver Park.",
+   "published": "2026-12-01T18:56:56+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL flexes Chiefs-Bengals into 1 p.m. ET window in Week 14",
+   "link": "https://www.nytimes.com/athletic/7828412/2026/12/01/chiefs-bengals-flex-week-14/",
+   "source": "The Athletic",
+   "summary": "The NFL flexed Bengals-Chiefs into the 1 p.m. window due to a late-afternoon slate already filled with good matchups.",
+   "published": "2026-12-01T18:45:47+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Maryland targets Lance Taylor as next coach: Terps eyeing Western Michigan boss to replace Mike Locksley",
+   "link": "https://www.cbssports.com/college-football/news/maryland-hires-lance-taylor-terrapins-football-coach/",
+   "source": "CBS Sports",
+   "summary": "Taylor was the 2025 MAC Coach of the Year and takes over for Locksley, who was fired in October",
+   "published": "2026-12-01T18:44:45+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "New Michigan president evaluating Kyle Whittingham, football program after it 'fell short of expectations'",
+   "link": "https://www.cbssports.com/college-football/news/michigan-president-evaluating-kyle-whittingham-football-program-expectations/",
+   "source": "CBS Sports",
+   "summary": "New president C. Cybele Raver will 'move swiftly and deliberately' to determine the best path forward for the program, according to a statement from the university",
+   "published": "2026-12-01T18:35:14+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Maryland targeting Western Michigan's Lance Taylor to be head coach: Source",
+   "link": "https://www.nytimes.com/athletic/7811160/2026/12/01/maryland-lance-taylor-western-michigan-head-coach/",
+   "source": "The Athletic",
+   "summary": "Taylor went 28-23 in four seasons at Western Michigan and would replace Mike Locksley, who was fired by Maryland in October.",
+   "published": "2026-12-01T18:28:35+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL Week 14 schedule change: Chiefs-Bengals surprisingly flexed out of prime afternoon slot",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-14-schedule-change-chiefs-bengals-flex/",
+   "source": "CBS Sports",
+   "summary": "Patrick Mahomes and Joe Burrow will now face off at 1 p.m. ET as the NFL reshuffles a crowded Fox late-afternoon schedule in Week 14",
+   "published": "2026-12-01T18:26:27+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "LeBron James admits he 'wasn't ready' for 2011 NBA Finals: 'I was happy to be there'",
+   "link": "https://www.nytimes.com/athletic/7828275/2026/12/01/lebron-james-podcast-dirk-nowitzki-2011-nba-finals/",
+   "source": "The Athletic",
+   "summary": "James and Dirk Nowitzki sat down to relive the landmark 2011 NBA Finals, which James credits as a turning point in his career.",
+   "published": "2026-12-01T18:17:49+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Manager ins and outs - 2026-27",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "BBC Sport tracks all the manager ins and outs in the Premier League, Scottish Premiership, Women's Super League, English Football League and National League.",
+   "published": "2026-12-01T18:16:46+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Super Bowl odds: 49ers, Bills pulling away from chasing pack",
+   "link": "https://www.nytimes.com/athletic/7828347/2026/12/01/super-bowl-odds-bills-49ers/",
+   "source": "The Athletic",
+   "summary": "The San Francisco 49ers and Buffalo Bills are pulling away from the rest of the pack in the odds to win the Super Bowl.",
+   "published": "2026-12-01T18:15:33+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Former Man Utd coach Binnion named Blackpool boss",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "The 40-year-old, who also coached at Sheffield United's academy, replaces Ian Evatt who was sacked last month.",
+   "published": "2026-12-01T18:08:58+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Knicks vs Bulls, Syracuse vs Oklahoma on Tuesday",
+   "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-knicks-vs-bulls-syracuse-vs-oklahoma-tuesday/",
+   "source": "CBS Sports",
+   "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NBA, college basketball, NFL betting on Tuesday",
+   "published": "2026-12-01T17:57:05+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Knicks vs Bulls, Syracuse vs Oklahoma on Tuesday",
+   "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-knicks-vs-bulls-syracuse-vs-oklahoma-tuesday/",
+   "source": "CBS Sports",
+   "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NBA, college basketball, NFL betting on Tuesday",
+   "published": "2026-12-01T17:57:05+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Use DraftKings promo code to get $150 bonus bets for Knicks vs. Bulls, Duke vs. Florida, NBA betting Tuesday",
+   "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-knicks-vs-bulls-duke-vs-florida-nba-betting-tuesday/",
+   "source": "CBS Sports",
+   "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NBA, college basketball, NFL betting on Tuesday",
+   "published": "2026-12-01T17:52:41+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Use DraftKings promo code to get $150 bonus bets for Knicks vs. Bulls, Duke vs. Florida, NBA betting Tuesday",
+   "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-knicks-vs-bulls-duke-vs-florida-nba-betting-tuesday/",
+   "source": "CBS Sports",
+   "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NBA, college basketball, NFL betting on Tuesday",
+   "published": "2026-12-01T17:52:41+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Ron Rivera hired as next Cal coach: Bears GM, ex-NFL coach will fill role vacated by Tosh Lupoi firing",
    "link": "https://www.cbssports.com/college-football/news/ron-rivera-cal-coach-gm-tosh-lupoi-firing/",
    "source": "CBS Sports",
    "summary": "After the firing of Lupoi following just one season, the veteran coach will take on a new role with the Bears program",
-   "published": "2026-12-01T16:38:59+00:00"
+   "published": "2026-12-01T17:43:18+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Brendan Sorsby accepts Senior Bowl invite after sitting out 2026 season over gambling scandal",
+   "link": "https://www.nytimes.com/athletic/7828143/2026/12/01/brendan-sorsby-senior-bowl-gambling-controversy-texas-tech-cincinnati/",
+   "source": "The Athletic",
+   "summary": "Sorsby participated in Texas Tech's spring game, but he then took an \"indefinite leave of absence\" amid eligibility questions.",
+   "published": "2026-12-01T17:25:18+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "'Bellingham would never lie' - Mourinho defends red card",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw7v2men5pnyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Jose Mourinho says Jude Bellingham \"would never lie\" to him as Real Madrid hope to have his red card against Alaves overturned.",
+   "published": "2026-12-01T17:21:50+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Luka Dončić has gone ice cold, and now the Lakers say he's being officiated with 'football rules'",
+   "link": "https://www.cbssports.com/nba/news/luka-doncic-ice-cold-officiating-football-rules-lakers/",
+   "source": "CBS Sports",
+   "summary": "Dončić, in the first rough patch of his season, said he needs to get used to refs 'just letting us play'",
+   "published": "2026-12-01T17:20:20+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Chelsea fans 'entitled' to boo Fofana, says boss Alonso",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6gm3ny71ydxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Chelsea manager Xabi Alonso says their fans are \"entitled to those reactions\" after booing Wesley Fofana during Friday's loss at Nottingham Forest.",
+   "published": "2026-12-01T17:19:10+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "USWNT vs Jamaica preview: Concacaf W Championship semifinal will be strong test for American defenders",
+   "link": "https://www.cbssports.com/soccer/news/uswnt-vs-jamaica-preview-concacaf-w-championship-semifinal-will-be-strong-test-for-american-defenders/",
+   "source": "CBS Sports",
+   "summary": "Emma Hayes will need her back line to be on top form against Khadija \"Bunny\" Shaw and the Jamaican attack",
+   "published": "2026-12-01T17:14:33+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Timberwolves-Blazers, Texas-Louisville, NBA on Tuesday",
+   "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-timberwolves-blazers-texas-louisville-nba-tuesday/",
+   "source": "CBS Sports",
+   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Tuesday's games",
+   "published": "2026-12-01T17:03:01+00:00"
   },
   {
    "sport": "NBA",
@@ -18,252 +250,34 @@
    "published": "2026-12-01T16:38:22+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Man Utd director of football Wilcox leaves club",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c920xkmdz55no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Manchester United director of football Jason Wilcox leaves the club after two and a half years with the Premier League strugglers.",
-   "published": "2026-12-01T16:32:47+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Cal GM Ron Rivera, ex-NFL head coach, to replace Tosh Lupoi as Bears' coach",
-   "link": "https://www.nytimes.com/athletic/7823807/2026/12/01/ron-rivera-cal-football-head-coach-gm/",
-   "source": "The Athletic",
-   "summary": "Rivera has been Cal's GM for two seasons and has fired coaches both years.",
-   "published": "2026-12-01T16:29:03+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "2026 NFL playoff picture: Ranking NFC wild card contenders, from roaring Lions to sliding Seahawks",
-   "link": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-ranking-nfc-contenders-seahawks-rams-lions/",
-   "source": "CBS Sports",
-   "summary": "Which teams in the NFC wild card race are on pace to qualify for the postseason through the side door?",
-   "published": "2026-12-01T16:27:58+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Arsenal 'owed a lot' by VAR - Arteta",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cj1dvzpd63zlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Mikel Arteta has said that Arsenal are \"still owed a lot\" of decisions in their favour after backlash against the Viktor Gyokeres handball incident.",
-   "published": "2026-12-01T16:26:36+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Zion Williamson's consistency is a silver lining for struggling Pelicans",
    "link": "https://www.nytimes.com/athletic/7828046/2026/12/01/zion-williamson-pelicans-joe-dumars-impact/",
    "source": "The Athletic",
    "summary": "The 2019 No. 1 pick is starting to put his conditioning issues behind him, thanks in large part to Pelicans president Joe Dumars.",
    "published": "2026-12-01T16:19:41+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "College Football Playoff Rankings prediction: Alabama vs. Iowa debate at forefront of penultimate top 25",
-   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-rankings-prediction-top-25-week-14-2026-alabama-iowa/",
-   "source": "CBS Sports",
-   "summary": "The Crimson Tide are reeling from an Iron Bowl loss, but will the selection committee's love for their schedule keep them ahead of a surging Hawkeyes squad?",
-   "published": "2026-12-01T16:19:12+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "USWNT vs Jamaica preview: Concacaf W Championship semifinal will be strong test for American defenders",
-   "link": "https://www.cbssports.com/soccer/news/uswnt-vs-jamaica-preview-concacaf-w-championship-semifinal-will-be-strong-test-for-american-defenders/",
-   "source": "CBS Sports",
-   "summary": "Emma Hayes will need her back line to be on top form against Khadija \"Bunny\" Shaw and the Jamaican attack",
-   "published": "2026-12-01T16:15:40+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "2026 NBA betting promos: Get almost $4,000 in bonuses from top online betting apps, sportsbooks for Dec. 1",
-   "link": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-from-top-online-betting-apps-sportsbooks-dec-1/",
-   "source": "CBS Sports",
-   "summary": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-   "published": "2026-12-01T16:14:59+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Todd Bowles says Buccaneers not considering benching Baker Mayfield, changing play callers",
-   "link": "https://www.nytimes.com/athletic/7827850/2026/12/01/buccaneers-baker-mayfield-todd-bowles-bench/",
-   "source": "The Athletic",
-   "summary": "Bowles said Mayfield still gives Tampa Bay \"the best chance to win.\"",
-   "published": "2026-12-01T16:10:47+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Why will Arteta not be on touchline for Brentford v Arsenal?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cq808xl41kzgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Our Ask Me Anything team explain how manager touchline bans work.",
-   "published": "2026-12-01T16:09:22+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "NBA Rookie Rankings: Darius Acuff Jr. skyrockets to No. 1, AJ Dybantsa moves up",
-   "link": "https://www.cbssports.com/nba/news/nba-rookie-rankings-dec-1-darius-acuff-jr-yaxel-lendeborg-cameron-boozer-aj-dybantsa-darryn-peterson/",
-   "source": "CBS Sports",
-   "summary": "There is a new No. 1 in our NBA Rookie Rankings, while injuries and roster moves are hurting some other contenders",
-   "published": "2026-12-01T16:07:42+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL Week 13 picks, score predictions: Rams shock Chiefs on 'TNF,' Steelers finally lose at home",
-   "link": "https://www.cbssports.com/nfl/news/breech-nfl-week-13-picks-score-predictions-rams-chiefs-steelers/",
-   "source": "CBS Sports",
-   "summary": "Here's your weekly dose of John Breech's NFL picks",
-   "published": "2026-12-01T16:05:25+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Troy Aikman, Joe Buck aren’t at ESPN’s Super Bowl media day, but remain center of attention",
-   "link": "https://www.nytimes.com/athletic/7827752/2026/12/01/super-bowl-troy-aikman-joe-buck-espn/",
-   "source": "The Athletic",
-   "summary": "\"We are locked in to present the best Super Bowl ever,\" ESPN chairman Jimmy Pitaro said. \"And I don't say that boastfully or carelessly.\"",
-   "published": "2026-12-01T16:04:35+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Kenya part company with McCarthy seven months before Afcon",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmlydk9yq94wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Kenya part company with head coach Benni McCarthy just seven months before the start of the 2027 Africa Cup of Nations, which the East African nation will co-host.",
-   "published": "2026-12-01T16:01:05+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "6 lessons learned in NFL Week 12: Underrated rookie to keep eye on, plus messy AFC playoff hunt",
-   "link": "https://www.cbssports.com/nfl/news/6-lessons-learned-nfl-week-12-malachi-fields-giants-afc-playoff-hunt/",
-   "source": "CBS Sports",
-   "summary": "The Giants finding a mid-round gem who looks like a big-time contributor for their offense is among the many things we learned in Week 12",
-   "published": "2026-12-01T15:44:38+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Prisco's NFL Week 13 Power Rankings: Bills retain top spot, but 49ers a very close second",
-   "link": "https://www.cbssports.com/nfl/news/priscos-nfl-week-13-power-rankings-bills-retain-top-spot-49ers-second/",
-   "source": "CBS Sports",
-   "summary": "Pete Prisco shares his Week 13 Power Rankings for the 2026 NFL season, including the Packers falling three spots",
-   "published": "2026-12-01T15:34:38+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "SEC Power Rankings: Alabama stumbles at the finish line, puts CFP hopes in jeopardy",
-   "link": "https://www.cbssports.com/college-football/news/sec-power-rankings-alabama-stumbles-cfp-jeopardy/",
-   "source": "CBS Sports",
-   "summary": "The Crimson Tide stubbed their toe at the worst possible moment",
-   "published": "2026-12-01T15:32:08+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Will Stein gets extension, raise at Kentucky: Wildcats reward coach for 8-4 record in first season",
-   "link": "https://www.cbssports.com/college-football/news/will-stein-contract-extension-raise-kentucky-coach/",
-   "source": "CBS Sports",
-   "summary": "Stein gets a big pay bump and an additional year on his deal for a strong first season in Lexington",
-   "published": "2026-12-01T15:24:36+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Serie A hot takes: Luciano Spalletti doesn't have much time left at Juventus",
-   "link": "https://www.cbssports.com/soccer/news/serie-a-hot-takes-luciano-spalletti-doesnt-have-much-time-left-at-juventus/",
-   "source": "CBS Sports",
-   "summary": "Elsewhere, Fiorentina could also make a coaching change in the coming weeks",
-   "published": "2026-12-01T15:23:37+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "The Bounce: Even for Victor Wembanyama, this stretch is unreal",
-   "link": "https://www.nytimes.com/athletic/7827694/2026/12/01/victor-wembanyama-spurs-nba-stats-the-bounce/",
-   "source": "The Athletic",
-   "summary": "Zach Harper catches you up on the latest NBA news in our newsletter.",
-   "published": "2026-12-01T15:15:59+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
-   "link": "https://www.cbssports.com/betting/news/week-13-nfl-odds-picks-predictions-computer-model-backs-lions-and-commanders/",
-   "source": "CBS Sports",
-   "summary": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
-   "published": "2026-12-01T15:11:14+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Worry meter for AFC contenders hitting midseason slumps: Broncos, Jaguars have big concerns",
-   "link": "https://www.cbssports.com/nfl/news/worry-meter-for-afc-contenders-hitting-midseason-slumps-broncos-jaguars/",
-   "source": "CBS Sports",
-   "summary": "The Bills have put some distance between themselves and the rest of the pack",
-   "published": "2026-12-01T14:56:47+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Underwhelming and overpaid: Texas A&M, Michigan among biggest disappointments of 2026 college football season",
-   "link": "https://www.cbssports.com/college-football/news/college-football-most-disappointing-teams-2026-season/",
-   "source": "CBS Sports",
-   "summary": "These 10 teams would rather forget the 2026 season ever happened",
-   "published": "2026-12-01T14:10:58+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "What I'm hearing: Will Kings' Doug Christie be the next NBA coach to get fired?",
-   "link": "https://www.nytimes.com/athletic/7827359/2026/12/01/doug-christie-kings-hot-seat-nba-intel/",
-   "source": "The Athletic",
-   "summary": "Plus, Victor Wembanyama is making a strong MVP case, while Zion Williamson has shown off a new level of professionalism.",
-   "published": "2026-12-01T14:00:19+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Panthers deliver knockout blow to NFC South rival Buccaneers; grading first-year college football coaches",
-   "link": "https://www.cbssports.com/nfl/news/panthers-deliver-knockout-blow-to-nfc-south-rival-buccaneers-grading-first-year-college-football-coaches/",
-   "source": "CBS Sports",
-   "summary": "Plus, the Falcons signed Daniel Jones as their QB conundrum intensifies",
-   "published": "2026-12-01T13:56:19+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Panthers deliver knockout blow to NFC South rival Buccaneers; grading first-year college football coaches",
-   "link": "https://www.cbssports.com/nfl/news/panthers-deliver-knockout-blow-to-nfc-south-rival-buccaneers-grading-first-year-college-football-coaches/",
-   "source": "CBS Sports",
-   "summary": "Plus, the Falcons signed Daniel Jones as their QB conundrum intensifies",
-   "published": "2026-12-01T13:56:19+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Luka Dončić reportedly asked NBA not to punish fan who shoved him after flinging wristband",
-   "link": "https://www.cbssports.com/nba/news/luka-doncic-fan-wristband-punishment/",
-   "source": "CBS Sports",
-   "summary": "Dončić said he didn't want the fan to be banned 'because of one moment'",
-   "published": "2026-12-01T13:40:14+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Littler would pick Man Utd staying up over third world title",
-   "link": "https://www.bbc.co.uk/sport/darts/articles/cwp9dk587v43o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Luke Littler says he would prefer Manchester United avoiding Premier League relegation to winning a third world darts title in a row.",
-   "published": "2026-12-01T13:21:28+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Haloti Ngata, former Ravens star defensive tackle, dies at 42",
-   "link": "https://www.nytimes.com/athletic/7826556/2026/12/01/haloti-ngata-dies-ravens/",
-   "source": "The Athletic",
-   "summary": "Ngata played 13 NFL seasons, made five All-Pro teams and won Super Bowl XLVII with the Baltimore Ravens.",
-   "published": "2026-12-01T13:20:05+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "What are the rules on red-card suspensions?",
-   "link": "https://www.bbc.co.uk/sport/articles/c64gnpek0ljdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "For players receiving red cards in football, the nature of their offence determines how long the suspension they serve will be",
-   "published": "2026-12-01T11:56:02+00:00"
   }
  ],
  "videos": [
   {
    "sport": "NBA",
    "channel": "NBA",
+   "id": "Jn76F51CZv4",
+   "title": "How well Tyrese Haliburton know his career?",
+   "published": "2026-12-01T18:31:36+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "jlEy4FcUvY0",
+   "title": "Right in the shooters pocket 😮‍💨",
+   "published": "2026-12-01T17:37:45+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
    "id": "LypjlC4SBRw",
-   "title": "13 NBA Coaches Took Us Inside Their Practices 👀",
+   "title": "What NBA Practice REALLY Looks Like With 13 Different Coaches 👀",
    "published": "2026-12-01T16:00:01+00:00"
   },
   {
@@ -274,53 +288,46 @@
    "published": "2026-12-01T07:36:45+00:00"
   },
   {
-   "sport": "NBA",
-   "channel": "NBA",
-   "id": "IIYcICUTJ6g",
-   "title": "NBA's Top 10 Plays of the Night | November 30, 2026",
-   "published": "2026-12-01T07:22:07+00:00"
-  },
-  {
-   "sport": "NBA",
-   "channel": "NBA",
-   "id": "H5jl7P9MOz4",
-   "title": "Luka Dončić Surprises Young Fan with the ULTIMATE Birthday Gift ❤️",
-   "published": "2026-12-01T06:05:46+00:00"
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "8qNcY-Wn9_g",
+   "title": "“Was sooo soft” ok Kittle 😂",
+   "published": "2026-12-01T19:00:33+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "5mpmsZuSLEM",
-   "title": "NFL My Cause My Cleats | Part of Me | Trey McBride",
-   "published": "2026-12-01T16:02:31+00:00"
+   "id": "WRdZ9irLQNM",
+   "title": "GAME OF THE WEEK! Chicago Bears vs. Detroit Lions FULL GAME | NFL 2026 Season Week 12",
+   "published": "2026-12-01T18:00:31+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "tHBxTdCeTRY",
-   "title": "Epic TRICK Plays Nobody Saw Coming | NFL Reacts",
-   "published": "2026-12-01T16:00:19+00:00"
+   "id": "HZTlbQsmjz4",
+   "title": "you can't not love this play 😭",
+   "published": "2026-12-01T18:00:27+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "GBvrJj4F1YA",
-   "title": "did all he could on that run 🤣",
-   "published": "2026-12-01T16:00:08+00:00"
+   "id": "n37qcs9Mfd4",
+   "title": "Can @Sallyisadog keep up with NFL wide receiver @MatthewGolden22?! @lowes  @LittleCeasarsPizza",
+   "published": "2026-12-01T17:00:03+00:00"
   },
   {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "KNqU4IHm18g",
-   "title": "Kirk Cousins' former team made sure to bring him his favorite cake from Georgia to Minnesota ❤️",
-   "published": "2026-12-01T15:00:39+00:00"
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "6hNl15xH0y0",
+   "title": "David Raya Makes Arsenal Fan's Day! 🧤🥹",
+   "published": "2026-12-01T18:30:39+00:00"
   },
   {
    "sport": "Soccer",
    "channel": "Premier League",
    "id": "hcffq21RksY",
    "title": "FPL Deadline Countdown | Last-Minute Advice | GW13",
-   "published": "2026-11-30T16:41:04+00:00"
+   "published": "2026-12-01T17:36:03+00:00"
   },
   {
    "sport": "Soccer",
@@ -337,39 +344,32 @@
    "published": "2026-12-01T10:10:13+00:00"
   },
   {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "BN5fuhs00I0",
-   "title": "Ayyoub Bouaddi Is Magic! 🪄",
-   "published": "2026-11-30T18:00:09+00:00"
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "0lpLUOn6eUw",
+   "title": "Lincoln Riley makes his case for why USC deserves to be in the College Football Playoff | First Take",
+   "published": "2026-12-01T18:59:06+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "u4_SFLYumKI",
-   "title": "Josh Pate on LSU's potential SEC expulsion: 'I cannot imagine a world where this goes down' | Get Up",
-   "published": "2026-12-01T15:02:07+00:00"
+   "id": "wtHbRNuPHRE",
+   "title": "Kirk Ferentz talks Iowa Hawkeyes' CFP push, 24-team playoff, salary cap & more | The Pat McAfee Show",
+   "published": "2026-12-01T18:54:52+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "w5ifl1ujifA",
-   "title": "What will the final CFP bracket look like? 👀",
-   "published": "2026-12-01T13:00:17+00:00"
+   "id": "Ya4N2u0ZWXI",
+   "title": "The stage is set for the ACC Championship 🏆 Miami or Wake Forest? 👀 @drpepper",
+   "published": "2026-12-01T17:18:24+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "Y7F2BY6g7ck",
-   "title": "CFP Selection Day: What to Watch For | College GameDay Podcast",
-   "published": "2026-12-01T12:00:03+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "u6D08ApajdA",
-   "title": "RIVALRY WEEK 🔥 BEST PLAYS & MOMENTS from Week 13 of the 2026-27 season | ESPN College Football",
-   "published": "2026-12-01T05:41:21+00:00"
+   "id": "8G56OHqSArM",
+   "title": "Will the Texas Longhorns or Georgia Bulldogs take the SEC crown? 🏆 @drpepper",
+   "published": "2026-12-01T17:15:45+00:00"
   }
  ]
 }
