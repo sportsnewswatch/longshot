@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-01T03:19:03.665112+00:00",
+ "updated": "2026-12-01T04:01:04.350789+00:00",
  "items": [
+  {
+   "sport": "NFL",
+   "title": "2026 NFL playoff picture, standings: Bills, 49ers reach 10 wins; Panthers have firm grip on NFC South",
+   "link": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-bills-49ers-10-wins-rams-patriots-wild-card/",
+   "source": "CBS Sports",
+   "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+   "published": "2026-12-01T03:59:12+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Haloti Ngata, former Ravens star defensive tackle, dies at 42",
+   "link": "https://www.nytimes.com/athletic/7826556/2026/11/30/haloti-ngata-dies-ravens/",
+   "source": "The Athletic",
+   "summary": "Ngata played 13 NFL seasons, made five All-Pro teams and won Super Bowl XLVII with the Baltimore Ravens.",
+   "published": "2026-12-01T03:15:05+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Haloti Ngata, former Ravens star defensive tackle, dies at 42",
+   "link": "https://www.nytimes.com/athletic/7826556/2026/11/30/haloti-ngata-dies-ravens/",
+   "source": "The Athletic",
+   "summary": "Ngata played 13 NFL seasons, made five All-Pro teams and won Super Bowl XLVII with the Baltimore Ravens.",
+   "published": "2026-12-01T03:15:05+00:00"
+  },
   {
    "sport": "NFL",
    "title": "Haloti Ngata dies at 42: Former Ravens star DT won Super Bowl XLVII with Baltimore",
@@ -24,22 +48,6 @@
    "source": "The Athletic",
    "summary": "Four of the athletic program's top leaders are now on leave, with CSU's board of regents set to meet this week to discuss what's next.",
    "published": "2026-12-01T02:47:50+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Haloti Ngata, former Ravens star defensive tackle, dies at 42",
-   "link": "https://www.nytimes.com/athletic/7826556/2026/11/30/haloti-ngata-dies-ravens/",
-   "source": "The Athletic",
-   "summary": "Ngata played 13 NFL seasons, made five All-Pro teams and won Super Bowl XLVII with the Baltimore Ravens.",
-   "published": "2026-12-01T02:13:05+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Haloti Ngata, former Ravens star defensive tackle, dies at 42",
-   "link": "https://www.nytimes.com/athletic/7826556/2026/11/30/haloti-ngata-dies-ravens/",
-   "source": "The Athletic",
-   "summary": "Ngata played 13 NFL seasons, made five All-Pro teams and won Super Bowl XLVII with the Baltimore Ravens.",
-   "published": "2026-12-01T02:13:05+00:00"
   },
   {
    "sport": "NBA",
@@ -120,14 +128,6 @@
    "source": "CBS Sports",
    "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on the Panthers vs. Bucs MNF matchup in NFL Week 12",
    "published": "2026-11-30T23:44:00+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Seahawks' Mike Macdonald makes decision on starting QB; pushes back on idea of firing OC Brian Fleury",
-   "link": "https://www.cbssports.com/nfl/news/seahawks-mike-macdonald-makes-decision-starting-qb/",
-   "source": "CBS Sports",
-   "summary": "Macdonald deflected blame to himself and said he needed to talk to quarterback Sam Darnold before deciding on any type of QB switch",
-   "published": "2026-11-30T23:42:58+00:00"
   },
   {
    "sport": "College Football",
@@ -256,6 +256,120 @@
    "source": "BBC Sport",
    "summary": "Millwall terminate the contract of forward Benicio Baker-Boaitey after social media posts critical of senior figures at the club.",
    "published": "2026-11-30T19:00:59+00:00"
+  }
+ ],
+ "videos": [
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "9ENvOG2qOng",
+   "title": "SPURS at BUCKS | FULL GAME HIGHLIGHTS | November 30, 2026",
+   "published": "2026-12-01T03:29:06+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "Y_uMwhjrAw0",
+   "title": "Shai Gilgeous-Alexander Took OVER with 31 PTS in Thunder’s 20-Point Comeback | November 30, 2026",
+   "published": "2026-12-01T03:26:23+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "eTZyU0ErSjI",
+   "title": "LAKERS at ROCKETS | FULL GAME HIGHLIGHTS | November 30, 2026",
+   "published": "2026-12-01T03:20:33+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "I2z9s3ptGtg",
+   "title": "THUNDER at NETS | FULL GAME HIGHLIGHTS | November 30, 2026",
+   "published": "2026-12-01T03:08:09+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "9dD7PgHwluI",
+   "title": "what a way to end the half 😳",
+   "published": "2026-12-01T03:48:12+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "2MAe1fG-jNo",
+   "title": "had them cruising down field 💪",
+   "published": "2026-12-01T03:46:16+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "XlB1thNzM5c",
+   "title": "coach is hyped 🗣️",
+   "published": "2026-12-01T03:41:05+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "sw-LG7vclmE",
+   "title": "Buccs respond right back with a receiving TD by Emeka Egbuka!!",
+   "published": "2026-12-01T02:58:57+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "BN5fuhs00I0",
+   "title": "Ayyoub Bouaddi Is Magic! 🪄",
+   "published": "2026-11-30T18:00:09+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "1Zcemc-6Puk",
+   "title": "Targeting Liverpool assets over festive fixtures | FPL Podcast 2026/27",
+   "published": "2026-11-30T17:01:13+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "hcffq21RksY",
+   "title": "FPL Deadline Countdown | Last-Minute Advice | GW13",
+   "published": "2026-11-30T16:41:04+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "LZIuqk5oUac",
+   "title": "Jeremy Jacquet Said Not Today ⛔️",
+   "published": "2026-11-30T13:00:10+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "BqEEaj8eLzU",
+   "title": "From wideout to flight training ⚡✈️ (📍@WearetheAirForce)",
+   "published": "2026-12-01T02:30:10+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "78tZkQL05w8",
+   "title": "Legend from Alabama SOUNDS OFF on Kalen DeBoer & the Tide after Iron Bowl | Paul Finebaum Show",
+   "published": "2026-12-01T02:01:43+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "ySw7l5fg3I4",
+   "title": "What happened with Trev Alberts at Michigan?",
+   "published": "2026-12-01T01:51:25+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "cmRbppyRDWY",
+   "title": "Football's role when going pro isn't the end goal | Duty Bound",
+   "published": "2026-12-01T01:30:24+00:00"
   }
  ]
 }
