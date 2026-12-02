@@ -1,13 +1,141 @@
 {
- "updated": "2026-12-02T11:10:31.099897+00:00",
+ "updated": "2026-12-02T13:56:41.509536+00:00",
  "items": [
+  {
+   "sport": "College Football",
+   "title": "College football recruiting rankings 2027: Top classes emerge during National Signing Day 2026",
+   "link": "https://www.cbssports.com/college-football/news/college-football-recruiting-rankings-2027-top-classes-national-signing-day/",
+   "source": "CBS Sports",
+   "summary": "Who will finish with the No. 1 recruiting class in 2027?",
+   "published": "2026-12-02T13:52:21+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Lions to sign Pro Bowler Bobby Wagner ahead of playoff push: Source",
+   "link": "https://www.nytimes.com/athletic/7830776/2026/12/02/nfl-lions-bobby-wagner-signing-linebacker/",
+   "source": "The Athletic",
+   "summary": "The Lions are 8-3 and looking to return to the playoffs after missing last season.",
+   "published": "2026-12-02T13:35:00+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Suns have a disconnect with their starting five, a problem that's not going away",
+   "link": "https://www.nytimes.com/athletic/7830314/2026/12/02/phoenix-suns-jordan-ott-starting-five-disconnect/",
+   "source": "The Athletic",
+   "summary": "The Suns want to contend in the Western Conference. A quarter of the season, they have shown they are not that team.",
+   "published": "2026-12-02T13:34:00+00:00"
+  },
   {
    "sport": "Soccer",
    "title": "Premier League panel backs Yoro red despite FA overturning ban",
    "link": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "summary": "The Premier League's Key Match Incidents Panel rules that referee Sam Barrott was correct to send off Manchester United's Leny Yoro against Liverpool.",
-   "published": "2026-12-02T11:03:18+00:00"
+   "published": "2026-12-02T13:26:56+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL Week 13 QB Power Rankings: Why Joe Burrow reclaims No. 1 spot",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-13-qb-power-rankings-joe-burrow-2026/",
+   "source": "CBS Sports",
+   "summary": "Joe Burrow returns to the top of the rankings after Brock Purdy's absence, while Joe Milton III surges 11 spots and Bo Nix suffers the week's steepest fall",
+   "published": "2026-12-02T13:23:34+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "2026 NFL playoff picture: One reason for hope for bubble teams currently on outside looking in",
+   "link": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-hope-for-bubble-teams/",
+   "source": "CBS Sports",
+   "summary": "Each bubble team is capable of grabbing a playoff spot over the next six weeks",
+   "published": "2026-12-02T13:10:53+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
+   "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-bets-week-13-2026/",
+   "source": "CBS Sports",
+   "summary": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
+   "published": "2026-12-02T13:02:25+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Which NFL contenders can you actually trust? Sorting 19 playoff hopefuls into eight different tiers",
+   "link": "https://www.cbssports.com/nfl/news/which-nfl-contenders-can-you-trust-19-playoff-hopefuls/",
+   "source": "CBS Sports",
+   "summary": "The standings are one thing, but how much we trust those teams is completely different",
+   "published": "2026-12-02T12:57:45+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Warren Sapp arrested after confrontation with Florida officers, bodycam video released",
+   "link": "https://www.cbssports.com/nfl/news/warren-sapp-arrested-video-florida-police/",
+   "source": "CBS Sports",
+   "summary": "Authorities released bodycam footage showing the confrontation that preceded the former Buccaneers star's arrest",
+   "published": "2026-12-02T12:44:49+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Northampton sack boss Hogg after poor start",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqn49j27ze0zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Northampton Town sack manager Chris Hogg after a poor start to the season leaves the Cobblers near the League Two relegation zone.",
+   "published": "2026-12-02T12:40:23+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL Week 13 upset alert: Why these five home underdogs could lose, including Steelers and Giants",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-13-upset-alert-home-underdogs-steelers-and-giants/",
+   "source": "CBS Sports",
+   "summary": "Plus, Tennessee could shock the Commanders in Nashville",
+   "published": "2026-12-02T12:35:51+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Alabama at No. 13 shows CFP committee's Bama crush was never as strong as critics believed",
+   "link": "https://www.nytimes.com/athletic/7829847/2026/12/02/alabama-college-football-playoff-comittee-ranking/",
+   "source": "The Athletic",
+   "summary": "The CFP committee may have an inflated view of Alabama at times, but now it sits outside of the field for the third time in five years.",
+   "published": "2026-12-02T12:33:14+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL Week 13 expert picks, best bets: Vikings cool off Panthers, Titans and Steelers pull off upsets",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-13-expert-picks-best-bets-vikings-panthers-titans-steelers-upsets/",
+   "source": "CBS Sports",
+   "summary": "Tyler Sullivan picks every game on the Week 13 schedule, including five locks against the spread",
+   "published": "2026-12-02T12:30:55+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "American dream: The growing MLS influence in the Championship",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Major League Soccer is increasingly becoming a happy hunting ground for Championship clubs in the transfer market.",
+   "published": "2026-12-02T12:03:09+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "USWNT shock loss to Jamaica: How many times will Emma Hayes' side have to learn the same lessons?",
+   "link": "https://www.cbssports.com/soccer/news/uswnt-lose-concacaf-w-championship-semifinal-whats-next-lessons/",
+   "source": "CBS Sports",
+   "summary": "Jamaica's historic upset marks the Americans' first Concacaf defeat since 2010 and raises fresh concerns over Emma Hayes' ability to solve recurring issues before the 2027 World…",
+   "published": "2026-12-02T11:53:17+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Michigan has a recruiting class to sign. Will Kyle Whittingham be their coach?",
+   "link": "https://www.nytimes.com/athletic/7829145/2026/12/02/kyle-whittingham-michigan-signing-day/",
+   "source": "The Athletic",
+   "summary": "Michigan has a recruiting class to sign but has yet to hire a new athletic director or clarify whether Whittingham will return in 2027.",
+   "published": "2026-12-02T11:45:29+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Boy, 10, removed from stadium over alleged racial abuse",
+   "link": "https://www.bbc.co.uk/news/articles/cm1dvzz7pxw6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Police are investigating the allegation during Grimsby Town's match against Colchester City.",
+   "published": "2026-12-02T11:38:08+00:00"
   },
   {
    "sport": "NBA",
@@ -34,14 +162,6 @@
    "published": "2026-12-02T11:00:39+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "Prisco's Week 13 NFL picks: Chiefs top Rams on 'TNF,' Bears over Jaguars in thriller",
-   "link": "https://www.cbssports.com/nfl/news/priscos-week-13-nfl-picks-chiefs-top-rams-on-tnf-bears-over-jaguars-in-thriller/",
-   "source": "CBS Sports",
-   "summary": "Pete Prisco reveals all of his Week 13 picks, including the Steelers to edge the Texans",
-   "published": "2026-12-02T11:00:37+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "Dabo Swinney's not going anywhere. But this offseason at Clemson will still be different",
    "link": "https://www.nytimes.com/athletic/7829807/2026/12/02/dabo-swinney-clemson-transfer-portal-front-office/",
@@ -51,10 +171,10 @@
   },
   {
    "sport": "College Football",
-   "title": "Kalen DeBoer's Iron Bowl loss is inexcusable. How high can Wake Forest and Texas Tech go?",
+   "title": "Mandel's Mailbag: Is Alabama's 9-3 finish inexcusable? How high can Wake, Texas Tech go?",
    "link": "https://www.nytimes.com/athletic/7829918/2026/12/02/kalen-deboer-iron-bowl-wake-forest-texas-tech/",
    "source": "The Athletic",
-   "summary": "Next season is make-or-break for DeBoer. What's the CFP ranking ceiling for Wake Forest and Texas Tech?",
+   "summary": "Is Kalen DeBoer being unfairly compared to Nick Saban? Plus, CFP rankings, Shane Beamer's return, Utah's ceiling and more reader questions.",
    "published": "2026-12-02T11:00:07+00:00"
   },
   {
@@ -74,71 +194,7 @@
    "published": "2026-12-02T10:39:31+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "How Deshaun Watson's contract dictated the Browns' exit plan even before the injury",
-   "link": "https://www.nytimes.com/athletic/7605801/2026/12/02/deshaun-watson-browns-contract-exit-plan-injury/",
-   "source": "The Athletic",
-   "summary": "Watson's contract already dictated that the Browns would release the quarterback in March to avoid paying him a $200 million salary.",
-   "published": "2026-12-02T10:30:46+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Man vs. machine NFL power rankings, Week 13: Broncos aren't real Super Bowl contenders",
-   "link": "https://www.nytimes.com/athletic/7828900/2026/12/02/man-vs-machine-nfl-power-rankings-week-13-broncos/",
-   "source": "The Athletic",
-   "summary": "Why don't the machines like the Denver Broncos? Simple. They don't believe in quarterback Bo Nix.",
-   "published": "2026-12-02T10:30:22+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Haloti Ngata was the 'greatest enforcer' in Ravens history — and a 'gentle giant' off the field",
-   "link": "https://www.nytimes.com/athletic/7828861/2026/12/02/haloti-ngata-ravens-tribute-death/",
-   "source": "The Athletic",
-   "summary": "Ngata was as dominant on the field as he was unassuming and fiercely loyal off of it. He died Monday at age 42.",
-   "published": "2026-12-02T10:04:37+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Haloti Ngata was the 'greatest enforcer' in Ravens history — and a 'gentle giant' off the field",
-   "link": "https://www.nytimes.com/athletic/7828861/2026/12/02/haloti-ngata-ravens-tribute-death/",
-   "source": "The Athletic",
-   "summary": "Ngata was as dominant on the field as he was unassuming and fiercely loyal off of it. He died Monday at age 42.",
-   "published": "2026-12-02T10:04:37+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL mock draft 2027: Jeremiah Smith goes No. 1 to Titans; Jets take CJ Carr",
-   "link": "https://www.nytimes.com/athletic/7808831/2026/12/02/nfl-mock-draft-2027-titans-jets-jeremiah-smith/",
-   "source": "The Athletic",
-   "summary": "Smith is the best player in this draft class, but there are several quarterbacks lurking in the top 10 of our updated mock.",
-   "published": "2026-12-02T10:00:26+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "NFL mock draft 2027: Jeremiah Smith goes No. 1 to Titans; Jets take CJ Carr",
-   "link": "https://www.nytimes.com/athletic/7808831/2026/12/02/nfl-mock-draft-2027-titans-jets-jeremiah-smith/",
-   "source": "The Athletic",
-   "summary": "Smith is the best player in this draft class, but there are several quarterbacks lurking in the top 10 of our updated mock.",
-   "published": "2026-12-02T10:00:26+00:00"
-  },
-  {
    "sport": "NBA",
-   "title": "Beef, bad blood and barbs: Our list of the spiciest rivalries in world sports",
-   "link": "https://www.nytimes.com/athletic/7824411/2026/12/02/premier-league-nfl-fiercest-rivalries-sports/",
-   "source": "The Athletic",
-   "summary": "Whether it's to do with location or history, trophies or trash-talking, the best sporting rivalries are always very heated",
-   "published": "2026-12-02T10:00:04+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Beef, bad blood and barbs: Our list of the spiciest rivalries in world sports",
-   "link": "https://www.nytimes.com/athletic/7824411/2026/12/02/premier-league-nfl-fiercest-rivalries-sports/",
-   "source": "The Athletic",
-   "summary": "Whether it's to do with location or history, trophies or trash-talking, the best sporting rivalries are always very heated",
-   "published": "2026-12-02T10:00:04+00:00"
-  },
-  {
-   "sport": "College Football",
    "title": "Beef, bad blood and barbs: Our list of the spiciest rivalries in world sports",
    "link": "https://www.nytimes.com/athletic/7824411/2026/12/02/premier-league-nfl-fiercest-rivalries-sports/",
    "source": "The Athletic",
@@ -162,52 +218,12 @@
    "published": "2026-12-02T08:07:20+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Listen: Frick's biggest test yet? Midweek Premiership preview",
-   "link": "https://www.bbc.co.uk/sounds/play/p0pqzj98?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Can Rangers kick on as Celtic struggle and Hearts dream of another title challenge?",
-   "published": "2026-12-02T08:00:00+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Lack of cutting edge proves costly for 'surprised' Scotland",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmqj5gqzw1vqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Scotland fell to 2-0 defeat in the first leg of their World Cup play-off against Sweden, but captain for the night Erin Cuthbert is defiant and taking comfort from a dominant…",
-   "published": "2026-12-02T07:11:04+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Title race, Tynecastle teaser & tight margins - Premiership key issues",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cr86876121z2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "All 12 Scottish Premiership sides are involved in Wednesday evening games, but what are the key issues at the top and bottom of the table?",
-   "published": "2026-12-02T06:57:05+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Emegha - the poster boy who could save Chelsea",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c61k900r0yleo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Striker Emmanuel Emegha's impact has been the one real positive for Chelsea of late - so what's behind this success story and could he replace Joao Pedro?",
-   "published": "2026-12-02T06:51:25+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Tyrese Haliburton's 'phase-in situation' begins with 16-minute return: 'gonna be slow'",
    "link": "https://www.nytimes.com/athletic/7829690/2026/12/01/tyrese-haliburton-pacers-return-minutes-limit-hamstring-injury-cavaliers/",
    "source": "The Athletic",
    "summary": "Haliburton played for the Pacers on Tuesday for the first time since Oct. 26, finishing with 12 points on 3-of-7 shooting and six assists.",
    "published": "2026-12-02T02:00:10+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL Hall of Famer Warren Sapp jailed, facing 3 charges after allegedly battering officer",
-   "link": "https://www.nytimes.com/athletic/7829542/2026/12/01/warren-sapp-arrest-battery-buccaneers/",
-   "source": "The Athletic",
-   "summary": "Sapp was jailed without bond after an altercation with sheriff's deputies in Ybor City, Fla.",
-   "published": "2026-12-02T01:44:07+00:00"
   },
   {
    "sport": "NBA",
@@ -226,14 +242,6 @@
    "published": "2026-12-02T00:19:55+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "Haloti Ngata dies at 42: Former Ravens star DT won Super Bowl XLVII with Baltimore",
-   "link": "https://www.cbssports.com/nfl/news/haloti-ngata-former-ravens-star-defensive-tackle-super-bowl-champion-dies-at-42/",
-   "source": "CBS Sports",
-   "summary": "Ngata entered the NFL in 2006 and helped Baltimore to the Super Bowl XLVII title",
-   "published": "2026-12-01T23:46:10+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Knicks vs. Bulls odds, prediction, NBA picks, start time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
    "link": "https://www.cbssports.com/prediction/news/knicks-vs-bulls-odds-prediction-nba-picks-start-time-use-kalshi-promo-code-cbssports55-for-55-bonus/",
@@ -248,14 +256,6 @@
    "source": "CBS Sports",
    "summary": "Find best bets and props for the biggest games in sports on Tuesday from the SportsLine Projection Model and top CBS Sports experts",
    "published": "2026-12-01T22:47:53+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Knicks players decided via group text before season to skip White House visit: Sources",
-   "link": "https://www.nytimes.com/athletic/7828659/2026/12/01/knicks-white-house-visit-group-text-trump-dolan/",
-   "source": "The Athletic",
-   "summary": "Knicks players made decision to skip White House visit before the start of training camp.",
-   "published": "2026-12-01T19:43:54+00:00"
   }
  ],
  "videos": [
@@ -318,6 +318,20 @@
   {
    "sport": "Soccer",
    "channel": "Premier League",
+   "id": "LGMUBvH_nHo",
+   "title": "Twinkle Toes From Iliman Ndiaye ✨",
+   "published": "2026-12-02T11:01:14+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "HczF-RON4Sw",
+   "title": "Newcastle v Sunderland: A Rivalry Beyond Football",
+   "published": "2026-12-02T11:00:46+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
    "id": "pJp5QhXG7h0",
    "title": "When You Dance Past The Defender 🕺",
    "published": "2026-12-02T00:16:21+00:00"
@@ -328,20 +342,6 @@
    "id": "tLb-ektd6Kw",
    "title": "THIS Florian Wirtz Chest Control! 🫨",
    "published": "2026-12-01T20:00:02+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "S0Hkc2E8PJU",
-   "title": "Sol Campbell Reacts To Messages From Premier League Legends | Hall of Fame 2026",
-   "published": "2026-12-01T19:41:17+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "6hNl15xH0y0",
-   "title": "David Raya Makes Arsenal Fan's Day! 🧤🥹",
-   "published": "2026-12-01T18:30:39+00:00"
   },
   {
    "sport": "College Football",
