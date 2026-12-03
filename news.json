@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-03T05:02:47.580742+00:00",
+ "updated": "2026-12-03T08:16:33.846760+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "Listen: Three-team title race? Is time running out for McCann?",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pr6516?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Rangers and Celtic keep winning, Hearts are flying and Kilmarnock are in trouble.",
+   "published": "2026-12-03T08:00:00+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Are Hearts having their own goal of season competition?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6y80j03gpz0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Heart of Midlothian blew away Aberdeen on Wednesday and scored the latest in a series of sumptuous strikes they have produced in a matter of days.",
+   "published": "2026-12-03T07:05:46+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr3wg725jnzxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "published": "2026-12-03T06:38:14+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Trade grades: Jalen Green, Dejounte Murray get fresh starts after Suns and Pelicans swap",
+   "link": "https://www.nytimes.com/athletic/7833210/2026/12/03/trade-grades-suns-jalen-green-dejounte-murray/",
+   "source": "The Athletic",
+   "summary": "The Pelicans gave up a second-round pick and a swap to move on from Murray, who had requested a trade.",
+   "published": "2026-12-03T06:10:26+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Pelicans trade Dejounte Murray to Suns for Jalen Green: Sources",
+   "link": "https://www.nytimes.com/athletic/7790315/2026/12/03/dejounte-murray-trade-jalen-green-nba/",
+   "source": "The Athletic",
+   "summary": "Both guards have player options for the 2027-28 season worth more than $30 million.",
+   "published": "2026-12-03T05:10:23+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Euros heartbreak and saving lives - O'Sullivan-Jones' return to football",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmx2x4k1njnjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Wales goalkeeper Laura O'Sullivan-Jones is enjoying football again after her Euro heartbreak and a career change away from football.",
+   "published": "2026-12-03T05:08:06+00:00"
+  },
   {
    "sport": "NBA",
    "title": "Payton Pritchard to 'go out and just play mad aggressive' to snap shooting slump",
    "link": "https://www.nytimes.com/athletic/7833088/2026/12/02/payton-pritchard-celtics-nba-shooting-slump/",
    "source": "The Athletic",
-   "summary": "Pritchard has been open throughout the years about his mental ups and downs.",
+   "summary": "The Celtics guard has spoken candidly over the years about his mental ups and downs.",
    "published": "2026-12-03T04:33:43+00:00"
   },
   {
@@ -114,38 +162,6 @@
    "published": "2026-12-03T00:32:48+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Murphy praises 'phenomenal' Haaland after he reaches 100 home goals for City",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cvj6l9le4k06o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Match of the Day's Kelly Cates, Danny Murphy and Ashley Williams call Erling Haaland \"devastating\" as he reaches 100 home goals for Manchester City.",
-   "published": "2026-12-03T00:26:35+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
-   "published": "2026-12-03T00:16:50+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Real Madrid thrash Real Sociedad to keep pressure on Barcelona",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqgm3n3j7ee2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Lamine Yamal scores one and wins a penalty to help Barcelona beat Atletico Madrid 2-1 in La Liga, keeping them six points clear at the top of the table.",
-   "published": "2026-12-03T00:14:42+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Arsenal's elite defense is showing cracks, and it's costing them while the attack misfires",
-   "link": "https://www.cbssports.com/soccer/news/arsenals-elite-defense-is-showing-cracks-brentford/",
-   "source": "CBS Sports",
-   "summary": "Mikel Arteta's backline used to bail out a misfiring attack, but recent lapses and sloppy errors across all competitions are threatening to derail the Premier League leaders",
-   "published": "2026-12-03T00:11:07+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Raptors' Darko Rajaković fined $25K for criticizing refs after loss to Rockets: 'I think this is complete BS'",
    "link": "https://www.cbssports.com/nba/news/raptors-coach-darko-rajakovic-officials-rockets/",
@@ -240,65 +256,49 @@
    "source": "The Athletic",
    "summary": "California’s lawsuit is notable because the state does not allow sports betting.",
    "published": "2026-12-02T21:01:46+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Today's top games to watch, best bets, odds: Pacers vs. Hawks, Vanderbilt vs. Notre Dame and more",
-   "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-pacers-vs-hawks-vanderbilt-vs-notre-dame-and-more/",
-   "source": "CBS Sports",
-   "summary": "Find best bets and props for the biggest games in sports on Wednesday from the SportsLine Projection Model and top CBS Sports experts",
-   "published": "2026-12-02T20:30:34+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Deniro Laster pleads guilty to felony in federal illegal NBA gambling case",
-   "link": "https://www.nytimes.com/athletic/7831029/2026/12/02/deniro-laster-guilty-plea-nba-gambling-investigation/",
-   "source": "The Athletic",
-   "summary": "Laster, a longtime friend of former NBA player Terry Rozier, admitted to using inside information as part of an illegal gambling scheme.",
-   "published": "2026-12-02T19:24:11+00:00"
   }
  ],
  "videos": [
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "QbX3NjG2auE",
-   "title": "KINGS at SUNS | FULL GAME HIGHLIGHTS | December 2, 2026",
-   "published": "2026-12-03T04:42:57+00:00"
+   "id": "lZaX5Y53wmc",
+   "title": "Bones Hyland CAN'T ESCAPE the “Skelly Celly” Questions!",
+   "published": "2026-12-03T07:19:59+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "vvtMRLLWhVQ",
-   "title": "VJ Edgecombe Makes It Look TOO EASY 😮‍💨",
-   "published": "2026-12-03T04:40:57+00:00"
+   "id": "rj9rKFKgJ8o",
+   "title": "Bones Hyland ERUPTS After Draining His CAREER-HIGH 8th Three!",
+   "published": "2026-12-03T07:16:12+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "zTMqOualopo",
-   "title": "Victor Wembanyama (34 PTS) & Dylan Harper (31 PTS) Combine for 65 PTS in Win Over Raptors 🔥",
-   "published": "2026-12-03T04:33:03+00:00"
+   "id": "OUjAy1N8bKk",
+   "title": "Bones Hyland Hits GAME-WINNER with 0.6 Seconds Left in INSANE Finish!",
+   "published": "2026-12-03T07:13:18+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "aJcbxdJnzf0",
-   "title": "Luka Dončić Records His 11th CAREER 40-PT Triple-Double vs. Pelicans | December 2, 2026",
-   "published": "2026-12-03T04:21:01+00:00"
+   "id": "xhpSNlwXVMc",
+   "title": "NBA's Top 10 Plays of the Night | December 2, 2026",
+   "published": "2026-12-03T07:06:54+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
    "id": "LDaNI7KrJzo",
-   "title": "Look who’s still at the top of the board 👀",
+   "title": "Receiving Yard Leaders through Week 12: Look who’s still at the top of the board 👀",
    "published": "2026-12-03T03:45:17+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
    "id": "7wf6POGAtms",
-   "title": "Is JSN on track to win back-to-back OPOYs? 👀",
+   "title": "Receiving TD Leaders through Week 12: Is JSN on track to win back-to-back OPOYs? 👀",
    "published": "2026-12-03T03:00:30+00:00"
   },
   {
