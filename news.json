@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-04T07:06:15.042047+00:00",
+ "updated": "2026-12-04T10:02:11.245695+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "Ward 'has got another level out of me' - Sheva",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw5y12v0mzdro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Republic of Ireland's Marissa Sheva praises boss Carla Ward for \"getting another level out of me\" since her move to a central midfield role for her country.",
+   "published": "2026-12-04T08:09:51+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Lucrative FA Cup run helping Dover plan for future",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm5y12xj1ly8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Dover chairman Jim Parmeter and goalkeeper Mitch Walker look ahead to Saturday's lucrative FA Cup second round tie with former winners Leicester City.",
+   "published": "2026-12-04T08:07:34+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "The Chilean 'wonderkid' at the heart of Wimborne's record FA Cup run",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw62pz5pnrdno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "How has a teenage South American attacking talent, who has trained with Chile's national team, ended up playing in the seventh tier of English football?",
+   "published": "2026-12-04T07:47:08+00:00"
+  },
   {
    "sport": "NFL",
    "title": "Cardinals could make NFL history at QB: Kedon Slovis preparing to be Arizona's fifth starter in six weeks",
@@ -11,7 +35,7 @@
   },
   {
    "sport": "Soccer",
-   "title": "The quickest FA Cup goal that will never be watched back",
+   "title": "The quickest FA Cup goal that will never be watched again",
    "link": "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "summary": "Gareth Morris holds a special place in FA Cup folklore after scoring what is believed to be the quickest goal ever scored in the competition.",
@@ -178,14 +202,6 @@
    "published": "2026-12-03T22:53:08+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed his formation. Unfortunately for him, the man he…",
-   "published": "2026-12-03T22:46:44+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Kings GM says players' refusing to enter games is 'not something that is acceptable'",
    "link": "https://www.nytimes.com/athletic/7835042/2026/12/03/kings-malik-monk-benched-scott-perry-doug-christie/",
@@ -200,22 +216,6 @@
    "source": "The Athletic",
    "summary": "Hill's defense was a bright spot in an otherwise dismal season for the Wolverines. He replaces Scott Satterfield for the Bearcats.",
    "published": "2026-12-03T22:35:22+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Bergvall rescues a point for Spurs against Fulham",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c6ly5exzvnpzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "In-form striker Rodrigo Muniz gives Fulham the lead in the first half, before three changes at the break by Roberto De Zerbi inspire Spurs to fight back for a draw through Lukas…",
-   "published": "2026-12-03T22:34:40+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Liverpool opener included mistake, Pro Ref tells Sunderland",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Sunderland say Pro Ref has admitted there was a \"mistake\" in the build-up to Liverpool's opening goal in the Black Cats' 2-1 defeat at Anfield.",
-   "published": "2026-12-03T22:13:20+00:00"
   },
   {
    "sport": "NBA",
@@ -262,6 +262,20 @@
   {
    "sport": "NBA",
    "channel": "NBA",
+   "id": "9N5FLtbhOmw",
+   "title": "NBA's Nightly Recap | December 3, 2026",
+   "published": "2026-12-04T07:07:16+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "cp3kPqgpXag",
+   "title": "NBA's Top 10 Plays of the Night | December 3, 2026",
+   "published": "2026-12-04T06:59:28+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
    "id": "9IcE1hjTQhA",
    "title": "EXTENDED: WIZARDS at HEAT | FULL GAME HIGHLIGHTS | December 3, 2026",
    "published": "2026-12-04T05:57:33+00:00"
@@ -272,20 +286,6 @@
    "id": "KDT-_WL_TK8",
    "title": "JAZZ at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 3, 2026",
    "published": "2026-12-04T05:44:37+00:00"
-  },
-  {
-   "sport": "NBA",
-   "channel": "NBA",
-   "id": "ECtNhVyXfZc",
-   "title": "Klay Thompson Talks his HISTORIC Night! The Association Crew Reacts | The Association",
-   "published": "2026-12-04T04:17:46+00:00"
-  },
-  {
-   "sport": "NBA",
-   "channel": "NBA",
-   "id": "e1eY7a__Uak",
-   "title": "Klay Thompson talk about his emotions before moving to No. 3 all-time on the 3PM list 👌",
-   "published": "2026-12-04T04:02:31+00:00"
   },
   {
    "sport": "NFL",
@@ -318,6 +318,13 @@
   {
    "sport": "Soccer",
    "channel": "Premier League",
+   "id": "_ySYnsbuXtE",
+   "title": "EVERY Goal from Matchweek 13 | 2026/27 Premier League Highlights",
+   "published": "2026-12-04T08:00:04+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
    "id": "IZZP9_dFpeU",
    "title": "Why you need to use your chips now! | FPL 2026/27",
    "published": "2026-12-03T17:01:36+00:00"
@@ -335,13 +342,6 @@
    "id": "tlG--t3PU7c",
    "title": "Pure ART from Man City 🤌",
    "published": "2026-12-03T14:01:37+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "uuG2xdvM3io",
-   "title": "Why Nobody Can Stop England’s Most Dangerous Player",
-   "published": "2026-12-03T12:00:31+00:00"
   },
   {
    "sport": "College Football",
