@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-05T09:48:17.093232+00:00",
+ "updated": "2026-12-05T12:51:46.320023+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "Listen: Off the Ball",
+   "link": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_scotland_fm?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "The most petty and ill-informed football show on radio.",
+   "published": "2026-12-05T14:00:00+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Is Dr Pepper's college football contest done for? Don't give up on the Tuition Toss yet",
+   "link": "https://www.nytimes.com/athletic/7837302/2026/12/05/dr-pepper-college-football-contest-future/",
+   "source": "The Athletic",
+   "summary": "Will the Dr Pepper Tuition Toss live to see another chest pass after conference championship games are no more?",
+   "published": "2026-12-05T12:00:57+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "How to watch the 2026 College Football Playoff rankings selection show",
+   "link": "https://www.nytimes.com/athletic/7837143/2026/12/05/college-football-playoff-cfp-final-rankings-selection-show/",
+   "source": "The Athletic",
+   "summary": "Here's how to tune in live for ESPN's conclusive CFP rankings reveal.",
+   "published": "2026-12-05T12:00:11+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "2026 College Football Playoff projections: Latest odds for 12-team bracket",
+   "link": "https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/",
+   "source": "The Athletic",
+   "summary": "",
+   "published": "2026-12-05T12:00:10+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Burn extends Newcastle deal until summer of 2028",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028.",
+   "published": "2026-12-05T11:41:23+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Can the Steelers move on from Aaron Rodgers? Their season depends on it",
+   "link": "https://www.nytimes.com/athletic/7837329/2026/12/05/pittsburgh-steelers-rodgers-mccarthy-heyward-watt/",
+   "source": "The Athletic",
+   "summary": "The remaining Steelers' defense of Rodgers is misguided, focusing on the past and not the present.",
+   "published": "2026-12-05T11:00:45+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Ohio State-Alabama, and every bowl matchup like it, is gone and never coming back",
+   "link": "https://www.nytimes.com/athletic/7837618/2026/12/05/college-football-bowls-ohio-state-alabama/",
+   "source": "The Athletic",
+   "summary": "People can’t get enough college football around the holidays. Unfortunately, the sport's big brands don't all seem to share the sentiment.",
+   "published": "2026-12-05T11:00:07+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "O'Neill 'confident' NI will qualify for Euro 2028",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Northern Ireland manager Michael O'Neill says his side \"have a real chance\" to qualify for Euro 2028.",
+   "published": "2026-12-05T10:17:27+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "One game from Brazil - can Republic of Ireland reach World Cup?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Captain Katie McCabe said it would be \"right up there\" if the Republic of Ireland can reach consecutive World Cups with a play-off victory over Poland on Saturday.",
+   "published": "2026-12-05T10:09:37+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Wales eyeing history again in World Cup bid",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Two years since securing qualification to a first major tournament, Wales have their eyes on history once more against Norway in Oslo.",
+   "published": "2026-12-05T10:06:03+00:00"
+  },
   {
    "sport": "Soccer",
    "title": "Kilmarnock consider Bruce as next boss - gossip",
@@ -27,19 +107,11 @@
   },
   {
    "sport": "Soccer",
-   "title": "Who am I? Guess WSL star No 14",
-   "link": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo?at_medium=RSS&at_campaign=rss",
+   "title": "Podcast: Ex-Motherwell boss Askou on transformational year",
+   "link": "https://www.bbc.co.uk/sounds/play/p0prh6tq?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "Work out the identity of today's player in as few attempts as possible.",
-   "published": "2026-12-05T07:31:09+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Man-management is harder without full control of your club - Pulis",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "BBC Sport columnist Tony Pulis explains why psychology and man-management is still a big part of being a manager, but is more difficult in the modern game.",
-   "published": "2026-12-05T07:12:34+00:00"
+   "summary": "Jens Berthel Askou discusses culture, coaching and the season that changed Motherwell.",
+   "published": "2026-12-05T08:00:00+00:00"
   },
   {
    "sport": "College Football",
@@ -48,22 +120,6 @@
    "source": "The Athletic",
    "summary": "The coach decried a picked-up penalty flag after his Red Raiders let a 19-point lead slip away against the Utes in the Big 12 championship.",
    "published": "2026-12-05T07:07:10+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Who am I? Plus today's other quizzes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cr4gnv1ld82no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Test your football knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "published": "2026-12-05T06:53:35+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
-   "published": "2026-12-05T06:47:58+00:00"
   },
   {
    "sport": "NBA",
@@ -98,22 +154,6 @@
    "published": "2026-12-05T04:28:01+00:00"
   },
   {
-   "sport": "College Football",
-   "title": "College football bowl projections: How Ohio State's opt-out alters the entire schedule",
-   "link": "https://www.nytimes.com/athletic/7834290/2026/12/04/college-football-bowl-projections-full-schedule-cfp/",
-   "source": "The Athletic",
-   "summary": "Bowl invitations officially take place on Sunday following the CFP bracket's unveiling at noon ET.",
-   "published": "2026-12-05T03:00:50+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Emma Hayes, USWNT insist team is 'in development' before Concacaf W Championship third-place match",
-   "link": "https://www.cbssports.com/soccer/news/emma-hayes-uswnt-insist-team-is-in-development-before-concacaf-w-championship-third-place-match/",
-   "source": "CBS Sports",
-   "summary": "The USWNT will face Mexico in Saturday’s third-place match after a surprise loss to Jamaica in the semifinals, the most notable defeat in Emma Hayes’ two-year tenure",
-   "published": "2026-12-05T02:16:24+00:00"
-  },
-  {
    "sport": "NFL",
    "title": "2026 NFL playoff forecast for every team: Latest odds and updates",
    "link": "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/team-forecast-projections/",
@@ -128,38 +168,6 @@
    "source": "CBS Sports",
    "summary": "Get the latest Week 13 injury updates on Brock Purdy, Joe Burrow, Will Anderson Jr., the banged-up Giants and other notable NFL players",
    "published": "2026-12-05T01:36:44+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Oregon hires Chip Kelly as OC: Ducks reunite with former head coach to lead offense",
-   "link": "https://www.cbssports.com/college-football/news/chip-kelly-oregon-offensive-coordinator-hire-candidate/",
-   "source": "CBS Sports",
-   "summary": "Kelly won three conference titles and played for a national championship as the Ducks' head coach",
-   "published": "2026-12-05T01:32:34+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Big Ten's Tony Petitti says league deserves 3 College Football Playoff teams, including USC",
-   "link": "https://www.nytimes.com/athletic/7837560/2026/12/04/tony-petitti-big-ten-playoff-bids-usc/",
-   "source": "The Athletic",
-   "summary": "Petitti also said he feels that the Big Ten champion should get a first-round home game and not open on the road.",
-   "published": "2026-12-05T00:47:00+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Boise State vs. San Diego State prediction, pick, odds, spread: Broncos seek Pac-12 title, CFP spot",
-   "link": "https://www.cbssports.com/college-football/news/boise-state-san-diego-state-prediction-pick-odds-spread-where-to-watch-live-pac-12-championship-game-2026/",
-   "source": "CBS Sports",
-   "summary": "The Broncos have a College Football Playoff spot in their sights, but the Aztecs can play spoiler by beating Boise State for the second time this season",
-   "published": "2026-12-05T00:45:37+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of the FA Cup.",
-   "published": "2026-12-04T23:36:57+00:00"
   },
   {
    "sport": "NBA",
@@ -224,14 +232,6 @@
    "source": "CBS Sports",
    "summary": "Find best bets and props for the biggest games in sports on Friday from the SportsLine Projection Model and top CBS Sports experts",
    "published": "2026-12-04T20:30:36+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Drew Lock is out for the season, giving Sam Darnold a crucial Seahawks opportunity",
-   "link": "https://www.cbssports.com/nfl/news/drew-lock-injury-out-for-season-sam-darnold-seahawks-qb/",
-   "source": "CBS Sports",
-   "summary": "With Drew Lock headed for season-ending elbow surgery, Sam Darnold gets an important opportunity against a vulnerable Cowboys defense",
-   "published": "2026-12-04T20:15:49+00:00"
   },
   {
    "sport": "NBA",
@@ -318,9 +318,16 @@
   {
    "sport": "Soccer",
    "channel": "Premier League",
+   "id": "69qdqqOdU9o",
+   "title": "Estaevo Comes In Clutch 💪",
+   "published": "2026-12-05T11:00:10+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
    "id": "vKm7qbAx2gk",
    "title": "FPL Deadline Countdown | Last-Minute Advice | GW14",
-   "published": "2026-12-04T10:06:05+00:00"
+   "published": "2026-12-05T10:06:04+00:00"
   },
   {
    "sport": "Soccer",
@@ -335,13 +342,6 @@
    "id": "nro0-3h11KI",
    "title": "'THEY HAD EVERYTHING!' 😮‍💨 Van der Vaart, Okocha & Gilberto Silva Pick Their All-Time PL Squad",
    "published": "2026-12-04T15:45:16+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "ZXKusCB2wXQ",
-   "title": "How Does Hull City Create Chances With Low Possession? 🤨",
-   "published": "2026-12-04T11:50:34+00:00"
   },
   {
    "sport": "College Football",
