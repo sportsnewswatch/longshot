@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-05T01:03:45.775428+00:00",
+ "updated": "2026-12-05T03:54:37.066291+00:00",
  "items": [
+  {
+   "sport": "College Football",
+   "title": "College football bowl projections: How Ohio State's opt-out alters the entire schedule",
+   "link": "https://www.nytimes.com/athletic/7834290/2026/12/04/college-football-bowl-projections-full-schedule-cfp/",
+   "source": "The Athletic",
+   "summary": "Bowl invitations officially take place on Sunday following the CFP bracket's unveiling at noon ET.",
+   "published": "2026-12-05T03:00:50+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Emma Hayes, USWNT insist team is 'in development' before Concacaf W Championship third-place match",
+   "link": "https://www.cbssports.com/soccer/news/emma-hayes-uswnt-insist-team-is-in-development-before-concacaf-w-championship-third-place-match/",
+   "source": "CBS Sports",
+   "summary": "The USWNT will face Mexico in Saturday’s third-place match after a surprise loss to Jamaica in the semifinals, the most notable defeat in Emma Hayes’ two-year tenure",
+   "published": "2026-12-05T02:16:24+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "2026 NFL playoff forecast for every team: Latest odds and updates",
+   "link": "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/team-forecast-projections/",
+   "source": "The Athletic",
+   "summary": "",
+   "published": "2026-12-05T02:01:23+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL Week 13 injury report: 49ers' Deebo Samuel out, Jaguars missing key pieces on offense",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-missing-key-pieces/",
+   "source": "CBS Sports",
+   "summary": "Get the latest Week 13 injury updates on Brock Purdy, Joe Burrow, Will Anderson Jr., the banged-up Giants and other notable NFL players",
+   "published": "2026-12-05T01:36:44+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Oregon hires Chip Kelly as OC: Ducks reunite with former head coach to lead offense",
+   "link": "https://www.cbssports.com/college-football/news/chip-kelly-oregon-offensive-coordinator-hire-candidate/",
+   "source": "CBS Sports",
+   "summary": "Kelly won three conference titles and played for a national championship as the Ducks' head coach",
+   "published": "2026-12-05T01:32:34+00:00"
+  },
   {
    "sport": "College Football",
    "title": "Big Ten's Tony Petitti says league deserves 3 College Football Playoff teams, including USC",
@@ -43,14 +83,6 @@
   },
   {
    "sport": "College Football",
-   "title": "Oregon poised to hire Chip Kelly as OC: Ducks zeroing in on reunion with ex-coach to lead offense",
-   "link": "https://www.cbssports.com/college-football/news/chip-kelly-oregon-offensive-coordinator-hire-candidate/",
-   "source": "CBS Sports",
-   "summary": "Kelly won three conference titles and played for a national championship as the Ducks' head coach",
-   "published": "2026-12-04T23:48:52+00:00"
-  },
-  {
-   "sport": "College Football",
    "title": "Jim Mora sues Colorado State for breach of contract after being fired for cause",
    "link": "https://www.nytimes.com/athletic/7837504/2026/12/04/jim-mora-lawsuit-colorado-state-firing/",
    "source": "The Athletic",
@@ -64,14 +96,6 @@
    "source": "BBC Sport",
    "summary": "Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of the FA Cup.",
    "published": "2026-12-04T23:36:57+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "2026 Championship Week college football odds, spreads, betting lines, times: Picks, predictions, best bets",
-   "link": "https://www.cbssports.com/betting/news/2026-championship-week-college-football-odds-spreads-betting-lines-times-picks-predictions-best-bets/",
-   "source": "CBS Sports",
-   "summary": "SportsLine's model has analyzed the Championship Week CFB schedule and locked in its conference title college football picks, predictions",
-   "published": "2026-12-04T23:32:52+00:00"
   },
   {
    "sport": "Soccer",
@@ -194,36 +218,12 @@
    "published": "2026-12-04T20:15:49+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Arsenal heavily featured in FIFPRO player workload report ahead of North London Derby against Tottenham",
-   "link": "https://www.cbssports.com/soccer/news/arsenal-fifpro-player-workload-report-north-london-derby-tottenham/",
-   "source": "CBS Sports",
-   "summary": "Manager Mikel Arteta acknowledged the club is making an improved effort to keep players fresh over the long campaign",
-   "published": "2026-12-04T19:50:21+00:00"
-  },
-  {
    "sport": "NFL",
    "title": "Justin Herbert practices again, trending toward playing Sunday for Chargers",
    "link": "https://www.nytimes.com/athletic/7836939/2026/12/04/chargers-justin-herbert-questionable-sunday-bucs/",
    "source": "The Athletic",
    "summary": "After missing last week's game and not practicing, Herbert practiced in full Thursday and Friday.",
    "published": "2026-12-04T19:08:25+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "With Michael Penix Jr. questionable, Andy Dalton could start for Falcons vs. Lions",
-   "link": "https://www.nytimes.com/athletic/7836977/2026/12/04/andy-dalton-falcons-quarterback-michael-penix-jr/",
-   "source": "The Athletic",
-   "summary": "Dalton, who joined the Falcons midseason, hasn't won a game as a starter since Week 3 of the 2024 season.",
-   "published": "2026-12-04T19:05:11+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL Week 13 expert picks, predictions, best bets: Can Bengals outlast Browns? Who takes Giants-49ers matchup?",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-13-expert-picks-predictions-best-bets-spreads-teasers/",
-   "source": "CBS Sports",
-   "summary": "Can the Borwns make the AFC North race interesting? Can Denver cover a two-touchdown spread? Will Carolina stay hot? CBSSports.com and SportsLine break down every single NFL game…",
-   "published": "2026-12-04T18:42:36+00:00"
   },
   {
    "sport": "NBA",
@@ -262,30 +262,44 @@
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "T0jLy4f8txU",
-   "title": "Tyrese Maxey’s Steal Sets Up VJ Edgecombe’s Fast-Break Alley-Oop💥",
-   "published": "2026-12-05T00:27:58+00:00"
+   "id": "nNRn0cKpTvo",
+   "title": "Cooper Flagg pulls up from deep to beat the 1st qtr buzzer 🚨",
+   "published": "2026-12-05T03:25:59+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "4OAu7F29wX0",
-   "title": "Munir Greig, Coronado vs. Monsignor Pace | Adidas 305 Classic",
-   "published": "2026-12-04T21:58:07+00:00"
+   "id": "5uLQZjNOxnw",
+   "title": "76ERS at HAWKS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 4, 2026",
+   "published": "2026-12-05T03:12:10+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "VSwp6Gs7bEw",
-   "title": "3-point trivia with Klay Thompson!",
-   "published": "2026-12-04T20:32:02+00:00"
+   "id": "k5tvDKwaJzI",
+   "title": "Chacho Womack, Petersburg vs. Martin Sibal, Columbus | Adidas 305 Classic",
+   "published": "2026-12-05T03:07:38+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "3Dt779OsigE",
-   "title": "The rationale behind some of the guesses were… questionable 🤨😂",
-   "published": "2026-12-04T20:31:08+00:00"
+   "id": "UUNcolMt_Jg",
+   "title": "Daniel Gafford comes down the lane for the poster!",
+   "published": "2026-12-05T03:03:19+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "dtUUL5ZhFxg",
+   "title": "Squads on \"upset alert\" 👀",
+   "published": "2026-12-05T02:02:32+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "D4VQ4itCM18",
+   "title": "Brock Purdy Questionable Against Giants + Seahawks on Upset Alert? | The NFL Report",
+   "published": "2026-12-05T01:12:09+00:00"
   },
   {
    "sport": "NFL",
@@ -300,20 +314,6 @@
    "id": "Hj51X074gcs",
    "title": "Bazooka Joe is keeping the main thing the main thing 🦅",
    "published": "2026-12-04T21:00:29+00:00"
-  },
-  {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "K5ZE-qS8D6w",
-   "title": "Coach Reid was hyped‼️",
-   "published": "2026-12-04T19:00:06+00:00"
-  },
-  {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "99mhTuVb7Pw",
-   "title": "Full Week 13 Game Previews | 2026 Season",
-   "published": "2026-12-04T18:00:16+00:00"
   },
   {
    "sport": "Soccer",
@@ -346,6 +346,20 @@
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
+   "id": "x7ZdzrstxkY",
+   "title": "🔥🔥",
+   "published": "2026-12-05T03:24:19+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "wW8D3vyrdgo",
+   "title": "What a start 😮‍💨",
+   "published": "2026-12-05T01:55:16+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
    "id": "ZsKF40vtIz8",
    "title": "Hour 4: Last SEC Championship Appearance",
    "published": "2026-12-05T00:11:40+00:00"
@@ -356,20 +370,6 @@
    "id": "vGyeCawAONo",
    "title": "'BITTERSWEET': Tim Tebow saddened by final SEC championship game before 24-team CFP | SportsCenter",
    "published": "2026-12-04T23:22:53+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "j2l-ze6ITTw",
-   "title": "If we’ve seen the last of Jeremiah Smith in CFB, what a ride it’s been 💔🥺 (🎥 Ohio State Football)",
-   "published": "2026-12-04T23:08:59+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "fa331RJMr5Y",
-   "title": "Hour 3: Marty & McGee Join the Show!",
-   "published": "2026-12-04T23:12:11+00:00"
   }
  ]
 }
