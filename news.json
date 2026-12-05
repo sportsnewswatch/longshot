@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-05T06:58:57.019855+00:00",
+ "updated": "2026-12-05T09:48:17.093232+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "Kilmarnock consider Bruce as next boss - gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6ly5eknj5vdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Veteran English manager linked with Kilmarnock, while Hearts have no worries about losing star player...",
+   "published": "2026-12-05T08:49:50+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "What I’m hearing about Sam Darnold’s struggles, Mike Tomlin’s future, Shedeur Sanders’ big chance",
+   "link": "https://www.nytimes.com/athletic/7837768/2026/12/05/nfl-news-rumors-updates/",
+   "source": "The Athletic",
+   "summary": "Plus, the big data value that's been brewing behind the scenes.",
+   "published": "2026-12-05T08:00:44+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Toone's England comeback a show of character",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
+   "published": "2026-12-05T08:00:37+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Who am I? Guess WSL star No 14",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Work out the identity of today's player in as few attempts as possible.",
+   "published": "2026-12-05T07:31:09+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Man-management is harder without full control of your club - Pulis",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "BBC Sport columnist Tony Pulis explains why psychology and man-management is still a big part of being a manager, but is more difficult in the modern game.",
+   "published": "2026-12-05T07:12:34+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Joey McGuire: Refs didn't match Texas Tech's, Utah's 'championship level' in Big 12 title game",
+   "link": "https://www.nytimes.com/athletic/7837958/2026/12/05/joey-mcguire-officials-texas-tech-utah-big-12/",
+   "source": "The Athletic",
+   "summary": "The coach decried a picked-up penalty flag after his Red Raiders let a 19-point lead slip away against the Utes in the Big 12 championship.",
+   "published": "2026-12-05T07:07:10+00:00"
+  },
   {
    "sport": "Soccer",
    "title": "Who am I? Plus today's other quizzes",
@@ -18,6 +66,14 @@
    "published": "2026-12-05T06:47:58+00:00"
   },
   {
+   "sport": "NBA",
+   "title": "NBA Cup winners and losers: Wemby-Cooper duel doesn't disappoint; 76ers' perfect clutch record is dead",
+   "link": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
+   "source": "CBS Sports",
+   "summary": "San Antonio and Atlanta advanced to the Cup semifinals with wins on Friday",
+   "published": "2026-12-05T06:41:56+00:00"
+  },
+  {
    "sport": "College Football",
    "title": "College Football Playoff takeaways: Utah secures bye, Boise State all but owns the G6 spot",
    "link": "https://www.nytimes.com/athletic/7834100/2026/12/05/college-football-conference-championship-playoff-scenarios-takeaways/",
@@ -27,10 +83,10 @@
   },
   {
    "sport": "College Football",
-   "title": "Utah is the Big 12 champion after withstanding everything Texas Tech gave it",
+   "title": "Utah already had its College Football Playoff spot, but the Big 12 title still meant everything",
    "link": "https://www.nytimes.com/athletic/7837818/2026/12/05/texas-tech-utah-big-12-championship-recap-analysis-playoff/",
    "source": "The Athletic",
-   "summary": "Texas Tech had Utah beat for much of the Big 12 title game ... until it didn't.",
+   "summary": "Playoff seeding didn't matter tonight. The Utes were only there to enjoy winning the final Big 12 title game.",
    "published": "2026-12-05T05:05:09+00:00"
   },
   {
@@ -98,14 +154,6 @@
    "published": "2026-12-05T00:45:37+00:00"
   },
   {
-   "sport": "College Football",
-   "title": "Utah vs. Texas Tech prediction, pick, odds, spread: Utes clash for Big 12 championship, CFP positioning",
-   "link": "https://www.cbssports.com/college-football/news/utah-texas-tech-prediction-pick-odds-spread-where-to-watch-live-big-12-championship-game-2026/",
-   "source": "CBS Sports",
-   "summary": "The Utes attempt to win their first Big 12 title against reigning champion Texas Tech",
-   "published": "2026-12-05T00:45:34+00:00"
-  },
-  {
    "sport": "Soccer",
    "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
    "link": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss",
@@ -114,28 +162,12 @@
    "published": "2026-12-04T23:36:57+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Bradford beat seventh-tier Wimborne to book third-round spot",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Bradford City beat seventh-tier Wimborne Town 2-0 in the second round of the FA Cup to advance to the third round.",
-   "published": "2026-12-04T23:23:04+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "76ers vs. Hawks odds, picks, NBA Cup predictions, time: Use Polymarket promo code CBSSPORTS for $25 bonus",
    "link": "https://www.cbssports.com/prediction/news/76ers-vs-hawks-odds-picks-nba-cup-predictions-time-use-polymarket-promo-code-cbssports-for-25-bonus/",
    "source": "CBS Sports",
    "summary": "See the latest odds, picks, and predictions for Atlanta Hawks vs. Philadelphia 76ers in Friday's NBA Cup quarterfinals.",
    "published": "2026-12-04T22:52:16+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "European giants eye Donnarumma - Saturday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Manchester City look to retain Gianluigi Donnarumma amid European interest, Liverpool weigh up whether to sign Ronald Araujo permanently and Napoli eye Aston Villa's Tammy Abraham.",
-   "published": "2026-12-04T22:51:24+00:00"
   },
   {
    "sport": "NFL",
@@ -152,22 +184,6 @@
    "source": "The Athletic",
    "summary": "The Rams will have 10 days between games in order for Garrett to attempt to heal.",
    "published": "2026-12-04T22:06:36+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Wilfried Nancy joins LAFC as head coach in return to MLS",
-   "link": "https://www.cbssports.com/soccer/news/wilfried-nancy-joins-lafc-as-head-coach-in-return-to-mls/",
-   "source": "CBS Sports",
-   "summary": "The former Montreal and Columbus boss is back in MLS after an unsuccessful stint at Celtic",
-   "published": "2026-12-04T22:03:03+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Saudi official Alalshikh to revive interest in Derby takeover",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Saudi Arabia government official Turki Alalshikh prepares to revive his interest in completing a takeover of Championship side Derby County.",
-   "published": "2026-12-04T21:58:19+00:00"
   },
   {
    "sport": "NFL",
@@ -218,14 +234,6 @@
    "published": "2026-12-04T20:15:49+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "Justin Herbert practices again, trending toward playing Sunday for Chargers",
-   "link": "https://www.nytimes.com/athletic/7836939/2026/12/04/chargers-justin-herbert-questionable-sunday-bucs/",
-   "source": "The Athletic",
-   "summary": "After missing last week's game and not practicing, Herbert practiced in full Thursday and Friday.",
-   "published": "2026-12-04T19:08:25+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "NBA quarter-mark grades for every West team: Spurs, Lakers cruising along; Thunder decimated by injuries",
    "link": "https://www.cbssports.com/nba/news/nba-quarter-mark-grades-western-conference/",
@@ -248,44 +256,36 @@
    "source": "The Athletic",
    "summary": "Struggling to find the perfect gift for a sports fan? Here are some ideas that we personally own, want or plan to give.",
    "published": "2026-12-04T15:27:30+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Portland is ponying up for the Trail Blazers, yet Tom Dundon looks a gift horse in the mouth",
-   "link": "https://www.nytimes.com/athletic/7835785/2026/12/04/tom-dundon-trail-blazers-arena-moda-center-renovations/",
-   "source": "The Athletic",
-   "summary": "Portland has shown it is willing to work with the Blazers. In fact, the city has been creative in doing so. Is it going both ways?",
-   "published": "2026-12-04T15:00:35+00:00"
   }
  ],
  "videos": [
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "v3RHhdqLEl8",
-   "title": "Cooper Flagg spins down the lane for the flush!",
-   "published": "2026-12-05T06:12:25+00:00"
+   "id": "3yzuH9mJBuw",
+   "title": "EXTENDED: SPURS at MAVERICKS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 4, 2026",
+   "published": "2026-12-05T07:50:32+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "YnqHfi-apZ4",
-   "title": "Victor Wembanyama DOMINATED with 40 PTS in NBA Cup Quarterfinal vs Mavericks | December 4, 2026",
-   "published": "2026-12-05T05:57:30+00:00"
+   "id": "Uw5_fRgg_wo",
+   "title": "NBA's Top 10 Plays of the Night | December 4, 2026",
+   "published": "2026-12-05T07:48:16+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "vXl6Jr6WmIo",
-   "title": "Cooper Flagg Makes HISTORY! 2nd-Youngest EVER to Reach 2,000 Career Points | December 4, 2026",
-   "published": "2026-12-05T05:55:33+00:00"
+   "id": "tDtNo4ZHITI",
+   "title": "Daniel Gafford with high praise for Cooper Flagg 👏",
+   "published": "2026-12-05T07:14:29+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "oYtlvxrMab0",
-   "title": "Wemby and Dylan Harper showing each other love 👏",
-   "published": "2026-12-05T05:51:29+00:00"
+   "id": "3D3W9K5H_YY",
+   "title": "NBA's Nightly Recap | December 4, 2026",
+   "published": "2026-12-05T07:07:25+00:00"
   },
   {
    "sport": "NFL",
@@ -318,6 +318,13 @@
   {
    "sport": "Soccer",
    "channel": "Premier League",
+   "id": "vKm7qbAx2gk",
+   "title": "FPL Deadline Countdown | Last-Minute Advice | GW14",
+   "published": "2026-12-04T10:06:05+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
    "id": "4cXqjfHU7Nk",
    "title": "That Is RIDICULOUS Nicolas Jackson 🤩",
    "published": "2026-12-04T16:30:35+00:00"
@@ -335,13 +342,6 @@
    "id": "ZXKusCB2wXQ",
    "title": "How Does Hull City Create Chances With Low Possession? 🤨",
    "published": "2026-12-04T11:50:34+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "gVsM9XAp4y8",
-   "title": "UNBELIEVABLE Save From Antonin Kinsky! 🧤",
-   "published": "2026-12-04T11:40:27+00:00"
   },
   {
    "sport": "College Football",
