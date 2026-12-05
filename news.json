@@ -1,37 +1,181 @@
 {
- "updated": "2026-12-05T12:51:46.320023+00:00",
+ "updated": "2026-12-05T15:40:34.926371+00:00",
  "items": [
   {
    "sport": "Soccer",
-   "title": "Listen: Off the Ball",
-   "link": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_scotland_fm?at_medium=RSS&at_campaign=rss",
+   "title": "Manchester United fans block team bus at training ground, match against Coventry officially delayed",
+   "link": "https://www.cbssports.com/soccer/news/manchester-united-fans-block-team-bus-training-ground-match-against-coventry-officially-delayed/",
+   "source": "CBS Sports",
+   "summary": "Protesters have prevented the Manchester United team bus from departing for Old Trafford, putting Saturday's match against Coventry into peril",
+   "published": "2026-12-05T15:24:45+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Chelsea's 'most complete' performance of season - Alonso",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1nvx84mjo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "The most petty and ill-informed football show on radio.",
-   "published": "2026-12-05T14:00:00+00:00"
+   "summary": "Chelsea manager Xabi Alonso says his sides 3-0 victory over Liverpool was their \"most complete performance\" of the season.",
+   "published": "2026-12-05T15:12:29+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Where Cowboys playoff chances stand entering NFL Week 13, according to Kalshi",
+   "link": "https://www.cbssports.com/prediction/news/where-cowboys-playoff-chances-stand-entering-nfl-week-13-according-to-kalshi/",
+   "source": "CBS Sports",
+   "summary": "Kalshi's trading prices list the Dallas Cowboys as a long shot to reach the playoffs",
+   "published": "2026-12-05T15:12:28+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Where Seahawks playoff chances stand entering NFL Week 13, according to Kalshi",
+   "link": "https://www.cbssports.com/prediction/news/where-seahawks-playoff-chances-stand-entering-nfl-week-13-according-to-kalshi/",
+   "source": "CBS Sports",
+   "summary": "Kalshi's trading prices suggest the Seattle Seahawks may not reach the playoffs as defending Super Bowl champions",
+   "published": "2026-12-05T15:11:06+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Most important Week 13 NFL matchups for playoff picture: Texans face another must-win, Rams in big spot",
+   "link": "https://www.cbssports.com/nfl/news/important-week-13-nfl-matchups-playoff-picture-texans-rams/",
+   "source": "CBS Sports",
+   "summary": "Week 13 features several crucial matchups, none more important than Steelers-Texans",
+   "published": "2026-12-05T15:09:08+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "First-half display not at expected 'standards' - Iraola",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cvlyj5dp04peo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Liverpool manager Andoni Iraola admits his side's performance in the first half was not up to the \"standards\" expected after they lost 3-0 against Chelsea at Stamford Bridge.",
+   "published": "2026-12-05T15:04:48+00:00"
   },
   {
    "sport": "College Football",
-   "title": "Is Dr Pepper's college football contest done for? Don't give up on the Tuition Toss yet",
-   "link": "https://www.nytimes.com/athletic/7837302/2026/12/05/dr-pepper-college-football-contest-future/",
+   "title": "The Onion will save college football, or at least the bowls, or at least one San Diego afternoon",
+   "link": "https://www.nytimes.com/athletic/7838433/2026/12/05/the-onion-holiday-bowl-sponsor/",
    "source": "The Athletic",
-   "summary": "Will the Dr Pepper Tuition Toss live to see another chest pass after conference championship games are no more?",
-   "published": "2026-12-05T12:00:57+00:00"
+   "summary": "The Onion is filming five ads that will run during the game broadcast, with iconic Super Bowl commercials as an inspiration.",
+   "published": "2026-12-05T15:02:53+00:00"
   },
   {
    "sport": "College Football",
-   "title": "How to watch the 2026 College Football Playoff rankings selection show",
-   "link": "https://www.nytimes.com/athletic/7837143/2026/12/05/college-football-playoff-cfp-final-rankings-selection-show/",
-   "source": "The Athletic",
-   "summary": "Here's how to tune in live for ESPN's conclusive CFP rankings reveal.",
-   "published": "2026-12-05T12:00:11+00:00"
+   "title": "Devon Dampier for Heisman? Utah quarterback makes emphatic case with historic Big 12 title game performance",
+   "link": "https://www.cbssports.com/college-football/news/devon-dampier-heisman-trophy-utah-big-12-championship-jeremiah-smith/",
+   "source": "CBS Sports",
+   "summary": "An epic 19-point comeback capped an undefeated season for the Utes, giving Dampier a strong Heisman case vs. Ohio State's Jeremiah Smith",
+   "published": "2026-12-05T14:58:22+00:00"
   },
   {
    "sport": "College Football",
-   "title": "2026 College Football Playoff projections: Latest odds for 12-team bracket",
-   "link": "https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/",
-   "source": "The Athletic",
-   "summary": "",
-   "published": "2026-12-05T12:00:10+00:00"
+   "title": "Use DraftKings promo code to get $150 in bonus bets for Texas-Georgia, Indiana-UCLA, college football betting",
+   "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-texas-georgia-indiana-ucla-college-football-betting/",
+   "source": "CBS Sports",
+   "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for Championship Weekend college football betting on Saturday",
+   "published": "2026-12-05T14:49:25+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Bolton beat Blackburn to end winless home run",
+   "link": "https://www.bbc.co.ukundefined/?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Bolton end a five-game winless home run as a strong first-half performance helps them to a well-earned Championship victory over Blackburn.",
+   "published": "2026-12-05T14:48:27+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Texas-Georgia, Indiana-UCLA, college football",
+   "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-texas-georgia-indiana-ucla-college-football/",
+   "source": "CBS Sports",
+   "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football betting on Saturday",
+   "published": "2026-12-05T14:46:32+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Nightmare for Barcola and Caicedo runs show - Chelsea v Liverpool player ratings",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c3pw40qpy217o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Chelsea beat 10-man Liverpool 3-0 thanks to goals from Moises Caicedo, Emmanuel Emegha and Estevao - here's how we rated the players, and how you rated them.",
+   "published": "2026-12-05T14:34:01+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Use FanDuel promo code to get $200 bonus bets by targeting Georgia vs. Texas, college football on Saturday",
+   "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-georgia-vs-texas-college-football-saturday/",
+   "source": "CBS Sports",
+   "summary": "Sign up and bet with the latest FanDuel promo code on Saturday to get your bonus bets",
+   "published": "2026-12-05T14:26:34+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Texas-Georgia, Indiana-UCLA, college football",
+   "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-texas-georgia-indiana-ucla-college-football/",
+   "source": "CBS Sports",
+   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Saturday's games",
+   "published": "2026-12-05T14:23:23+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Week 13 underrated games: 3 under-the-radar games with playoff implications on the line",
+   "link": "https://www.cbssports.com/nfl/news/week-13-underrated-games-playoff-implications-49ers-giants-steelers-texans/",
+   "source": "CBS Sports",
+   "summary": "A look at three games to keep up with this weekend",
+   "published": "2026-12-05T14:15:36+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "NBA Cup winners and losers: Wemby-Flagg duel doesn't disappoint; 76ers' perfect clutch record is dead",
+   "link": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
+   "source": "CBS Sports",
+   "summary": "San Antonio and Atlanta advanced to the Cup semifinals with wins on Friday",
+   "published": "2026-12-05T14:08:08+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Man Utd fans try to stop team leaving training ground",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "A group of Manchester United fans are at the club's Carrington training ground and plan to block the team's departure for Saturday's Premier League match at Old Trafford.",
+   "published": "2026-12-05T14:07:49+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Shame on Ohio State: Buckeyes ditching Bowl Season helps accelerate traditional postseason's slow death",
+   "link": "https://www.cbssports.com/college-football/news/ohio-state-opts-out-bowl-game-2026-postseason-death/",
+   "source": "CBS Sports",
+   "summary": "The Buckeyes cited roster concerns and the transfer portal for passing on a postseason opportunity Friday",
+   "published": "2026-12-05T14:04:24+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Indiana vs. UCLA odds, Big Ten Championship picks, time: Use Polymarket promo code CBSSPORTS for $25 bonus",
+   "link": "https://www.cbssports.com/prediction/news/indiana-vs-ucla-odds-big-ten-championship-picks-time-use-polymarket-promo-code-cbssports-for-25-bonus/",
+   "source": "CBS Sports",
+   "summary": "See the latest odds, picks, and predictions for Indiana vs. UCLA in the 2026 Big Ten Championship",
+   "published": "2026-12-05T14:02:22+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "All done deals from September-December 2026",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
+   "published": "2026-12-05T13:44:24+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Steelers vs. Texans: Predicting which team will win pivotal AFC showdown with playoffs looming",
+   "link": "https://www.cbssports.com/nfl/news/steelers-vs-texans-preview-how-to-watch-odds-prediction/",
+   "source": "CBS Sports",
+   "summary": "How to watch and a full preview ahead of the Week 13 matchup",
+   "published": "2026-12-05T13:24:30+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Patriots vs. Bills: How to watch AFC East matchup as Buffalo looks to even the score",
+   "link": "https://www.cbssports.com/nfl/news/patriots-vs-bills-how-to-watch-odds-spread-prediction-preview/",
+   "source": "CBS Sports",
+   "summary": "Everything you need to know to catch the game",
+   "published": "2026-12-05T13:14:28+00:00"
   },
   {
    "sport": "Soccer",
@@ -50,46 +194,6 @@
    "published": "2026-12-05T11:00:45+00:00"
   },
   {
-   "sport": "College Football",
-   "title": "Ohio State-Alabama, and every bowl matchup like it, is gone and never coming back",
-   "link": "https://www.nytimes.com/athletic/7837618/2026/12/05/college-football-bowls-ohio-state-alabama/",
-   "source": "The Athletic",
-   "summary": "People can’t get enough college football around the holidays. Unfortunately, the sport's big brands don't all seem to share the sentiment.",
-   "published": "2026-12-05T11:00:07+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "O'Neill 'confident' NI will qualify for Euro 2028",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Northern Ireland manager Michael O'Neill says his side \"have a real chance\" to qualify for Euro 2028.",
-   "published": "2026-12-05T10:17:27+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "One game from Brazil - can Republic of Ireland reach World Cup?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Captain Katie McCabe said it would be \"right up there\" if the Republic of Ireland can reach consecutive World Cups with a play-off victory over Poland on Saturday.",
-   "published": "2026-12-05T10:09:37+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Wales eyeing history again in World Cup bid",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Two years since securing qualification to a first major tournament, Wales have their eyes on history once more against Norway in Oslo.",
-   "published": "2026-12-05T10:06:03+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Kilmarnock consider Bruce as next boss - gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6ly5eknj5vdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Veteran English manager linked with Kilmarnock, while Hearts have no worries about losing star player...",
-   "published": "2026-12-05T08:49:50+00:00"
-  },
-  {
    "sport": "NFL",
    "title": "What I’m hearing about Sam Darnold’s struggles, Mike Tomlin’s future, Shedeur Sanders’ big chance",
    "link": "https://www.nytimes.com/athletic/7837768/2026/12/05/nfl-news-rumors-updates/",
@@ -98,108 +202,12 @@
    "published": "2026-12-05T08:00:44+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Toone's England comeback a show of character",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-   "published": "2026-12-05T08:00:37+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Podcast: Ex-Motherwell boss Askou on transformational year",
-   "link": "https://www.bbc.co.uk/sounds/play/p0prh6tq?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Jens Berthel Askou discusses culture, coaching and the season that changed Motherwell.",
-   "published": "2026-12-05T08:00:00+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Joey McGuire: Refs didn't match Texas Tech's, Utah's 'championship level' in Big 12 title game",
-   "link": "https://www.nytimes.com/athletic/7837958/2026/12/05/joey-mcguire-officials-texas-tech-utah-big-12/",
-   "source": "The Athletic",
-   "summary": "The coach decried a picked-up penalty flag after his Red Raiders let a 19-point lead slip away against the Utes in the Big 12 championship.",
-   "published": "2026-12-05T07:07:10+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "NBA Cup winners and losers: Wemby-Cooper duel doesn't disappoint; 76ers' perfect clutch record is dead",
-   "link": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
-   "source": "CBS Sports",
-   "summary": "San Antonio and Atlanta advanced to the Cup semifinals with wins on Friday",
-   "published": "2026-12-05T06:41:56+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "College Football Playoff takeaways: Utah secures bye, Boise State all but owns the G6 spot",
-   "link": "https://www.nytimes.com/athletic/7834100/2026/12/05/college-football-conference-championship-playoff-scenarios-takeaways/",
-   "source": "The Athletic",
-   "summary": "As confetti falls and trophies are hoisted around the country this weekend, we're tracking what every result means for the CFP.",
-   "published": "2026-12-05T05:35:34+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Utah already had its College Football Playoff spot, but the Big 12 title still meant everything",
-   "link": "https://www.nytimes.com/athletic/7837818/2026/12/05/texas-tech-utah-big-12-championship-recap-analysis-playoff/",
-   "source": "The Athletic",
-   "summary": "Playoff seeding didn't matter tonight. The Utes were only there to enjoy winning the final Big 12 title game.",
-   "published": "2026-12-05T05:05:09+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "College football picks: Predictions against the spread, odds, betting lines for conference championship games",
-   "link": "https://www.cbssports.com/college-football/news/college-football-picks-predictions-betting-lines-odds-top-25-conference-championship-game-picks/",
-   "source": "CBS Sports",
-   "summary": "A closer look at the top games for conference championship week",
-   "published": "2026-12-05T04:28:01+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "2026 NFL playoff forecast for every team: Latest odds and updates",
-   "link": "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/team-forecast-projections/",
-   "source": "The Athletic",
-   "summary": "",
-   "published": "2026-12-05T02:01:23+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL Week 13 injury report: 49ers' Deebo Samuel out, Jaguars missing key pieces on offense",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-missing-key-pieces/",
-   "source": "CBS Sports",
-   "summary": "Get the latest Week 13 injury updates on Brock Purdy, Joe Burrow, Will Anderson Jr., the banged-up Giants and other notable NFL players",
-   "published": "2026-12-05T01:36:44+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "76ers vs. Hawks odds, picks, NBA Cup predictions, time: Use Polymarket promo code CBSSPORTS for $25 bonus",
    "link": "https://www.cbssports.com/prediction/news/76ers-vs-hawks-odds-picks-nba-cup-predictions-time-use-polymarket-promo-code-cbssports-for-25-bonus/",
    "source": "CBS Sports",
    "summary": "See the latest odds, picks, and predictions for Atlanta Hawks vs. Philadelphia 76ers in Friday's NBA Cup quarterfinals.",
    "published": "2026-12-04T22:52:16+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Joe Burrow injury update: QB left practice early, but Bengals still 'feel good' about his chances of playing",
-   "link": "https://www.cbssports.com/nfl/news/joe-burrow-injury-update-qb-left-practice-early-bengals-feel-good-chances-playing/",
-   "source": "CBS Sports",
-   "summary": "The Bengals operated with an abundance of caution after the team's transition to practicing outdoors to indoors.",
-   "published": "2026-12-04T22:39:01+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Myles Garrett doesn't expect to miss 49ers game, but considered week-to-week",
-   "link": "https://www.nytimes.com/athletic/7837340/2026/12/04/myles-garrett-rams-injury-update-hamstring/",
-   "source": "The Athletic",
-   "summary": "The Rams will have 10 days between games in order for Garrett to attempt to heal.",
-   "published": "2026-12-04T22:06:36+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
-   "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-spreads-lines-best-bets-for-week-13-2026/",
-   "source": "CBS Sports",
-   "summary": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
-   "published": "2026-12-04T21:52:20+00:00"
   },
   {
    "sport": "NBA",
@@ -216,14 +224,6 @@
    "source": "CBS Sports",
    "summary": "Embiid was blunt about his mental state as he sat for prolonged periods in recent seasons with knee problems",
    "published": "2026-12-04T21:27:31+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "49ers QB Brock Purdy questionable to return vs. Giants with wife expecting second child",
-   "link": "https://www.nytimes.com/athletic/7837226/2026/12/04/brock-purdy-49ers-quarterback-giants-mac-jones/",
-   "source": "The Athletic",
-   "summary": "Brock Purdy missed last week's game with an ankle injury but remains one of the leading contenders for the NFL's MVP award.",
-   "published": "2026-12-04T21:03:13+00:00"
   },
   {
    "sport": "NBA",
@@ -262,6 +262,13 @@
   {
    "sport": "NBA",
    "channel": "NBA",
+   "id": "T8JonIgDqsk",
+   "title": "When Klay Thompson Dropped 60 PTS In 3 Quarters… On Just 11 Dribbles 🤯",
+   "published": "2026-12-05T14:00:34+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
    "id": "3yzuH9mJBuw",
    "title": "EXTENDED: SPURS at MAVERICKS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 4, 2026",
    "published": "2026-12-05T07:50:32+00:00"
@@ -281,11 +288,11 @@
    "published": "2026-12-05T07:14:29+00:00"
   },
   {
-   "sport": "NBA",
-   "channel": "NBA",
-   "id": "3D3W9K5H_YY",
-   "title": "NBA's Nightly Recap | December 4, 2026",
-   "published": "2026-12-05T07:07:25+00:00"
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "Ke1ToSSdCjk",
+   "title": "Matthew Golden builds the Ultimate Wide Receiver @MatthewGolden22 @packers",
+   "published": "2026-12-05T15:00:01+00:00"
   },
   {
    "sport": "NFL",
@@ -307,13 +314,6 @@
    "id": "gyy7RSJWBUs",
    "title": "Joe Milton's family was so proud of him and his win against his former team  💚",
    "published": "2026-12-04T23:00:27+00:00"
-  },
-  {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "Hj51X074gcs",
-   "title": "Bazooka Joe is keeping the main thing the main thing 🦅",
-   "published": "2026-12-04T21:00:29+00:00"
   },
   {
    "sport": "Soccer",
@@ -346,30 +346,30 @@
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "BKHWidib_ys",
-   "title": "Big 12 Champions 🏆 Devon Dampier reacts to Utah's 19-PT comeback vs. Texas Tech | SportsCenter",
-   "published": "2026-12-05T05:52:27+00:00"
+   "id": "7RTwidE5J_k",
+   "title": "Desmond Howard weighs in on the conversation of the future of Kyle Whittingham at Michigan",
+   "published": "2026-12-05T15:26:02+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "4q3iT5VgsS4",
-   "title": "Texas Tech Red Raiders vs. Utah Utes | Big 12 Championship Highlights | ESPN College Football",
-   "published": "2026-12-05T05:36:12+00:00"
+   "id": "imIzOsUQFOw",
+   "title": "So much history 😮",
+   "published": "2026-12-05T15:26:00+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "663rIAZIs8Q",
-   "title": "Devon Dampier getting Heisman chants 🗣️",
-   "published": "2026-12-05T05:28:47+00:00"
+   "id": "9RNREmiHrGI",
+   "title": "Saban knows coach talk when he hears it 😂",
+   "published": "2026-12-05T15:24:26+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "os2Ojem7GeI",
-   "title": "UTAH COMPLETES THE 19-POINT COMEBACK TO WIN THE BIG 12 TITLE 34-33!",
-   "published": "2026-12-05T05:28:29+00:00"
+   "id": "eyBQ0l7wnzo",
+   "title": "Bob Chesney is no stranger to hard work 💪",
+   "published": "2026-12-05T15:24:08+00:00"
   }
  ]
 }
