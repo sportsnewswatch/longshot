@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-05T03:54:37.066291+00:00",
+ "updated": "2026-12-05T06:58:57.019855+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr4gnv1ld82no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Test your football knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "published": "2026-12-05T06:53:35+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
+   "published": "2026-12-05T06:47:58+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "College Football Playoff takeaways: Utah secures bye, Boise State all but owns the G6 spot",
+   "link": "https://www.nytimes.com/athletic/7834100/2026/12/05/college-football-conference-championship-playoff-scenarios-takeaways/",
+   "source": "The Athletic",
+   "summary": "As confetti falls and trophies are hoisted around the country this weekend, we're tracking what every result means for the CFP.",
+   "published": "2026-12-05T05:35:34+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Utah is the Big 12 champion after withstanding everything Texas Tech gave it",
+   "link": "https://www.nytimes.com/athletic/7837818/2026/12/05/texas-tech-utah-big-12-championship-recap-analysis-playoff/",
+   "source": "The Athletic",
+   "summary": "Texas Tech had Utah beat for much of the Big 12 title game ... until it didn't.",
+   "published": "2026-12-05T05:05:09+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "College football picks: Predictions against the spread, odds, betting lines for conference championship games",
+   "link": "https://www.cbssports.com/college-football/news/college-football-picks-predictions-betting-lines-odds-top-25-conference-championship-game-picks/",
+   "source": "CBS Sports",
+   "summary": "A closer look at the top games for conference championship week",
+   "published": "2026-12-05T04:28:01+00:00"
+  },
   {
    "sport": "College Football",
    "title": "College football bowl projections: How Ohio State's opt-out alters the entire schedule",
@@ -64,30 +104,6 @@
    "source": "CBS Sports",
    "summary": "The Utes attempt to win their first Big 12 title against reigning champion Texas Tech",
    "published": "2026-12-05T00:45:34+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "When Notre Dame skipped a bowl, it made the CFP the next year. Ohio State must now follow suit",
-   "link": "https://www.nytimes.com/athletic/7837610/2026/12/04/ohio-state-football-bowl-opt-out-college-football-playoff/",
-   "source": "The Athletic",
-   "summary": "Agree or disagree with Ohio State's decision, one thing is clear: The stakes have been raised to maximize the offseason.",
-   "published": "2026-12-05T00:43:51+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Chip Kelly agrees to return to Oregon as offensive coordinator: Source",
-   "link": "https://www.nytimes.com/athletic/7837617/2026/12/04/oregon-chip-kelly-offensive-coordinator-return/",
-   "source": "The Athletic",
-   "summary": "Kelly spent the 2026 season as Northwestern's offensive coordinator and was the Ducks' offensive coordinator in 2007 and 2008.",
-   "published": "2026-12-05T00:25:09+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Jim Mora sues Colorado State for breach of contract after being fired for cause",
-   "link": "https://www.nytimes.com/athletic/7837504/2026/12/04/jim-mora-lawsuit-colorado-state-firing/",
-   "source": "The Athletic",
-   "summary": "The suit said Mora \"vehemently denied engaging in any alleged misconduct\" and the coach was given little time to respond to complaints.",
-   "published": "2026-12-04T23:38:06+00:00"
   },
   {
    "sport": "Soccer",
@@ -154,14 +170,6 @@
    "published": "2026-12-04T21:58:19+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Livingston come from behind to beat Raith Rovers",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Watch the goals as Livingston recover from a deficit to beat Raith Rovers in the Scottish Championship.",
-   "published": "2026-12-04T21:55:35+00:00"
-  },
-  {
    "sport": "NFL",
    "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
    "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-spreads-lines-best-bets-for-week-13-2026/",
@@ -192,14 +200,6 @@
    "source": "The Athletic",
    "summary": "Brock Purdy missed last week's game with an ankle injury but remains one of the leading contenders for the NFL's MVP award.",
    "published": "2026-12-04T21:03:13+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Bristol Rovers appoint Evatt as boss",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal.",
-   "published": "2026-12-04T20:48:21+00:00"
   },
   {
    "sport": "NBA",
@@ -262,30 +262,30 @@
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "nNRn0cKpTvo",
-   "title": "Cooper Flagg pulls up from deep to beat the 1st qtr buzzer 🚨",
-   "published": "2026-12-05T03:25:59+00:00"
+   "id": "v3RHhdqLEl8",
+   "title": "Cooper Flagg spins down the lane for the flush!",
+   "published": "2026-12-05T06:12:25+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "5uLQZjNOxnw",
-   "title": "76ERS at HAWKS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 4, 2026",
-   "published": "2026-12-05T03:12:10+00:00"
+   "id": "YnqHfi-apZ4",
+   "title": "Victor Wembanyama DOMINATED with 40 PTS in NBA Cup Quarterfinal vs Mavericks | December 4, 2026",
+   "published": "2026-12-05T05:57:30+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "k5tvDKwaJzI",
-   "title": "Chacho Womack, Petersburg vs. Martin Sibal, Columbus | Adidas 305 Classic",
-   "published": "2026-12-05T03:07:38+00:00"
+   "id": "vXl6Jr6WmIo",
+   "title": "Cooper Flagg Makes HISTORY! 2nd-Youngest EVER to Reach 2,000 Career Points | December 4, 2026",
+   "published": "2026-12-05T05:55:33+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "UUNcolMt_Jg",
-   "title": "Daniel Gafford comes down the lane for the poster!",
-   "published": "2026-12-05T03:03:19+00:00"
+   "id": "oYtlvxrMab0",
+   "title": "Wemby and Dylan Harper showing each other love 👏",
+   "published": "2026-12-05T05:51:29+00:00"
   },
   {
    "sport": "NFL",
@@ -346,30 +346,30 @@
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "x7ZdzrstxkY",
-   "title": "🔥🔥",
-   "published": "2026-12-05T03:24:19+00:00"
+   "id": "BKHWidib_ys",
+   "title": "Big 12 Champions 🏆 Devon Dampier reacts to Utah's 19-PT comeback vs. Texas Tech | SportsCenter",
+   "published": "2026-12-05T05:52:27+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "wW8D3vyrdgo",
-   "title": "What a start 😮‍💨",
-   "published": "2026-12-05T01:55:16+00:00"
+   "id": "4q3iT5VgsS4",
+   "title": "Texas Tech Red Raiders vs. Utah Utes | Big 12 Championship Highlights | ESPN College Football",
+   "published": "2026-12-05T05:36:12+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "ZsKF40vtIz8",
-   "title": "Hour 4: Last SEC Championship Appearance",
-   "published": "2026-12-05T00:11:40+00:00"
+   "id": "663rIAZIs8Q",
+   "title": "Devon Dampier getting Heisman chants 🗣️",
+   "published": "2026-12-05T05:28:47+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "vGyeCawAONo",
-   "title": "'BITTERSWEET': Tim Tebow saddened by final SEC championship game before 24-team CFP | SportsCenter",
-   "published": "2026-12-04T23:22:53+00:00"
+   "id": "os2Ojem7GeI",
+   "title": "UTAH COMPLETES THE 19-POINT COMEBACK TO WIN THE BIG 12 TITLE 34-33!",
+   "published": "2026-12-05T05:28:29+00:00"
   }
  ]
 }
