@@ -1,37 +1,149 @@
 {
- "updated": "2026-12-06T15:39:38.432087+00:00",
+ "updated": "2026-12-06T18:41:31.912229+00:00",
  "items": [
   {
    "sport": "Soccer",
-   "title": "Listen: Sportsound with guests Scott Allan, Callum Davidson & Ryan Jack",
-   "link": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_scotland_fm?at_medium=RSS&at_campaign=rss",
+   "title": "Watch: FA Cup second round highlights",
+   "link": "https://www.bbc.co.uk/iplayer/episode/m0035b8l?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "Comprehensive coverage of Scottish sport, including live and exclusive commentary.",
-   "published": "2026-12-06T17:00:00+00:00"
+   "summary": "Jason Mohammad presents highlights from the second round of the FA Cup.",
+   "published": "2026-12-06T19:01:00+00:00"
   },
   {
    "sport": "NFL",
-   "title": "Week 13 NFL betting promos: Claim almost $4,000 in bonuses from betting apps, sportsbooks for Sunday, Dec. 6",
-   "link": "https://www.cbssports.com/betting/news/week-13-nfl-betting-promos-claim-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-sunday-dec-6/",
-   "source": "CBS Sports",
-   "summary": "Top Week 13 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-   "published": "2026-12-06T15:35:35+00:00"
+   "title": "Michael Penix Jr. questionable to return for Falcons with shoulder injury",
+   "link": "https://www.nytimes.com/athletic/7841567/2026/12/06/michael-penix-falcons-shoulder-injury-andy-dalton/",
+   "source": "The Athletic",
+   "summary": "Sixteen-year veteran Andy Dalton came on in Penix’s place after the QB was injured on the first series against the Lions.",
+   "published": "2026-12-06T18:33:58+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Who was snubbed from the College Football Playoff? Cases for New Mexico, USC and more",
+   "link": "https://www.nytimes.com/athletic/7840852/2026/12/06/college-football-playoff-snubs-new-mexico-usc/",
+   "source": "The Athletic",
+   "summary": "Should New Mexico have gotten the Group of 6 bid over Boise State? USC is likely having pangs of regret about its no-show at Wisconsin.",
+   "published": "2026-12-06T18:30:33+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "How Tottenham and Arsenal's players rated in their 1-1 Premier League draw.",
+   "published": "2026-12-06T18:29:57+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Luton score four in FA Cup win over Fylde",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c3vg2nxv9djgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Jack Wilshere's Luton Town reach the FA Cup third round with a 4-2 victory over National League side Fylde.",
+   "published": "2026-12-06T18:26:09+00:00"
   },
   {
    "sport": "NFL",
-   "title": "Week 13 NFL odds, lines, totals, spreads for every game, including Browns-Bengals, Bears-Jaguars, 49ers-Giants",
-   "link": "https://www.cbssports.com/betting/news/week-13-nfl-odds-betting-lines-spreads-totals/",
+   "title": "Commanders' Jayden Daniels returns to game vs. Titans despite ankle injury",
+   "link": "https://www.nytimes.com/athletic/7841518/2026/12/06/jayden-daniels-commanders-ankle-injury/",
+   "source": "The Athletic",
+   "summary": "Daniels initially jogged to the bench before grabbing his left ankle in pain.",
+   "published": "2026-12-06T18:17:39+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "College Football Playoff title odds: Georgia enters as favorite ahead of Notre Dame, Texas",
+   "link": "https://www.nytimes.com/athletic/7841261/2026/12/06/college-football-playoff-odds-georgia-notre-dame-texas/",
+   "source": "The Athletic",
+   "summary": "After the CFP bracket reveal on Sunday, Georgia is the favorite to win the national title. The Bulldogs are clearly ahead of the field.",
+   "published": "2026-12-06T18:11:23+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Texans vs. Steelers odds, NFL Week 13 predictions: Sunday Night Football first touchdown scorer picks",
+   "link": "https://www.cbssports.com/prediction/news/texans-vs-steelers-odds-nfl-week-13-predictions-sunday-night-football-first-touchdown-scorer-picks/",
    "source": "CBS Sports",
-   "summary": "See the latest Week 13 NFL odds, spreads, moneylines and totals for every game, including Browns-Bengals, Steelers-Texans and Seahawks-Cowboys.",
-   "published": "2026-12-06T15:32:06+00:00"
+   "summary": "Here are our top picks for first touchdown prediction markets on Week 13's Houston Texans vs. Pittsburgh Steelers matchup",
+   "published": "2026-12-06T18:11:14+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Co-hosts Scotland draw Denmark & Switzerland in Euro 2028 qualifying",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwg5r4728r92o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Scotland will face Denmark, Switzerland, Latvia and Malta in Euro 2028 qualifying as the co-hosts attempt to reach their own tournament.",
+   "published": "2026-12-06T18:06:02+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Avoiding Georgia is main CFP drama; Curt Cignetti is Sunday’s big (and loud) loser",
+   "link": "https://www.nytimes.com/athletic/7841145/2026/12/06/college-football-playoff-bracket-indiana-curt-cignetti-georgia/",
+   "source": "The Athletic",
+   "summary": "Cignetti is threatening to permanently replace Abe Simpson in the “Old Man Yells at Cloud” meme.",
+   "published": "2026-12-06T18:05:18+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL Week 13 expert picks, best bets, odds: Can Bengals outlast Browns? Who takes Giants-49ers matchup?",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-13-expert-picks-predictions-best-bets-spreads-teasers/",
+   "source": "CBS Sports",
+   "summary": "Can Denver cover a two-touchdown spread? CBSSports.com and SportsLine break down every single NFL game in Week 13",
+   "published": "2026-12-06T18:01:32+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "College Football Playoff bracket: Georgia, Utah, Notre Dame, Wake Forest earn byes with BYU home over Indiana",
+   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-matchups-2026-2027/",
+   "source": "CBS Sports",
+   "summary": "The 12 teams that will compete in the 2026-27 College Football Playoff have officially been decided",
+   "published": "2026-12-06T17:41:00+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "2026 College Football Playoff projections: Odds to advance in the 12-team bracket",
+   "link": "https://www.nytimes.com/athletic/interactive/college-football-playoff-projection-bracket-2026/",
+   "source": "The Athletic",
+   "summary": "",
+   "published": "2026-12-06T17:40:10+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Why Jontay Porter took a 'blowtorch' to NBA career amid gambling addiction: 'I was risking everything'",
+   "link": "https://www.cbssports.com/nba/news/jontay-porter-gambling-60-minutes-addiction/",
+   "source": "CBS Sports",
+   "summary": "Porter sits down with '60 Minutes' for his first televised interview since being banned from the NBA",
+   "published": "2026-12-06T17:38:46+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "College Football Playoff bracket revealed: Georgia, Utah, Notre Dame, Wake Forest land byes",
+   "link": "https://www.nytimes.com/athletic/7840530/2026/12/06/college-football-playoff-bracket-seeds-schedule/",
+   "source": "The Athletic",
+   "summary": "Georgia and Utah strengthened their hold on the top two seeds with conference titles this weekend, while Wake Forest passed Texas for a bye.",
+   "published": "2026-12-06T17:33:37+00:00"
   },
   {
    "sport": "NFL",
    "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
-   "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-top-predictions-today-spreads-betting-lines-week-13-2026/",
+   "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-top-predictions-today-spreads-betting-lines-for-week-13-2026/",
    "source": "CBS Sports",
    "summary": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
-   "published": "2026-12-06T15:30:44+00:00"
+   "published": "2026-12-06T17:30:50+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Use FanDuel promo code to get $200 bonus bets for NFL Week 13 picks, Steelers-Texans, Dolphins-Broncos",
+   "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-nfl-week-13-picks-steelers-texans-dolphins-broncos/",
+   "source": "CBS Sports",
+   "summary": "Sign up to wager on Sunday NFL Week 13 games with the latest FanDuel promo code to get your bonus bets",
+   "published": "2026-12-06T17:26:52+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Use DraftKings promo code to get $150 in bonus bets for Bears-Jaguars, Bills-Patriots, Texans-Steelers, NFL",
+   "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-bears-jaguars-bills-patriots-texans-steelers-nfl/",
+   "source": "CBS Sports",
+   "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NFL betting on Sunday",
+   "published": "2026-12-06T17:25:03+00:00"
   },
   {
    "sport": "NFL",
@@ -39,119 +151,55 @@
    "link": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-13-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-6/",
    "source": "CBS Sports",
    "summary": "The SportsLine experts have locked in their top Week 13 picks from this week's NFL schedule, see who they are backing and fading here",
-   "published": "2026-12-06T15:29:17+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Michigan informs Big Ten it won't accept bowl bid after Kyle Whittingham's firing",
-   "link": "https://www.nytimes.com/athletic/7840782/2026/12/06/michigan-declines-bowl-game-kyle-whittingham/",
-   "source": "The Athletic",
-   "summary": "Michigan’s 45-0 blowout loss to Ohio State marked the end of the 2026 season for both programs, as they're skipping bowls.",
-   "published": "2026-12-06T15:22:01+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Indiana's Curt Cignetti calls out CFP committee: 'There's objectivity, but then there's not'",
-   "link": "https://www.nytimes.com/athletic/7840672/2026/12/06/curt-cignetti-indiana-cfp-comments-selection-committee/",
-   "source": "The Athletic",
-   "summary": "Cignetti referred to the selection committee as having a \"southern makeup\" as he pushed for Indiana to get a home game.",
-   "published": "2026-12-06T15:18:38+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "College Football Playoff Rankings prediction: Wake Forest surges into top 4, earns bye in final top 25",
-   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-rankings-top-25-prediction-selection-sunday-2026/",
-   "source": "CBS Sports",
-   "summary": "Conference title games reshuffle the playoff picture as final seeding, first-round byes and key ranking debates come into focus",
-   "published": "2026-12-06T15:16:21+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "With another hefty payout to Kyle Whittingham, Michigan continues to light money on fire",
-   "link": "https://www.nytimes.com/athletic/7809758/2026/12/06/michigan-trev-alberts-buyouts-whittingham-underwood/",
-   "source": "The Athletic",
-   "summary": "Spending $3 million a year on Bryce Underwood is nothing compared to the money Michigan is wasting on coaching and administrative miscues.",
-   "published": "2026-12-06T15:15:55+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Browns-Bengals, Panthers-Vikings, NFL betting",
-   "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-browns-bengals-panthers-vikings-nfl-betting/",
-   "source": "CBS Sports",
-   "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Sunday",
-   "published": "2026-12-06T15:15:54+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Use DraftKings promo code to get $150 in bonus bets for Jaguars-Bears, Bills-Patriots, Texans-Steelers, NFL",
-   "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-jaguars-bears-bills-patriots-texans-steelers-nfl/",
-   "source": "CBS Sports",
-   "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NFL betting on Sunday",
-   "published": "2026-12-06T15:13:21+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Texans vs. Steelers odds, predictions: Use Polymarket promo code CBSSPORTS for $25 bonus in NFL Week 13",
-   "link": "https://www.cbssports.com/prediction/news/texans-vs-steelers-odds-predictions-use-polymarket-promo-code-cbssports-for-25-bonus-in-nfl-week-13/",
-   "source": "CBS Sports",
-   "summary": "Use the latest Polymarket promo code to make predictions for Texans vs. Steelers in NFL Week 13",
-   "published": "2026-12-06T15:12:19+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Michigan fires Kyle Whittingham: Wolverines oust coach as Ohio State blowout puts stamp on failed experiment",
-   "link": "https://www.cbssports.com/college-football/news/michigan-fires-kyle-whittingham-wolverines-coach/",
-   "source": "CBS Sports",
-   "summary": "Last week's historic 45-point loss at Ohio State was the nail in the coffin for the Wolverines' first-year coach",
-   "published": "2026-12-06T15:12:14+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Bills vs. Patriots odds, picks: Use best Kalshi promo code CBSSPORTS55 for $55 bonus for Sunday in NFL Week 13",
-   "link": "https://www.cbssports.com/prediction/news/bills-vs-patriots-odds-picks-use-best-kalshi-promo-code-cbssports55-for-55-bonus-for-sunday-in-nfl-week-13/",
-   "source": "CBS Sports",
-   "summary": "Here are some of the top trading markets at Kalshi as the Patriots host the Bills in an an AFC East battle in NFL Week 13",
-   "published": "2026-12-06T15:09:58+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "College football bowl projections: Updated matchup predictions with Michigan's opt-out",
-   "link": "https://www.nytimes.com/athletic/7834290/2026/12/06/college-football-bowl-projections-full-schedule-cfp/",
-   "source": "The Athletic",
-   "summary": "Bowl invitations officially take place on Sunday following the CFP bracket's unveiling at noon ET.",
-   "published": "2026-12-06T15:00:50+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Michigan coaching candidates: Eight potential options to replace Kyle Whittingham",
-   "link": "https://www.cbssports.com/college-football/news/michigan-football-coaching-candidates-kyle-whittingham-fired-kalen-deboer/",
-   "source": "CBS Sports",
-   "summary": "From ambitious targets in the SEC and Big Ten to rising stars who sparked turnarounds, breaking down who could lead the Wolverines after Whittingham's dismissal",
-   "published": "2026-12-06T14:58:38+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Let's build a Playoff bracket after conference championships went out with a bang",
-   "link": "https://www.nytimes.com/athletic/7840698/2026/12/06/college-football-playoff-bracket-prediction-until-saturday/",
-   "source": "The Athletic",
-   "summary": "Subscribe to Until Saturday, The Athletic's free college football newsletter.",
-   "published": "2026-12-06T14:55:28+00:00"
+   "published": "2026-12-06T17:19:13+00:00"
   },
   {
    "sport": "Soccer",
-   "title": "Blackpool into round three with victory over Salisbury",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmrlgeyjj9dro?at_medium=RSS&at_campaign=rss",
+   "title": "'There is a lot of anger' - Jaissle on 'unacceptable' penalty decision",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "Blackpool are into the third round of the FA cup with a 3-0 victory over Salisbury, despite a spirited effort from the sixth-tier side.",
-   "published": "2026-12-06T14:35:30+00:00"
+   "summary": "Newcastle United head coach Matthias Jaissle reacts to his side's 1-0 defeat by Sunderland in the Tyne–Wear derby, insisting that the decision to award the Black Cats a penalty…",
+   "published": "2026-12-06T17:13:21+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Kalen DeBoer is a top candidate for Michigan coaching job. What other names are in the mix?",
+   "link": "https://www.nytimes.com/athletic/7841171/2026/12/06/michigan-coach-kalen-deboer-alabama/",
+   "source": "The Athletic",
+   "summary": "DeBoer appears to be the favorite, but Michigan could also target Wake Forest's Jake Dickert or UCLA's Bob Chesney.",
+   "published": "2026-12-06T17:01:10+00:00"
   },
   {
    "sport": "Soccer",
-   "title": "All you need to know about 2027 Women's World Cup",
-   "link": "https://www.bbc.co.uk/sport/football/articles/clyk6wpppxeo?at_medium=RSS&at_campaign=rss",
+   "title": "Palmer criticism 'ridiculous' says team-mate Rogers",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cj62pd236rk9o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "Our Ask Me Anything team take a look at everything you need to know for the 2027 Women's World Cup.",
-   "published": "2026-12-06T14:08:57+00:00"
+   "summary": "Morgan Rogers says critics of his Chelsea team-mate Cole Palmer \"don't know what they're talking about\".",
+   "published": "2026-12-06T17:00:14+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Hulmes and Roefs made 'the difference' in 'crucial' derby - Le Bris",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cqx2ep92rvrko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Sunderland head coach Regis Le Bris praises his sides \"mentality\" in their 0-1 win against Newcastle in the Tyne-Wear derby, singling out goalkeeper Robin Roefs and full-back Trai…",
+   "published": "2026-12-06T16:59:41+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "AP Top 25 poll: Wake Forest surges, Miami slides in final college football rankings before CFP field revealed",
+   "link": "https://www.cbssports.com/college-football/news/rankings-ap-top-25-poll-wake-forest-miami/",
+   "source": "CBS Sports",
+   "summary": "The final AP Top 25 of the regular season is out as we enter college football's postseason",
+   "published": "2026-12-06T16:57:48+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Manchester City charges: Premier League report says Khaldoon al-Mubarak, Ferran Soriano knew of funding scheme",
+   "link": "https://www.cbssports.com/soccer/news/manchester-city-charges-premier-league-report-says-khaldoon-al-mubarak-ferran-soriano-knew-of-funding-scheme/",
+   "source": "CBS Sports",
+   "summary": "Owner Sheikh Mansour was unaware of the disguised funding scheme at the center of Manchester City's 114-rule breach case, according to full Premier League findings that implicated…",
+   "published": "2026-12-06T16:34:11+00:00"
   },
   {
    "sport": "NBA",
@@ -160,46 +208,6 @@
    "source": "CBS Sports",
    "summary": "The NBA Cup will resume with the semifinals on Tuesday night with Celtics-Hawks and Spurs-Grizzlies",
    "published": "2026-12-06T13:42:48+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-   "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
-   "published": "2026-12-06T12:58:27+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
-   "published": "2026-12-06T11:59:19+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "What does missing World Cup mean for women's football in Scotland?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Amy Canavan explores the ramifications as a campaign full of promise ends in familiar frustration, with Scotland missing out on a place at the Women's World Cup.",
-   "published": "2026-12-06T11:31:32+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Who has qualified for 2027 Women's World Cup?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "BBC Sport breaks down the teams that have made it to the 2027 Women's World Cup in Brazil.",
-   "published": "2026-12-06T09:32:50+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Celtic not considering Hassan sale - gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm15exj9kw8wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Celtic are not ready to write off summer signing, while Barcelona exit for Rangers-linked teenager seems unlikely.",
-   "published": "2026-12-06T09:11:39+00:00"
   },
   {
    "sport": "NBA",
@@ -248,72 +256,64 @@
    "source": "CBS Sports",
    "summary": "Meanwhile, the Grizzlies and Trail Blazers have been two of the league's biggest surprises",
    "published": "2026-12-04T16:43:12+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "2026 NBA betting promos: Get almost $4,000 in bonuses from top online betting apps, sportsbooks on Friday 12/4",
-   "link": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-bonuses-top-online-betting-apps-sportsbooks-friday-124/",
-   "source": "CBS Sports",
-   "summary": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-   "published": "2026-12-04T15:53:07+00:00"
   }
  ],
  "videos": [
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "8QVs47Imyec",
-   "title": "RJ Evans, Academy of Central Florida vs. Jordan Christian Prep | Adidas 305 Classic",
-   "published": "2026-12-03T20:50:35+00:00"
+   "id": "5oFS0-wfkFA",
+   "title": "King Gibson, Spire vs. Lewis Uvwo, Prolific Prep | Adidas 305 Classic",
+   "published": "2026-12-03T20:53:30+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "2Zv2HvJZmVk",
-   "title": "NBA's Nightly Recap | December 5, 2026",
-   "published": "2026-12-06T07:14:24+00:00"
+   "id": "9fipoaycXkU",
+   "title": "AJ Dybantsa witnessed OG’s iconic tip-in at MSG as a Player Correspondent at the 2026 NBA Finals",
+   "published": "2026-12-06T18:15:51+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "nbVaDexzyv8",
-   "title": "NBA's Top 5 Plays of the Night | December 5, 2026",
-   "published": "2026-12-06T06:44:03+00:00"
+   "id": "3XEmJYvbu54",
+   "title": "Even a 10x All-Star is subject to brutal honesty from his kids 😅Happy 32nd Birthday, Giannis!",
+   "published": "2026-12-06T18:11:39+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "Y6f5z-7N2zs",
-   "title": "EXTENDED: GRIZZLIES at TRAIL BLAZERS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 5, 2026",
-   "published": "2026-12-06T06:17:37+00:00"
+   "id": "cAMEqtrQK88",
+   "title": "Celebrating Giannis’ 32nd birthday with the iconic Jrue Holiday alley-oop in the 2021 NBA Finals",
+   "published": "2026-12-06T17:48:01+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "PJ7gHoMDQRA",
-   "title": "he stuck with it and bounced back 💪",
-   "published": "2026-12-05T23:00:17+00:00"
+   "id": "VxUzLK1oAk0",
+   "title": "Bengals respond right away! Samaje Perine trudges his way to a TD",
+   "published": "2026-12-06T18:35:26+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "6xpFiVxcfBw",
-   "title": "\"most exciting 4-inch run in NFL history\"",
-   "published": "2026-12-05T21:00:34+00:00"
+   "id": "2I0bsGUuODI",
+   "title": "Trevor Lawrence keeps it himself for the TD",
+   "published": "2026-12-06T18:35:15+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "Ik3JITcwWeU",
-   "title": "EPIC THANKSGIVING GAME! Philadelphia Eagles vs. Dallas Cowboys FULL GAME | NFL 2026 Season Week 12",
-   "published": "2026-12-05T17:00:36+00:00"
+   "id": "AdOKQ0gUBCU",
+   "title": "Luke Farrell alone in the endzone!!",
+   "published": "2026-12-06T18:34:24+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "Ke1ToSSdCjk",
-   "title": "Matthew Golden builds the Ultimate Wide Receiver @MatthewGolden22 @packers",
-   "published": "2026-12-05T15:00:01+00:00"
+   "id": "OcAmd2fhSqU",
+   "title": "High quality sequence of events!! Forced fumble leads to rushing TD",
+   "published": "2026-12-06T18:33:06+00:00"
   },
   {
    "sport": "Soccer",
@@ -346,30 +346,30 @@
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "hbBepGGaKmg",
-   "title": "🚨 BREAKING: Michigan fires coach Kyle Whittingham after one season | SportsCenter",
-   "published": "2026-12-06T15:02:08+00:00"
+   "id": "8moRm5wsb9o",
+   "title": "Hunter Yurachek talks about what went into the decision to put Wake Forest at the 4-seed in the CFP.",
+   "published": "2026-12-06T18:01:49+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "SRkEpscK7zs",
-   "title": "Which Teams Can Win the National Championship Right Now?! 👀",
-   "published": "2026-12-06T15:00:20+00:00"
+   "id": "TYFF4tsgBfo",
+   "title": "Alabama and Ohio State are both on the outside looking in for the first time in CFP history 😳",
+   "published": "2026-12-06T18:01:15+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "zdrqbffsfec",
-   "title": "Paul Finebaum & Heather Dinich's FINAL PREDICTIONS for official CFP bracket 🔮 | SportsCenter",
-   "published": "2026-12-06T14:39:08+00:00"
+   "id": "58BPCmNIVXQ",
+   "title": "Boise State claims the G6 spot in the CFP field and will travel to Austin to take on Texas 🏈",
+   "published": "2026-12-06T18:00:48+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "tzDK4rBUT1k",
-   "title": "What a gutsy play call 😳 UTSA went for two and the win in OT 🔥",
-   "published": "2026-12-06T13:50:29+00:00"
+   "id": "Pxo0GVTEeoc",
+   "title": "The Tide have made it one time in the last three years.",
+   "published": "2026-12-06T18:00:13+00:00"
   }
  ]
 }
