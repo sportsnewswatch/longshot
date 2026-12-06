@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-06T06:58:49.545349+00:00",
+ "updated": "2026-12-06T09:46:38.386382+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "Who has qualified for 2027 Women's World Cup?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "BBC Sport breaks down the teams that have made it to the 2027 Women's World Cup in Brazil.",
+   "published": "2026-12-06T09:32:50+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Celtic not considering Hassan sale - gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm15exj9kw8wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Celtic are not ready to write off summer signing, while Barcelona exit for Rangers-linked teenager seems unlikely.",
+   "published": "2026-12-06T09:11:39+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Plymouth Parkway - a Middle East takeover without the millions",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqj9m7zvpk2mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Plymouth Parkway's Kuwaiti owner Muizz Mirza tells BBC Sport why he feels his model for the club will bring success.",
+   "published": "2026-12-06T08:35:58+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Wales feel the pain at someone else's party",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway.",
+   "published": "2026-12-06T08:22:02+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "How Republic of Ireland went from 'getting it wrong' to World Cup",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Republic of Ireland manager Carla Ward and captain Katie McCabe reflect on leading the Irish to a second successive World Cup after a 3-0 aggregate win against Poland in their…",
+   "published": "2026-12-06T08:16:02+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Final College Football Playoff bracket predictions: Who will get byes and home games?",
+   "link": "https://www.nytimes.com/athletic/7839651/2026/12/06/college-football-playoff-bracket-predictions-rankings/",
+   "source": "The Athletic",
+   "summary": "Wake Forest, Notre Dame and Texas are competing for two byes, while Indiana is hoping to jump to a College Football Playoff home game.",
+   "published": "2026-12-06T08:00:36+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "How Kinsky became Tottenham's 'warrior' goalkeeper",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "As he prepares to face Arsenal in the north London derby, Tottenham goalkeeper Antonin Kinsky is looking forward - not back - after putting the lowest moment of his career behind…",
+   "published": "2026-12-06T07:45:34+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cv2d91jn5y9jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "published": "2026-12-06T06:57:35+00:00"
+  },
   {
    "sport": "College Football",
    "title": "College Football Playoff Rankings prediction: Wake Forest surges into top 4, earns bye in final top 25",
@@ -74,76 +138,12 @@
    "published": "2026-12-06T04:58:59+00:00"
   },
   {
-   "sport": "College Football",
-   "title": "Tomorrow's Top 25 Today: UCLA, Texas Tech fall in college football rankings after crushing championship losses",
-   "link": "https://www.cbssports.com/college-football/news/college-football-rankings-tomorrows-top-25-cfp-selection-sunday-2026/",
-   "source": "CBS Sports",
-   "summary": "Projecting the new AP Top 25 poll ahead of Selection Sunday",
-   "published": "2026-12-06T04:51:19+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Canada claim Concacaf W Championship after lopsided victory over Jamaica, win first title since 2010",
-   "link": "https://www.cbssports.com/soccer/news/canada-concacaf-w-championship-lopsided-win-over-jamaica-first-title-since-2010/",
-   "source": "CBS Sports",
-   "summary": "Delaney Baie Pridham, Olivia Smith and Evelyne Viens scored in Canada's 3-1 win but Khadija \"Bunny\" Shaw pulled one back for Jamaica before the final whistle",
-   "published": "2026-12-06T04:16:24+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Stephen Curry expected to return Monday: Warriors' struggles during his absence show how much they need him",
    "link": "https://www.cbssports.com/nba/news/stephen-curry-injury-return-golden-state-warriors/",
    "source": "CBS Sports",
    "summary": "Including the night Curry was injured, the Warriors have endured a rough 3-7 stretch",
    "published": "2026-12-06T00:59:06+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Emma Hayes' substitutions work in mixed win over Mexico, but questions linger: 'I've enjoyed that pressure'",
-   "link": "https://www.cbssports.com/soccer/news/emma-hayes-substitutions-work-mixed-win-over-mexico-questions-linger/",
-   "source": "CBS Sports",
-   "summary": "Second-half goals from Evelyn Shores and Ashley Sanchez secured a 3-1 win for the USWNT in the Concacaf W Championship third-place match",
-   "published": "2026-12-06T00:51:40+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Barrow through to FA Cup third round after dramatic penalty shoot-out",
-   "link": "https://www.bbc.co.uk/sport/football/videos/crkgvy7xvxxpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Innes Cameron scores the decisive penalty as Barrow become the first non-league side into the FA Cup third round after a dramatic win over National League rivals Kidderminster…",
-   "published": "2026-12-06T00:41:29+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Did protest delay help Man Utd 'play angry' against Coventry?",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cjp3v223ggwxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United Carrington…",
-   "published": "2026-12-05T23:55:17+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "How Villa's young subs turned Palace game around",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cr868ye3vnqjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Match of the Day's Jermain Defoe and Joe Hart discuss the contrasting emotions for Crystal Palace and Aston Villa after their thrilling 3-3 draw at Villa Park",
-   "published": "2026-12-05T23:55:12+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "'Main man' Calvert-Lewin finding his 'sweet spot'",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmvg21042n2qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Match of the Day's Jermain Defoe discusses the resurgence of Dominic Calvert-Lewin after the Leeds United striker scored twice in his side's 2-1 win over Ipswich Town.",
-   "published": "2026-12-05T23:54:53+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "The lowest-quality title race in years? Man City and Co stumble again",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
-   "published": "2026-12-05T23:50:16+00:00"
   },
   {
    "sport": "NFL",
@@ -262,6 +262,13 @@
   {
    "sport": "NBA",
    "channel": "NBA",
+   "id": "2Zv2HvJZmVk",
+   "title": "NBA's Nightly Recap | December 5, 2026",
+   "published": "2026-12-06T07:14:24+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
    "id": "nbVaDexzyv8",
    "title": "NBA's Top 5 Plays of the Night | December 5, 2026",
    "published": "2026-12-06T06:44:03+00:00"
@@ -279,13 +286,6 @@
    "id": "T8C7RiYS6Ig",
    "title": "Cam Spencer Gives Steph Curry His Respect When Asked If He’s the Best Shooter in the League 😂🏀",
    "published": "2026-12-06T05:56:40+00:00"
-  },
-  {
-   "sport": "NBA",
-   "channel": "NBA",
-   "id": "Ygn13xWQnp0",
-   "title": "GRIZZLIES at TRAIL BLAZERS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 5, 2026",
-   "published": "2026-12-06T05:37:48+00:00"
   },
   {
    "sport": "NFL",
@@ -318,6 +318,13 @@
   {
    "sport": "Soccer",
    "channel": "Premier League",
+   "id": "ZL0U4X2AMjs",
+   "title": "Unai Emery Is The Aura King 😎",
+   "published": "2026-12-06T08:15:39+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
    "id": "ey_Xn1AexII",
    "title": "Estevao = VIBES 🎶",
    "published": "2026-12-05T23:15:32+00:00"
@@ -335,13 +342,6 @@
    "id": "69qdqqOdU9o",
    "title": "Estaevo Comes In Clutch 💪",
    "published": "2026-12-05T11:00:10+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "vKm7qbAx2gk",
-   "title": "FPL Deadline Countdown | Last-Minute Advice | GW14",
-   "published": "2026-12-05T10:06:04+00:00"
   },
   {
    "sport": "College Football",
