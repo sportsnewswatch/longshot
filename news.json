@@ -1,29 +1,93 @@
 {
- "updated": "2026-12-07T07:23:48.536863+00:00",
+ "updated": "2026-12-07T10:09:56.110541+00:00",
  "items": [
   {
-   "sport": "Soccer",
-   "title": "Who am I? Plus today's other quizzes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cr930jd78dzeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "published": "2026-12-07T06:55:24+00:00"
+   "sport": "College Football",
+   "title": "Who are the 12 College Football Playoff teams? How they got here and what to expect",
+   "link": "https://www.nytimes.com/athletic/7842578/2026/12/07/college-football-playoff-bracket-preview-12-teams/",
+   "source": "The Athletic",
+   "summary": "What you need to know about all 12 teams that made this year's College Football Playoff bracket.",
+   "published": "2026-12-07T10:02:34+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Can Jaxon Smith-Njigba break Calvin Johnson's record? Here's what the odds say",
+   "link": "https://www.nytimes.com/athletic/7843536/2026/12/07/jaxon-smith-njigba-record-calvin-johnson-odds/",
+   "source": "The Athletic",
+   "summary": "The Seattle Seahawks star is on pace to set an NFL record for most receiving yards in a single season.",
+   "published": "2026-12-07T10:00:57+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Odds say Cowboys set to miss third straight playoffs despite once wide open path",
+   "link": "https://www.nytimes.com/athletic/7842996/2026/12/07/cowboys-nfl-playoff-odds-chances-nfc-east/",
+   "source": "The Athletic",
+   "summary": "Dallas had a chance to rise to the top of the NFC East before its defensive struggles landed it on the outside of the postseason picture.",
+   "published": "2026-12-07T10:00:11+00:00"
   },
   {
    "sport": "Soccer",
-   "title": "Is this the end for Wales' golden generation?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw1mdk953ln9o?at_medium=RSS&at_campaign=rss",
+   "title": "The young Lionesses with a point to prove before Brazil 2027",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cke8reg63q6qo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "After the heavy defeat in the World Cup play-off final, are Wales at a changing of the guard moment with their golden generation of players?",
-   "published": "2026-12-07T05:28:22+00:00"
+   "summary": "BBC Sport takes a look at the young Lionesses who need to impress England boss Sarina Wiegman before the 2027 Women's World Cup kicks off in June.",
+   "published": "2026-12-07T09:56:51+00:00"
   },
   {
    "sport": "Soccer",
-   "title": "Bellamy determined to lead co-hosts Wales to Euros",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cjr4g166910yo?at_medium=RSS&at_campaign=rss",
+   "title": "Norwich boss Clement to take medical leave from club",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "Craig Bellamy says leading Wales at a major finals remains a \"driving force\" for him in his remaining time as national team head coach.",
-   "published": "2026-12-07T05:06:49+00:00"
+   "summary": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced.",
+   "published": "2026-12-07T09:38:54+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Which Premier League players are close to yellow-card suspensions?",
+   "link": "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "A total of 26 players are at risk of a one-match ban in the 2026-27 Premier League.",
+   "published": "2026-12-07T09:30:47+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "The no pros - the EFL managers bucking the trend",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck9d79l63e0yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "BBC Sport highlights some of the head coaches in the EFL who are having success despite not having professional playing careers",
+   "published": "2026-12-07T09:13:26+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Denmark eye revenge over Scotland in Euro 2028 qualifying - Riemer",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmp3e8yvx2glo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Denmark manager Brian Riemer says they will be out for revenge over Scotland, who they will face in Euro 2028 qualifying.",
+   "published": "2026-12-07T08:26:52+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Championship leaders Partick held - Scottish league highlights",
+   "link": "https://www.bbc.co.uk/sport/videos/cr93071yw87jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Watch the goals as Partick Thistle and Dunfermline Athletic share the points at the top of the Scottish Championship, Ross County stretch their League 1 lead, while Stranraer and…",
+   "published": "2026-12-07T08:02:26+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Listen: What must Hibs do to halt Rangers' momentum?",
+   "link": "https://www.bbc.co.uk/sounds/play/p0prttyp?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "A tactical look at Rangers, Hibs, Dundee Utd and the changing ideas of Scottish football.",
+   "published": "2026-12-07T08:00:00+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "'Barron future at Middlebrough in further doubt' - gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq62pl79r08do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Connor Barron's future on loan to Middlesbrough from Rangers is cast in further doubt as Celtic place £25m price on Camilo Duran's head.",
+   "published": "2026-12-07T07:41:34+00:00"
   },
   {
    "sport": "NFL",
@@ -106,52 +170,12 @@
    "published": "2026-12-07T03:43:50+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "2026 NFL playoff forecast for every team: Latest odds and updates",
-   "link": "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/team-forecast-projections/",
-   "source": "The Athletic",
-   "summary": "",
-   "published": "2026-12-07T03:43:23+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "2027 NFL Draft: Projected order for all 32 teams",
-   "link": "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/nfl-draft-projections-2027/",
-   "source": "The Athletic",
-   "summary": "",
-   "published": "2026-12-07T03:40:57+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "Michigan opts out of bowl after Kyle Whittingham's firing: What that may mean in Big Ten postseason dominoes",
    "link": "https://www.cbssports.com/college-football/news/michigan-opts-out-of-bowl-after-kyle-whittinghams-firing-what-that-may-mean-in-big-ten-postseason-dominoes/",
    "source": "CBS Sports",
    "summary": "This is the first time in the modern era the Wolverines have removed themselves from bowl consideration",
    "published": "2026-12-07T02:44:17+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Barnet avoid upset with extra-time victory over Plymouth Parkway",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c67021pn72w8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Charlie Lakin scored a 112th-minute winner for Barnet as the League Two leaders beat seventh-tier Plymouth Parkway 1-0 in the second round of the FA Cup.",
-   "published": "2026-12-07T00:12:23+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Are we finally seeing the best of De Zerbi's Spurs?",
-   "link": "https://www.bbc.co.uk/sport/football/videos/crvg20e9pjnzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Match of the Day's Danny Murphy speaks on how impressive Tottenham Hotspur played against Arsenal.",
-   "published": "2026-12-07T00:03:40+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Were Sunderland 'lucky' with penalty decisions?",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Danny Murphy analyses penalty major incidents during Sunderland's win over Newcastle United following protests from manager Matthias Jaissle.",
-   "published": "2026-12-07T00:03:34+00:00"
   },
   {
    "sport": "College Football",
@@ -178,36 +202,12 @@
    "published": "2026-12-06T23:45:24+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Can anyone catch Arsenal in Premier League title race?",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form.",
-   "published": "2026-12-06T23:45:07+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "Grading the College Football Playoff rankings: Indiana home game snub costs committee perfect rating",
    "link": "https://www.cbssports.com/college-football/news/college-football-playoff-selection-committee-grades-2026/",
    "source": "CBS Sports",
    "summary": "The College Football Playoff rankings committee did a great job, but one glaring mistake stands out",
    "published": "2026-12-06T23:42:21+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Football Daily",
-   "link": "https://www.bbc.co.uk/sounds/play/p0prvbqn?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Joe Smith and Laurie Whitwell join Rick and Lloyd to discuss the Man United fan protests",
-   "published": "2026-12-06T23:34:00+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "From Georgia to Boise State, ranking the CFP teams most likely to win the title",
-   "link": "https://www.nytimes.com/athletic/7842602/2026/12/06/college-football-playoff-best-teams-georgia-notre-dame/",
-   "source": "The Athletic",
-   "summary": "In addition to the quality of the teams, this considers current trajectory, health and what the path to Las Vegas would look like.",
-   "published": "2026-12-06T23:22:12+00:00"
   },
   {
    "sport": "NBA",
@@ -326,7 +326,7 @@
    "sport": "Soccer",
    "channel": "Premier League",
    "id": "jM7Qccvk9f8",
-   "title": "One Of The Best North London Derby Goals? 😱",
+   "title": "Is This The BEST North London Derby Goal? 😱",
    "published": "2026-12-06T22:01:10+00:00"
   },
   {
@@ -340,7 +340,7 @@
    "sport": "Soccer",
    "channel": "Premier League",
    "id": "9GPipZTFS-Y",
-   "title": "Harry Kane Scored From THIS Angle 😳",
+   "title": "How Did Harry Kane Score From THIS Angle? 😳",
    "published": "2026-12-06T11:00:12+00:00"
   },
   {
