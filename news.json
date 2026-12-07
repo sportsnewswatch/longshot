@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-07T04:00:17.464242+00:00",
+ "updated": "2026-12-07T07:23:48.536863+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr930jd78dzeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "published": "2026-12-07T06:55:24+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Is this the end for Wales' golden generation?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw1mdk953ln9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "After the heavy defeat in the World Cup play-off final, are Wales at a changing of the guard moment with their golden generation of players?",
+   "published": "2026-12-07T05:28:22+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Bellamy determined to lead co-hosts Wales to Euros",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjr4g166910yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Craig Bellamy says leading Wales at a major finals remains a \"driving force\" for him in his remaining time as national team head coach.",
+   "published": "2026-12-07T05:06:49+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Week 13 grades for every team: Bengals get failing grade, 49ers and Bears both earn 'A-'",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-13-grades-for-all-32-teams-bengals-fail-49ers-bears-bills/",
+   "source": "CBS Sports",
+   "summary": "It was an ugly week for the Bengals",
+   "published": "2026-12-07T04:37:55+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL playoff picture, Week 13: Patriots upset Bills, keep Buffalo from running away with AFC",
+   "link": "https://www.nytimes.com/athletic/7834677/2026/12/06/nfl-playoff-picture-week-13-bills-patriots/",
+   "source": "The Athletic",
+   "summary": "The Bills still sit atop the AFC, but their hold loosened Sunday. Meanwhile, in the NFC, the 49ers and Bears just keep winning.",
+   "published": "2026-12-07T04:35:38+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Luka Dončić, despite injured calf, draws late-game charge in win against Thunder",
+   "link": "https://www.nytimes.com/athletic/7843732/2026/12/06/luka-doncic-calf-lakers-thunder-charge-nba/",
+   "source": "The Athletic",
+   "summary": "Players, including Austin Reaves, wondered if Dončić would be able to finish the game considering how much pain he appeared to be in.",
+   "published": "2026-12-07T04:31:42+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL odds, picks: Brinson's NFL Week 13 best bets, player props, anytime TD scorers for Sunday's matchups",
+   "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-nfl-week-13-best-bets-player-props-anytime-td-scorers-for-sundays-matchups/",
+   "source": "CBS Sports",
+   "summary": "Back road favorites Detroit and Washington, take Minnesota to roll at home and get value on Bijan Robinson and Josh Jacobs",
+   "published": "2026-12-07T04:30:50+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "2027 NFL Draft order, full list of first-round picks: Titans win drops them to third, Eagles slide into Top 10",
+   "link": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-chargers-hold-no-1-pick/",
+   "source": "CBS Sports",
+   "summary": "The Chargers and Dolphins are locked in a battle for the top overall pick, while the Jets hold three selections inside the top 13",
+   "published": "2026-12-07T04:29:51+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Steelers grind out win vs. Texans to grab AFC North lead as Houston's playoff hopes dim",
+   "link": "https://www.nytimes.com/athletic/7842905/2026/12/06/texans-steelers-nfl-week-13-score-result-takeaways/",
+   "source": "The Athletic",
+   "summary": "The Texans now have just a 9 percent chance to make the playoffs, while the Steelers' odds jumped to 86 percent.",
+   "published": "2026-12-07T04:19:05+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Submit a question for Stewart Mandel's College Football Mailbag",
+   "link": "https://www.nytimes.com/athletic/7844010/2026/12/06/submit-a-question-for-stewart-mandels-college-football-mailbag-371/",
+   "source": "The Athletic",
+   "summary": "The bracket is set. What’s on your mind?\nLeave your questions here. Please include your city.",
+   "published": "2026-12-07T04:16:15+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "UTEP expected to hire Bobby Petrino as next head football coach: Source",
+   "link": "https://www.nytimes.com/athletic/7843903/2026/12/06/utep-bobby-petrino-head-coach/",
+   "source": "The Athletic",
+   "summary": "The longtime coach spent this past season serving as North Carolina's offensive coordinator under Bill Belichick.",
+   "published": "2026-12-07T04:13:36+00:00"
+  },
   {
    "sport": "NBA",
    "title": "Michael Jordan Sports Illustrated cover fetches record-breaking $561,200 at auction",
@@ -34,22 +122,6 @@
    "published": "2026-12-07T03:40:57+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "NFL Simulator 2026: Live forecast of the playoff picture and outcomes for every team",
-   "link": "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/",
-   "source": "The Athletic",
-   "summary": "",
-   "published": "2026-12-07T03:40:13+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Justin Jefferson answers critics with 219-yard masterpiece in Vikings' win: 'I feel like myself again'",
-   "link": "https://www.cbssports.com/nfl/news/justin-jefferson-stats-vikings-panthers-2026/",
-   "source": "CBS Sports",
-   "summary": "Justin Jefferson erupted for 13 catches, 219 yards and a touchdown, leading the Vikings past the Panthers and reminding the NFL why he's one of the league's most feared receivers",
-   "published": "2026-12-07T03:03:22+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "Michigan opts out of bowl after Kyle Whittingham's firing: What that may mean in Big Ten postseason dominoes",
    "link": "https://www.cbssports.com/college-football/news/michigan-opts-out-of-bowl-after-kyle-whittinghams-firing-what-that-may-mean-in-big-ten-postseason-dominoes/",
@@ -58,35 +130,11 @@
    "published": "2026-12-07T02:44:17+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "With rare Packers history, Christian Watson and Matthew Golden show how far they can carry this team",
-   "link": "https://www.nytimes.com/athletic/7843299/2026/12/06/packers-christian-watson-matthew-golden-1000-yards-saints/",
-   "source": "The Athletic",
-   "summary": "Watson and Golden combined for 239 receiving yards and two touchdowns on 10 catches Sunday in New Orleans.",
-   "published": "2026-12-07T02:40:41+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Week 13 overreactions: Shedeur Sanders the Browns' answer at QB? Packers playoff-bound?",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-13-overreactions-shedeur-sanders-browns-packers/",
-   "source": "CBS Sports",
-   "summary": "Plus, the temperature rises on one hot-seat coach",
-   "published": "2026-12-07T01:48:03+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Chargers, Dolphins eliminated from NFL playoffs: Biggest offseason questions for both teams",
-   "link": "https://www.cbssports.com/nfl/news/chargers-dolphins-eliminated-nfl-playoffs-offseason-questions-nfl-draft/",
-   "source": "CBS Sports",
-   "summary": "Miami knew it was in for a tough season, but Los Angeles was the NFL's biggest disappointment",
-   "published": "2026-12-07T01:45:35+00:00"
-  },
-  {
    "sport": "Soccer",
    "title": "Barnet avoid upset with extra-time victory over Plymouth Parkway",
    "link": "https://www.bbc.co.uk/sport/football/videos/c67021pn72w8o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "Charlie Lakin scored a 112th-minute for Barnet as the League Two leaders beat seventh-tier Plymouth Parkway 1-0 in the second round of the FA Cup.",
+   "summary": "Charlie Lakin scored a 112th-minute winner for Barnet as the League Two leaders beat seventh-tier Plymouth Parkway 1-0 in the second round of the FA Cup.",
    "published": "2026-12-07T00:12:23+00:00"
   },
   {
@@ -154,52 +202,12 @@
    "published": "2026-12-06T23:34:00+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
-   "published": "2026-12-06T23:27:20+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "From Georgia to Boise State, ranking the CFP teams most likely to win the title",
    "link": "https://www.nytimes.com/athletic/7842602/2026/12/06/college-football-playoff-best-teams-georgia-notre-dame/",
    "source": "The Athletic",
    "summary": "In addition to the quality of the teams, this considers current trajectory, health and what the path to Las Vegas would look like.",
    "published": "2026-12-06T23:22:12+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Do the Big Ten's biggest programs love ball? Teams should make better effort to play in bowls",
-   "link": "https://www.nytimes.com/athletic/7842440/2026/12/06/bowl-game-opt-outs-ohio-state-michigan-alabama/",
-   "source": "The Athletic",
-   "summary": "For years, coaches talked about the value of extra practices and a chance to see young players in a game. Why has that changed?",
-   "published": "2026-12-06T22:19:57+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Who has made Troy's Premier League team of the week?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-   "published": "2026-12-06T22:06:07+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "College football bowl schedule revealed: A look at the full 49-game slate with CFP bracket",
-   "link": "https://www.nytimes.com/athletic/7834290/2026/12/06/college-football-bowl-full-schedule-cfp-times/",
-   "source": "The Athletic",
-   "summary": "The seven-week road map for the sprawling FBS postseason, from the Salute to Veterans Bowl to the national title, has been set.",
-   "published": "2026-12-06T22:00:50+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Kroupi on Arsenal's radar - Monday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ckq5v75pgl4po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Arsenal have Eli Junior Kroupi and Antonio Nusa on their radar, Bayern Munich are leading the race for Phil Foden, Chelsea want to keep hold of Estevao, plus more.",
-   "published": "2026-12-06T21:38:23+00:00"
   },
   {
    "sport": "NBA",
@@ -248,72 +256,64 @@
    "source": "CBS Sports",
    "summary": "Embiid was blunt about his mental state as he sat for prolonged periods in recent seasons with knee problems",
    "published": "2026-12-04T21:27:31+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Today's top games to watch, best bets, odds: No. 2 Utah vs. No. 9 Texas Tech, NBA Cup quarterfinals and more",
-   "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-no-2-utah-vs-no-9-texas-tech-nba-cup-quarterfinals-and-more/",
-   "source": "CBS Sports",
-   "summary": "Find best bets and props for the biggest games in sports on Friday from the SportsLine Projection Model and top CBS Sports experts",
-   "published": "2026-12-04T20:30:36+00:00"
   }
  ],
  "videos": [
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "6DojFGSFzbo",
-   "title": "Jokic with the good hands and then the save!",
-   "published": "2026-12-07T03:10:31+00:00"
+   "id": "8kXesrclIKA",
+   "title": "NBA's Nightly Recap | December 6, 2026",
+   "published": "2026-12-07T06:21:53+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "p_5p3Ptk_nQ",
-   "title": "Kuminga with the perfect cut for the game-winning dunk!",
-   "published": "2026-12-07T03:08:04+00:00"
+   "id": "ee-9VPdE1DY",
+   "title": "NBA's Top 10 Plays of the Night | December 6, 2026",
+   "published": "2026-12-07T05:17:27+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "wSxeehGIQNQ",
-   "title": "LAKERS at THUNDER | FULL GAME HIGHLIGHTS | December 6, 2026",
-   "published": "2026-12-07T03:01:53+00:00"
+   "id": "YFMe6D7IuKY",
+   "title": "EXTENDED: LAKERS at THUNDER | FULL GAME HIGHLIGHTS | December 6, 2026",
+   "published": "2026-12-07T04:55:50+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "tLZRkWccOa4",
-   "title": "CLIPPERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 6, 2026",
-   "published": "2026-12-07T02:56:45+00:00"
+   "id": "MbaclmUShqg",
+   "title": "Nikola Jokić COULD NOT BE STOPPED vs Kings | December 6, 2026",
+   "published": "2026-12-07T04:53:30+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "uPnH0vA1R4s",
-   "title": "guy just wrecks plays 😮‍💨",
-   "published": "2026-12-07T03:53:46+00:00"
+   "id": "gjozXTNj8pY",
+   "title": "Texans vs. Steelers Week 13 SNF Recap | NFL Daily",
+   "published": "2026-12-07T06:35:39+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "VQ0lK_Ki2yk",
-   "title": "Rudolph gets PIT on the board with a TD score!",
-   "published": "2026-12-07T02:57:09+00:00"
+   "id": "Z6vMjXD1Re8",
+   "title": "Best Plays From Sunday! | 2026 NFL Season Week 13",
+   "published": "2026-12-07T04:28:53+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "oNQXS4WErIU",
-   "title": "Every Recap from Sunday Afternoon! | 2026 NFL Season Week 13",
-   "published": "2026-12-07T02:27:21+00:00"
+   "id": "RwSes5_Izy8",
+   "title": "Houston Texans vs Pittsburgh Steelers Game Highlights | 2026 NFL Season Week 13",
+   "published": "2026-12-07T04:27:20+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "WOY_zooXJR8",
-   "title": "Darnell Washington coming through, get out of the way 😤",
-   "published": "2026-12-07T02:23:24+00:00"
+   "id": "2I24dHLa7_I",
+   "title": "brothers locked in 🤞",
+   "published": "2026-12-07T04:25:08+00:00"
   },
   {
    "sport": "Soccer",
