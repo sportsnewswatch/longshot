@@ -1,13 +1,93 @@
 {
- "updated": "2026-12-08T03:55:42.298370+00:00",
+ "updated": "2026-12-08T07:05:34.445737+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwx2egldd042o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "published": "2026-12-08T06:35:17+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "I'm a Celebrity winner Rooney's brand could 'skyrocket'",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year - including winning I'm a Celebrity... Get Me Out of Here!",
+   "published": "2026-12-08T06:21:47+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Jerry Jones still says he's not firing Brian Schottenheimer, even after ugly Cowboys loss",
+   "link": "https://www.nytimes.com/athletic/7846736/2026/12/08/cowboys-jerry-jones-brian-schottenheimer-job/",
+   "source": "The Athletic",
+   "summary": "With its loss Monday night to Seattle, Dallas has a 4 percent chance of reaching the playoffs, per The Athletic's playoff model.",
+   "published": "2026-12-08T05:10:43+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "2027 NFL Draft order, full list of first-round picks: Cowboys loss gives Jets three picks in top 12",
+   "link": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-chargers-hold-no-1-pick/",
+   "source": "CBS Sports",
+   "summary": "The Chargers and Dolphins are locked in a battle for the top overall pick, while the Jets hold three selections inside the top 12",
+   "published": "2026-12-08T04:55:23+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Six lessons learned, NFL Week 13: Brock Purdy is MVP, Broncos find WR1, Bengals have glaring defensive problem",
+   "link": "https://www.cbssports.com/nfl/news/six-lessons-learned-nfl-week-13-brock-purdy-mvp-broncos-find-wr1/",
+   "source": "CBS Sports",
+   "summary": "Plus, why Mason Rudolph might actually be a better fit for the Steelers than Aaron Rodgers",
+   "published": "2026-12-08T04:46:22+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL playoff picture after Week 13: Patriots upset Bills, keep Buffalo from running away with AFC",
+   "link": "https://www.nytimes.com/athletic/7834677/2026/12/07/nfl-playoff-picture-week-13-bills-patriots-update/",
+   "source": "The Athletic",
+   "summary": "The Bills still sit atop the AFC, but their hold loosened Sunday. Meanwhile, in the NFC, the 49ers and Bears just keep winning.",
+   "published": "2026-12-08T04:34:38+00:00"
+  },
   {
    "sport": "College Football",
    "title": "How Michigan's pursuit of Alabama's Kalen DeBoer fell apart and what it means for all parties moving forward",
    "link": "https://www.cbssports.com/college-football/news/michigan-coaching-job-pursuit-of-kalen-deboer-fell-apart-why/",
    "source": "CBS Sports",
    "summary": "A mismatch in timelines forced a resolution in Tuscaloosa, leaving the Crimson Tide with lingering tension and an offensive coordinator opening after Ryan Grubb's firing",
-   "published": "2026-12-08T03:32:42+00:00"
+   "published": "2026-12-08T04:23:38+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL playoff picture, standings: Seahawks gets huge win; Broncos, Chiefs inch closer to AFC's No. 1 seed",
+   "link": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills/",
+   "source": "CBS Sports",
+   "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+   "published": "2026-12-08T04:20:03+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Week 13 grades for every team: Cowboys get failing Monday night grade, 49ers and Bears both earn 'A-'",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-13-grades-for-all-32-teams-bengals-fail-49ers-bears-bills/",
+   "source": "CBS Sports",
+   "summary": "It was an ugly week for the Bengals",
+   "published": "2026-12-08T04:10:20+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Seahawks run all over Cowboys in latest Dallas defensive disaster: Is this rock bottom?",
+   "link": "https://www.nytimes.com/athletic/7846136/2026/12/07/seahawks-rout-cowboys-mnf-playoffs/",
+   "source": "The Athletic",
+   "summary": "The Seahawks improved to 7-5 and are now tied with the Packers and Rams for the seventh and final NFC playoff spot.",
+   "published": "2026-12-08T04:06:15+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Mariah Carey, Lainey Wilson, John Legend will perform at Super Bowl 61",
+   "link": "https://www.nytimes.com/athletic/7846602/2026/12/07/super-bowl-mariah-carey-national-anthem/",
+   "source": "The Athletic",
+   "summary": "Carey will sing the national anthem, Wilson will sing \"America the Beautiful\" and Legend will sing \"Lift Every Voice and Sing.\"",
+   "published": "2026-12-08T03:59:17+00:00"
   },
   {
    "sport": "NBA",
@@ -50,28 +130,12 @@
    "published": "2026-12-08T01:37:17+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "With Troy Aikman planning to exit ESPN, how was the vibe with Joe Buck to open MNF?",
-   "link": "https://www.nytimes.com/athletic/7845506/2026/12/07/troy-aikman-joe-buck-vibes-espn-nfl-monday-night-football/",
-   "source": "The Athletic",
-   "summary": "In the wake of \"Troy's gone after the season,\" how did the longtime on-air partners seem together on ESPN on Monday night?",
-   "published": "2026-12-08T01:15:54+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "Alabama's Kalen DeBoer, reported top target in Michigan search, says 'no interest' in other jobs",
    "link": "https://www.cbssports.com/college-football/news/alabamas-kalen-deboer-reported-top-target-in-michigan-search-says-no-interest-in-other-jobs/",
    "source": "CBS Sports",
    "summary": "A statement released through the program's NIL entity marks the second straight season the coach has pushed back on interest from Ann Arbor after a disappointing campaign",
    "published": "2026-12-08T01:08:22+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Cowboys vs. Seahawks odds, picks, player props: Expert's NFL Week 13 best bets for Monday Night Football",
-   "link": "https://www.cbssports.com/betting/news/cowboys-vs-seahawks-odds-picks-player-props-experts-nfl-week-13-best-bets-for-monday-night-football/",
-   "source": "CBS Sports",
-   "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Monday Night Football in NFL Week 13",
-   "published": "2026-12-08T00:55:26+00:00"
   },
   {
    "sport": "College Football",
@@ -82,14 +146,6 @@
    "published": "2026-12-08T00:45:14+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "Cowboys vs. Seahawks odds: Monday Night Football first touchdown scorer picks, predictions for NFL Week 13",
-   "link": "https://www.cbssports.com/betting/news/cowboys-vs-seahawks-odds-monday-night-football-first-touchdown-scorer-picks-predictions-nfl-week-13/",
-   "source": "CBS Sports",
-   "summary": "Here are our top picks for first touchdown prediction markets for Cowboys vs. Seahawks on Monday Night Football in NFL Week 13",
-   "published": "2026-12-08T00:35:13+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "2026 Heisman Trophy finalists: Jeremiah Smith, Darian Mensah among 4 players headed to New York",
    "link": "https://www.cbssports.com/college-football/news/2026-heisman-trophy-finalists-jeremiah-smith-darian-mensah/",
@@ -98,52 +154,12 @@
    "published": "2026-12-08T00:33:23+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "Chargers' Jim Harbaugh made call to fire Mike McDaniel, wanted 'to have a new voice'",
-   "link": "https://www.nytimes.com/athletic/7845760/2026/12/07/chargers-jim-harbaugh-mike-mcdaniel-fired/",
-   "source": "The Athletic",
-   "summary": "Harbaugh will become more involved with the offense as Shane Day takes over as interim offensive coordinator.",
-   "published": "2026-12-08T00:32:39+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Use DraftKings promo code to get $150 in bonus bets for Cowboys vs. Seahawks, Monday Night Football picks",
-   "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-cowboys-vs-seahawks-monday-night-football-picks/",
-   "source": "CBS Sports",
-   "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for Seahawks vs. Cowboys on Monday Night Football",
-   "published": "2026-12-08T00:32:19+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Cowboys vs. Seahawks on Monday Night Football",
-   "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-cowboys-vs-seahawks-monday-night-football/",
-   "source": "CBS Sports",
-   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Cowboys vs. Seahawks MNF in NFL Week 13",
-   "published": "2026-12-08T00:27:10+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Best Kalshi promo code CBSSPORTS55: Land $55 bonus for Cowboys vs. Seahawks, Monday Night Football predictions",
-   "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-land-55-bonus-for-seahawks-cowboys-monday-night-football-predictions/",
-   "source": "CBS Sports",
-   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Monday Night Football",
-   "published": "2026-12-08T00:24:48+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "Michigan coaching candidates: Eight potential options to replace Kyle Whittingham",
    "link": "https://www.cbssports.com/college-football/news/michigan-football-coaching-candidates-kyle-whittingham-fired-kalen-deboer/",
    "source": "CBS Sports",
    "summary": "From ambitious targets in the SEC and Big Ten to rising stars who sparked turnarounds, breaking down who could lead the Wolverines after Whittingham's dismissal",
    "published": "2026-12-08T00:16:29+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Cowboys vs. Seahawks odds, prediction, betting preview, start time: Monday Night Football picks, best bets",
-   "link": "https://www.cbssports.com/betting/news/cowboys-vs-seahawks-odds-prediction-betting-preview-start-time-monday-night-football-picks-best-bets/",
-   "source": "CBS Sports",
-   "summary": "Best bets and betting preview for Cowboys vs. Seahawks on Monday Night Football",
-   "published": "2026-12-08T00:06:31+00:00"
   },
   {
    "sport": "Soccer",
@@ -179,14 +195,6 @@
   },
   {
    "sport": "Soccer",
-   "title": "I'm A Celebrity winner crowned in series final featuring Rooney",
-   "link": "https://www.bbc.co.uk/news/articles/cm8x07r10gd4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or queen of the jungle.",
-   "published": "2026-12-07T22:47:03+00:00"
-  },
-  {
-   "sport": "Soccer",
    "title": "Podcast: Rangers back on top after dramatic night at Hibs",
    "link": "https://www.bbc.co.uk/sounds/play/p0ps0dp0?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -218,14 +226,6 @@
    "published": "2026-12-07T21:20:00+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Haaland wants to join Barcelona - Tuesday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more.",
-   "published": "2026-12-07T21:16:15+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Today's top games to watch, best bets, odds: Cowboys vs. Seahawks on MNF, Heat vs. Pacers and more",
    "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-cowboys-vs-seahawks-on-mnf-heat-vs-pacers-and-more/",
@@ -235,10 +235,10 @@
   },
   {
    "sport": "NBA",
-   "title": "Steph Curry scores 47 points in return from torn oblique in Warriors' win over Pelicans",
+   "title": "Steph Curry scores 47 in return from torn oblique in Warriors win: 'He's better than ever'",
    "link": "https://www.nytimes.com/athletic/7845815/2026/12/07/steph-curry-warriors-return-pelicans-monday/",
    "source": "The Athletic",
-   "summary": "Monday’s performance marked just the third time in Curry’s illustrious career that he made his first seven three-point attempts in a game,",
+   "summary": "Monday's performance marked just the third time in Curry's illustrious career he made his first seven 3-point attempts in a game,",
    "published": "2026-12-07T20:28:05+00:00"
   },
   {
@@ -262,58 +262,58 @@
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "13sbiplG3Zo",
-   "title": "HORNETS at RAPTORS | FULL GAME HIGHLIGHTS | December 7, 2026",
-   "published": "2026-12-08T03:25:58+00:00"
+   "id": "NUVnotJMeCg",
+   "title": "EXTENDED: HORNETS at RAPTORS | FULL GAME HIGHLIGHTS | December 7, 2026",
+   "published": "2026-12-08T06:19:12+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "XqNmvjUYJ_s",
-   "title": "Scottie Barnes Is Having The Game Of His Life🔥",
-   "published": "2026-12-08T03:02:09+00:00"
+   "id": "xmf61JaGyfk",
+   "title": "EXTENDED: WARRIORS at PELICANS | FULL GAME HIGHLIGHTS | December 7, 2026",
+   "published": "2026-12-08T06:16:54+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "DpHXpjHxoo4",
-   "title": "Tyrese Haliburton PUT ON A SHOW vs Heat | December 7, 2026",
-   "published": "2026-12-08T02:56:38+00:00"
+   "id": "dpuevL29pas",
+   "title": "The Final 4:52 was ABSOLUTELY CRAZY! Hornets at Raptors",
+   "published": "2026-12-08T05:13:14+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "B6jwXrXJVVE",
-   "title": "Curry Pulls Up From Anywhere And Makes It Look Easy!",
-   "published": "2026-12-08T02:53:45+00:00"
+   "id": "XgbHI0dAG1I",
+   "title": "NBA's Top 10 Plays of the Night | December 7, 2026",
+   "published": "2026-12-08T05:12:31+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "5Lr66xr5jEg",
-   "title": "better luck next time Aj Barner 😉",
-   "published": "2026-12-08T03:06:40+00:00"
+   "id": "OuxB0n_62Eg",
+   "title": "Top 15 Plays of Week 13! | 2026 NFL Season",
+   "published": "2026-12-08T04:40:29+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "Sut2om7Miz4",
-   "title": "FUMBLE 🗣️",
-   "published": "2026-12-08T02:23:40+00:00"
+   "id": "yQI61ePuw3A",
+   "title": "Every Team's Best Play of Week 13 | 2026 NFL Season",
+   "published": "2026-12-08T04:40:03+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "24fmyt8mopg",
-   "title": "DAK PRESCOTT ➡️ CEEDEE LAMB FOR THE 67-YARD TD ‼️",
-   "published": "2026-12-08T02:11:54+00:00"
+   "id": "rCTRVOueUTA",
+   "title": "Every Touchdown of Week 13 | 2026 NFL Season",
+   "published": "2026-12-08T04:39:27+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "rmDaYELnZUY",
-   "title": "Rashid Shaheed puts Seattle in great position and Zach Charbonnet finishes the job",
-   "published": "2026-12-08T01:39:58+00:00"
+   "id": "srcKFkvJbRQ",
+   "title": "Top 5 Plays of Week 13!",
+   "published": "2026-12-08T04:27:58+00:00"
   },
   {
    "sport": "Soccer",
