@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-09T04:20:45.461111+00:00",
+ "updated": "2026-12-09T07:35:53.606942+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9e852zp0rryo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "published": "2026-12-09T07:06:53+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "NBA Cup winners and losers: Victor Wembanyama, Jayson Tatum take center stage as Spurs-Celtics final awaits",
+   "link": "https://www.cbssports.com/nba/news/nba-cup-semifinals-winners-losers-celtics-hawks-spurs-grizzlies/",
+   "source": "CBS Sports",
+   "summary": "Wemby is in the middle of the best stretch of his life, and Tatum put on a shotmaking clinic",
+   "published": "2026-12-09T05:49:02+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Isaiah Stewart confronts referee after flagrant foul, ejection in Grizzlies' loss to Spurs",
+   "link": "https://www.nytimes.com/athletic/7849382/2026/12/09/isaiah-stewart-referee-tony-brothers-flagrant-foul-ejection-nba-cup/",
+   "source": "The Athletic",
+   "summary": "Currently in his seventh NBA season, Stewart now has 55 career technical fouls and nine ejections.",
+   "published": "2026-12-09T05:35:25+00:00"
+  },
   {
    "sport": "NBA",
    "title": "Dylan Harper's X-rays negative after leaving NBA Cup game with ankle injury: Source",
@@ -62,7 +86,7 @@
    "title": "No protests, but no win - Man Utd continue with baby steps",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+   "summary": "Manchester United's Champions League game passes without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
    "published": "2026-12-08T23:51:39+00:00"
   },
   {
@@ -130,14 +154,6 @@
    "published": "2026-12-08T22:48:02+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "What to watch in UEFA Champions League on Wednesday: Arsenal vs. Real Madrid, Como back in action, more",
-   "link": "https://www.cbssports.com/soccer/news/what-to-watch-in-uefa-champions-league-on-wednesday-arsenal-vs-real-madrid-como-back-in-action-more/",
-   "source": "CBS Sports",
-   "summary": "Declan Rice and Jude Bellingham will battle in midfield as Jose Mourinho brings Real Madrid to London to face Arsenal in one of the season's biggest Champions League fixtures",
-   "published": "2026-12-08T22:40:30+00:00"
-  },
-  {
    "sport": "NFL",
    "title": "Bears release former second-round pick cornerback Tyrique Stevenson, per report",
    "link": "https://www.cbssports.com/nfl/news/bears-release-former-second-round-pick-cornerback-tyrique-stevenson/",
@@ -178,28 +194,12 @@
    "published": "2026-12-08T22:10:34+00:00"
   },
   {
-   "sport": "NBA",
-   "title": "Adam Silver tours possible Vegas arena sites as NBA prepares to award expansion teams",
-   "link": "https://www.nytimes.com/athletic/7848168/2026/12/08/nba-expansion-seattle-las-vegas-board-of-governors/",
-   "source": "The Athletic",
-   "summary": "The NBA's Board of Governors is expected to discuss, but not necessarily vote on, expansion during next week's meeting.",
-   "published": "2026-12-08T21:57:35+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "Michigan, Wake Forest coach Jake Dickert have had initial meeting about job: Source",
    "link": "https://www.nytimes.com/athletic/7847911/2026/12/08/michigan-football-jake-dickert-meeting-coach-job/",
    "source": "The Athletic",
    "summary": "The timing is tricky for Dickert as a candidate, whose Demon Deacons have a first-round bye in the Playoff.",
    "published": "2026-12-08T21:25:28+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Walmart heiress Nancy Walton Laurie expected to win Vegas NBA expansion bid; Kraken owner could get Seattle",
-   "link": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-laurie-seattle-kraken-holloway/",
-   "source": "CBS Sports",
-   "summary": "The expansions, if approved, are now expected to join the league for the 2029-30 season",
-   "published": "2026-12-08T20:56:56+00:00"
   },
   {
    "sport": "College Football",
