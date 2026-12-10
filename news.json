@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:43:21.980450+00:00",
+ "updated": "2026-12-10T10:41:30.774469+00:00",
  "items": [
   {
    "sport": "Soccer",
@@ -10,20 +10,84 @@
    "published": "2026-12-25T15:36:25+00:00"
   },
   {
+   "sport": "NBA",
+   "title": "Steve Nash was an elite free-throw shooter. LeBron James isn’t. A conversation explains why",
+   "link": "https://www.nytimes.com/athletic/7847837/2026/12/10/lebron-james-steve-nash-free-throws/",
+   "source": "The Athletic",
+   "summary": "“It's like, if I don't make this first one, I'm on the road, crowd gonna boo,” LeBron James said.",
+   "published": "2026-12-10T10:30:45+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL 2026 backup QB rankings revisited: Tommy DeVito's rise, Tyson Bagent's fall",
+   "link": "https://www.nytimes.com/athletic/7850672/2026/12/10/nfl-2026-backup-qb-rankings-updated-devito-bagent-sanders/",
+   "source": "The Athletic",
+   "summary": "The Patriots' Tommy DeVito is the biggest riser in our updated backup quarterback rankings, while the Bears' Tyson Bagent has fallen.",
+   "published": "2026-12-10T10:30:37+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Why the NBA Cup is in Indiana, not Vegas, and how Hinkle Fieldhouse is transforming",
+   "link": "https://www.nytimes.com/athletic/7851215/2026/12/10/nba-cup-indianapolis-hinkle-fieldhouse/",
+   "source": "The Athletic",
+   "summary": "The league has transformed the college gym into an NBA-ready venue while operating under the mantra “Don’t lose what makes Hinkle, Hinkle.”",
+   "published": "2026-12-10T10:13:13+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "How to follow the Premier League on the BBC this weekend",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 15 of the Premier League season on the BBC.",
+   "published": "2026-12-10T10:03:41+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Kyle Whittingham will make $48 million from two schools he's not coaching",
+   "link": "https://www.nytimes.com/athletic/7851381/2026/12/10/kyle-whittingham-48-million-utah-michigan-not-coaching/",
+   "source": "The Athletic",
+   "summary": "Including salary, bonuses and payout money, Whittingham will be well-paid to not coach either Michigan or Utah.",
+   "published": "2026-12-10T10:01:56+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL staff picks for Week 14: Chiefs-Bengals, Rams-49ers, Bills-Packers, more",
+   "link": "https://www.nytimes.com/athletic/7848591/2026/12/10/nfl-staff-picks-week-14-chiefs-bengals-rams-49ers-bills-packers/",
+   "source": "The Athletic",
+   "summary": "There are several big games on the NFL Week 14 schedule. Our staff has picks for each one.",
+   "published": "2026-12-10T10:00:41+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Mbappe stars as Mourinho says Real knew how to 'exploit Arsenal's DNA'",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's…",
+   "published": "2026-12-10T09:53:57+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Who is close to a yellow-card suspension in Champions League?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c54g1vpypgw3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "BBC Sport's Ask Me Anything team explains what the rules are regarding yellow card suspensions in this season's Champions League",
+   "published": "2026-12-10T08:28:00+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Podcast: Hearts, Harry Kane & a huge European night",
+   "link": "https://www.bbc.co.uk/sounds/play/p0psg25n?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Can Hearts and Celtic keep their European dreams alive?",
+   "published": "2026-12-10T08:00:00+00:00"
+  },
+  {
    "sport": "Soccer",
    "title": "Hibs seek SFA clarification over ref calls - gossip",
    "link": "https://www.bbc.co.uk/sport/football/articles/cm3vgyprgglno?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "summary": "Hibs seek explanations over referee calls in loss to Rangers.",
    "published": "2026-12-10T07:31:14+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's…",
-   "published": "2026-12-10T07:01:05+00:00"
   },
   {
    "sport": "Soccer",
@@ -114,30 +178,6 @@
    "published": "2026-12-10T00:19:27+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "How Liverpool's comeback kings were dethroned",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks.",
-   "published": "2026-12-10T00:18:14+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "WATCH: Real Madrid star Kylian Mbappe scores stunning goal against Arsenal in Champions League",
-   "link": "https://www.cbssports.com/soccer/news/watch-real-madrid-star-kylian-mbappe-scores-stunning-goal-against-arsenal-in-champions-league/",
-   "source": "CBS Sports",
-   "summary": "The French striker scored a first-half brace for the visitors at the Emirates on Wednesday",
-   "published": "2026-12-10T00:00:32+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Arsenal's new set piece mediocrity contributes to Real Madrid thrashing in Champions League",
-   "link": "https://www.cbssports.com/soccer/news/arsenals-new-set-piece-mediocrity-contributes-to-real-madrid-thrashing-in-champions-league/",
-   "source": "CBS Sports",
-   "summary": "Arsenal used to dominate with booming, aggressive set pieces. Why has Mikel Arteta blunted his best tactical weapon?",
-   "published": "2026-12-09T23:44:25+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "Wake Forest's Jake Dickert acknowledges Michigan talks ahead of Rose Bowl: Sources",
    "link": "https://www.nytimes.com/athletic/7851120/2026/12/09/jake-dickert-wake-forest-michigan-coaching-search-rose-bowl/",
@@ -154,28 +194,12 @@
    "published": "2026-12-09T22:19:51+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "Tyreek Hill suspended by NFL for rest of 2026 season for violating personal conduct policy",
-   "link": "https://www.cbssports.com/nfl/news/tyreek-hill-suspended-nfl-for-2026-season-violating-personal-conduct-policy/",
-   "source": "CBS Sports",
-   "summary": "Hill can sign with someone, but he cannot participate in any team activity until after the conclusion of the postseason",
-   "published": "2026-12-09T21:38:48+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Malik Beasley pleads guilty on federal gambling charge for rigging games to win prop bets",
    "link": "https://www.cbssports.com/nba/news/malik-beasley-pleads-guilty-federal-gambling-charges/",
    "source": "CBS Sports",
    "summary": "Beasley pleaded guilty to one count of conspiracy to commit wire fraud on Wednesday",
    "published": "2026-12-09T21:33:17+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL suspends WR Tyreek Hill for rest of season for violating personal conduct policy",
-   "link": "https://www.nytimes.com/athletic/7091758/2026/12/09/tyreek-hill-suspended-2026-season/",
-   "source": "The Athletic",
-   "summary": "Hill was released by the Dolphins in February after his 2025 season was cut short due to a significant knee injury.",
-   "published": "2026-12-09T21:21:10+00:00"
   },
   {
    "sport": "NBA",
@@ -232,30 +256,6 @@
    "source": "CBS Sports",
    "summary": "Conference championships are in the books, and while Jeremiah Smith remains the top prospect, Renner's big board has major shakeups as a new QB enters the top 10.",
    "published": "2026-12-09T18:18:33+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Big 12 final grades for 2026 season: Utah earns 'A+'; Deion Sanders, Colorado get 'C-'",
-   "link": "https://www.cbssports.com/college-football/news/big-12-final-grades-every-team-2026-season/",
-   "source": "CBS Sports",
-   "summary": "Three College Football Playoff teams lead the class for the Big 12 in 2026",
-   "published": "2026-12-09T17:37:12+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Why Jalen Brunson isn't as mad at Victor Wembanyama over that Finals Game 3 as Knicks fans are",
-   "link": "https://www.cbssports.com/nba/news/jalen-brunson-victor-wembanyama-knicks-spurs-finals-game-3/",
-   "source": "CBS Sports",
-   "summary": "The newly named Time Magazine Athlete of the Year took the high road on that non-foul, though it's easier to do in hindsight with a ring on his hand",
-   "published": "2026-12-09T17:16:07+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Game-used memorabilia is becoming the new sports rights battleground",
-   "link": "https://www.nytimes.com/athletic/7850295/2026/12/09/game-used-memorabilia-collectibles-nba-nfl-nhl/",
-   "source": "The Athletic",
-   "summary": "The market for game-used memorabilia has grown dramatically in recent years, prompting companies to acquire as many team deals as they can.",
-   "published": "2026-12-09T17:00:40+00:00"
   }
  ],
  "videos": [
@@ -318,6 +318,13 @@
   {
    "sport": "Soccer",
    "channel": "Premier League",
+   "id": "WwVFPqY0aOk",
+   "title": "Nordi Mukiele PERFECTED The Landing! 🤸‍♂️",
+   "published": "2026-12-10T09:41:05+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
    "id": "S4MbM0MZ2BU",
    "title": "Ultimate PL Teammate?! 🤯🔥 Gerrard, Henry, Ferdinand, Shearer",
    "published": "2026-12-09T15:00:05+00:00"
@@ -335,13 +342,6 @@
    "id": "n0RFRfhJKSw",
    "title": "Sol Campbell Reacts To His BEST Premier League Moments! | Hall of Fame 2026",
    "published": "2026-12-08T17:30:14+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "xvFJ6VaItB8",
-   "title": "Moises Caicedo Midfield MASTERCLASS! 🇪🇨",
-   "published": "2026-12-08T15:00:27+00:00"
   },
   {
    "sport": "College Football",
