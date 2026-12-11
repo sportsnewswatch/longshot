@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-11T04:34:06.938937+00:00",
+ "updated": "2026-12-11T07:35:56.768873+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "'Today might be the last day' - the bond between Bronze & Putellas",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Lucy Bronze and Alexia Putellas are two of the best players from this generation and have been firm friends for many years.",
+   "published": "2026-12-11T06:57:16+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmlye7dex5n9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "published": "2026-12-11T06:48:14+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Prisco's Week 14 NFL picks: Packers upset Bills, Chiefs over Bengals and more",
+   "link": "https://www.cbssports.com/nfl/news/pete-priscos-week-14-nfl-picks-packers-bills-jaguars-steelers/",
+   "source": "CBS Sports",
+   "summary": "Pete Prisco reveals all of his Week 14 picks, including the Seahawks to roll over the Giants",
+   "published": "2026-12-11T05:26:08+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Kenny Atkinson suggests 'everything' is on the table after Cavaliers' 50-point loss to Heat",
+   "link": "https://www.nytimes.com/athletic/7854422/2026/12/11/cavaliers-lose-by-50-heat-kenny-atkinson/",
+   "source": "The Athletic",
+   "summary": "When asked about what it would take to correct matters, Atkinson said, \"Everything's on the board when you know situations like this.\"",
+   "published": "2026-12-11T05:25:14+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Pelicans trade Trey Murphy III, Jordan Poole to Nets for Michael Porter Jr. and more: Sources",
+   "link": "https://www.nytimes.com/athletic/7386778/2026/12/11/trey-murphy-trade-pelicans-nets-porter-mann/",
+   "source": "The Athletic",
+   "summary": "The move comes after weeks of speculation about Murphy’s future in New Orleans and an hour after the Pelicans lost to the Nets in Brooklyn.",
+   "published": "2026-12-11T05:07:23+00:00"
+  },
   {
    "sport": "NFL",
    "title": "Vikings defense stands tall, holds off Patriots as Tommy DeVito magic wears off",
@@ -114,14 +154,6 @@
    "published": "2026-12-10T23:24:09+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "Patriots vs. Vikings prediction: Can Tommy DeVito work his magic against Vikings' defense?",
-   "link": "https://www.cbssports.com/nfl/news/patriots-vs-vikings-prediction-odds-spread-line-thursday-night-football-picks/",
-   "source": "CBS Sports",
-   "summary": "Tommy DeVito and the Patriots pursue their third consecutive victory as Kirk Cousins and the Vikings visit Foxborough for a pivotal Thursday night matchup with major playoff…",
-   "published": "2026-12-10T23:17:58+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "Last week, Jake Dickert told me why he was staying at Wake Forest. Now, he's gone",
    "link": "https://www.nytimes.com/athletic/7853523/2026/12/10/jake-dickert-wake-forest-contract-michigan/",
@@ -178,14 +210,6 @@
    "published": "2026-12-10T21:57:06+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Cruz Azul vs. Chivas Guadalajara prediction, where to watch, live stream: Liga MX prediction, odds, lineups",
-   "link": "https://www.cbssports.com/soccer/news/cruz-azul-vs-chivas-guadalajara-prediction-where-to-watch-live-stream-liga-mx-prediction-odds-lineups/",
-   "source": "CBS Sports",
-   "summary": "The first leg of Apertura 2026 Liga MX kicks off on Thursday",
-   "published": "2026-12-10T21:45:04+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "Jake Dickert, Wake Forest and Michigan all look bad if he tries to do two jobs at once in CFP",
    "link": "https://www.nytimes.com/athletic/7853441/2026/12/10/jake-dickert-wake-forest-michigan-coach-cfp/",
@@ -232,89 +256,9 @@
    "source": "The Athletic",
    "summary": "James Wade replaces Chris DeMarco, who was abruptly fired in November after one season, which resulted in a second-round playoff exit.",
    "published": "2026-12-10T20:41:15+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Today's top games to watch, best bets, odds: Patriots vs. Vikings NFL Week 14 TNF, Pistons at 76ers and more",
-   "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-patriots-vs-vikings-nfl-week-14-tnf-pistons-at-76ers-and-more/",
-   "source": "CBS Sports",
-   "summary": "Find best bets and props for the biggest games in sports on Thursday from the SportsLine Projection Model and top CBS Sports experts",
-   "published": "2026-12-10T20:30:48+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Champions League Power Rankings: You come at Real Madrid, you best not miss",
-   "link": "https://www.cbssports.com/soccer/news/champions-league-power-rankings-you-come-at-real-madrid-you-best-not-miss/",
-   "source": "CBS Sports",
-   "summary": "Kylian Mbappe powered a four-goal day against the reigning champions of England, cementing Real Madrid's status as the class of the Champions League",
-   "published": "2026-12-10T19:53:42+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Victor Wembanyama 'intends' to play in NBA Cup final, despite left knee bruise",
-   "link": "https://www.nytimes.com/athletic/7853310/2026/12/10/victory-wembanyama-nba-cup-final-play-injury/",
-   "source": "The Athletic",
-   "summary": "Wemby is officially questionable for the game, as is guard Dylan Harper.",
-   "published": "2026-12-10T19:48:34+00:00"
   }
  ],
  "videos": [
-  {
-   "sport": "NBA",
-   "channel": "NBA",
-   "id": "x9aN7xeQvCE",
-   "title": "TRAIL BLAZERS at MAVERICKS | FULL GAME HIGHLIGHTS | December 10, 2026",
-   "published": "2026-12-11T04:05:11+00:00"
-  },
-  {
-   "sport": "NBA",
-   "channel": "NBA",
-   "id": "JoPWqDav7t0",
-   "title": "Karl-Anthony Towns DID IT ALL vs Hornets | December 10, 2026",
-   "published": "2026-12-11T03:54:39+00:00"
-  },
-  {
-   "sport": "NBA",
-   "channel": "NBA",
-   "id": "ZPnoLuaKMKU",
-   "title": "RAPTORS at BUCKS | FULL GAME HIGHLIGHTS | December 10, 2026",
-   "published": "2026-12-11T03:45:33+00:00"
-  },
-  {
-   "sport": "NBA",
-   "channel": "NBA",
-   "id": "sUgk0WL2Xe8",
-   "title": "PELICANS at NETS | FULL GAME HIGHLIGHTS | December 10, 2026",
-   "published": "2026-12-11T03:43:10+00:00"
-  },
-  {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "KaWaBn4a6Cc",
-   "title": "The rookie seals it off the tip drill! 🫡",
-   "published": "2026-12-11T04:30:40+00:00"
-  },
-  {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "8zieaPL7IMU",
-   "title": "Can Tommy DeVito Save The Day?! Vikings vs Patriots Week 14 Ending",
-   "published": "2026-12-11T04:26:19+00:00"
-  },
-  {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "swj37BMPfi4",
-   "title": "broke his own in-stadium record of 59 yards 🔥",
-   "published": "2026-12-11T03:55:52+00:00"
-  },
-  {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "9rZ1Q2fWYhk",
-   "title": "The drought is over! Jordan Mason gets the Vikings on the board! 🔥",
-   "published": "2026-12-11T03:20:31+00:00"
-  },
   {
    "sport": "Soccer",
    "channel": "Premier League",
@@ -342,34 +286,6 @@
    "id": "TYieeBhO864",
    "title": "Even The Commentator Was Shocked 😳🎙️",
    "published": "2026-12-10T12:59:46+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "c1P4cU0Ezd8",
-   "title": "Marcus Freeman on Notre Dame choosing Cotton Bowl over Rose Bowl in CFP | SportsCenter",
-   "published": "2026-12-11T00:57:31+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "s2wGPfiy4Ec",
-   "title": "Hour 4: More CALLers!",
-   "published": "2026-12-11T00:15:29+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "upwrhiKyJsQ",
-   "title": "Hour 3: We Continue Taking CALLers!",
-   "published": "2026-12-10T23:44:10+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "xSDNRWCtN8Y",
-   "title": "Jake Dickert to MICHIGAN 🚨 'An excellent hire for the Wolverines!' - Dusty Dvoracek 👏 | SportsCenter",
-   "published": "2026-12-10T23:27:22+00:00"
   }
  ]
 }
