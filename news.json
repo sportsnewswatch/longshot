@@ -1,21 +1,133 @@
 {
- "updated": "2026-12-11T07:35:56.768873+00:00",
+ "updated": "2026-12-11T10:36:43.325971+00:00",
  "items": [
   {
-   "sport": "Soccer",
-   "title": "'Today might be the last day' - the bond between Bronze & Putellas",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Lucy Bronze and Alexia Putellas are two of the best players from this generation and have been firm friends for many years.",
-   "published": "2026-12-11T06:57:16+00:00"
+   "sport": "NBA",
+   "title": "Celtics' Brad Stevens returns to the basketball 'church' that helped shape him",
+   "link": "https://www.nytimes.com/athletic/7852761/2026/12/11/celtics-brad-stevens-hinkle-fieldhouse-nba-cup/",
+   "source": "The Athletic",
+   "summary": "Hinkle Fieldhouse, which will host the NBA Cup championship game Friday, is a rare vault of basketball history.",
+   "published": "2026-12-11T10:32:33+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Ohio State's NFL receivers are in awe of Jeremiah Smith: 'He's No. 1, to be honest'",
+   "link": "https://www.nytimes.com/athletic/7847809/2026/12/11/jeremiah-smith-ohio-state-wide-receivers-legacy/",
+   "source": "The Athletic",
+   "summary": "With the Heisman Trophy ceremony on tap, former Buckeyes stars weighed in on their record-setting protégé.",
+   "published": "2026-12-11T10:30:53+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Ohio State's NFL receivers are in awe of Jeremiah Smith: 'He's No. 1, to be honest'",
+   "link": "https://www.nytimes.com/athletic/7847809/2026/12/11/jeremiah-smith-ohio-state-wide-receivers-legacy/",
+   "source": "The Athletic",
+   "summary": "With the Heisman Trophy ceremony on tap, former Buckeyes stars weighed in on their record-setting protégé.",
+   "published": "2026-12-11T10:30:53+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Trade grades: Trey Murphy III gives Nets talent at a value. What do the Pelicans do now?",
+   "link": "https://www.nytimes.com/athletic/7854645/2026/12/11/nba-trade-grades-porter-murphy-nets-pelicans/",
+   "source": "The Athletic",
+   "summary": "Murphy is signed for another two seasons after this one for about $59 million. That’s a great value for what he can do.",
+   "published": "2026-12-11T10:15:54+00:00"
   },
   {
    "sport": "Soccer",
-   "title": "Who am I? Plus today's other quizzes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmlye7dex5n9o?at_medium=RSS&at_campaign=rss",
+   "title": "Aberdeen & council may sign new stadium deal - gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckvg2ddd8plpo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "published": "2026-12-11T06:48:14+00:00"
+   "summary": "Latest on Aberdeen stadium move and coaching departure from Kilmarnock.",
+   "published": "2026-12-11T10:11:02+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Eidur to Andri: The Gudjohnsen propelling Blackburn's promotion bid",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c98r73x74d00o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Blackburn forward Andri Gudjohnsen, one of the Championship's finest finishers this term, speaks to BBC Sport about his impressive form and father Eidur's path in English football.",
+   "published": "2026-12-11T10:06:21+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "How Steve Nash and Dirk Nowitzki's friendship is coming full circle on your TV",
+   "link": "https://www.nytimes.com/athletic/7848656/2026/12/11/steve-nash-dirk-nowitzki-amazon-tv-nba-cup-mavericks/",
+   "source": "The Athletic",
+   "summary": "The Nash-Nowitzki bond has stretched from their Mavericks days in the 1990s and 2000s. On Friday, they’ll be analysts for the NBA Cup final.",
+   "published": "2026-12-11T10:04:31+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL run game evolution: How important is rushing the ball in 2026?",
+   "link": "https://www.nytimes.com/athletic/7853994/2026/12/11/nfl-running-game-importance-analytics/",
+   "source": "The Athletic",
+   "summary": "The conclusions of analytics in 2019 stand in some cases, but perspectives have changed about using the run today.",
+   "published": "2026-12-11T10:00:44+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Heisman Trophy odds: Jeremiah Smith huge favorite, but does Devon Dampier have a chance?",
+   "link": "https://www.nytimes.com/athletic/7847843/2026/12/11/heisman-trophy-odds-smith-dampier-lopez-mensah/",
+   "source": "The Athletic",
+   "summary": "Jeremiah Smith is the clear favorite to win the award heading into Saturday's ceremony. Let's look back at how the odds moved.",
+   "published": "2026-12-11T10:00:14+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "207? 77? 42? Calculating how many points Man City could be deducted",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails.",
+   "published": "2026-12-11T09:48:36+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on Friday.",
+   "published": "2026-12-11T09:31:57+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Devenny targeting big 2027 for club and country",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjdx1p5zpyv0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Northern Ireland's Justin Devenny says the prospect of dropping into the Championship was \"a little scary\" at first but is aiming for a quick return to the Premier League with new…",
+   "published": "2026-12-11T08:23:27+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "J.J. McCarthy raised red flags with the Vikings. Now the Giants QB reveals how he's matured",
+   "link": "https://www.nytimes.com/athletic/7852236/2026/12/11/jj-mccarthy-giants-vikings-trade-journey/",
+   "source": "The Athletic",
+   "summary": "McCarthy has taken an unconventional NFL path, and despite his recent successes, he knows he is still far from a finished product.",
+   "published": "2026-12-11T08:00:12+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Podcast: Friday fan zone - VAR mayhem & Hampden showdown",
+   "link": "https://www.bbc.co.uk/sounds/play/p0psp73b?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Rangers v Hibs: revenge or redemption at Hampden?",
+   "published": "2026-12-11T08:00:00+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Have Newcastle made a mistake letting Woltemade go?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "As Newcastle struggle to convert chances into wins, Nick Woltemade is making an impression at Juventus, the club he joined on loan from the Magpies.",
+   "published": "2026-12-11T07:45:43+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Too late to sign Fernandes? FPL gameweek 15 dilemmas",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr868ey95edeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Bring in Bruno Fernandes? Stick with the Arsenal defence? The dilemmas facing Fantasy Premier League managers for gameweek 15.",
+   "published": "2026-12-11T07:44:16+00:00"
   },
   {
    "sport": "NFL",
@@ -90,14 +202,6 @@
    "published": "2026-12-11T01:00:14+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Professional footballers face 'double the risk' of motor neurone disease",
-   "link": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.",
-   "published": "2026-12-11T00:18:04+00:00"
-  },
-  {
    "sport": "NFL",
    "title": "Use DraftKings promo code to get $150 in bonus bets for Vikings-Patriots, Thursday Night Football betting",
    "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-vikings-patriots-thursday-night-football-betting/",
@@ -112,46 +216,6 @@
    "source": "CBS Sports",
    "summary": "Sign up with the latest FanDuel promo code and wager on Thursday Night Football to get your bonus bets",
    "published": "2026-12-10T23:58:56+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC Milan which ended in disappointed after thousands of Black Cats fans flooded into the Italian city.",
-   "published": "2026-12-10T23:55:41+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Vikings vs. Patriots, NFL Thursday Night Football",
-   "link": "https://www.cbssports.com/betting/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-vikings-vs-patriots-nfl-thursday-night-football/",
-   "source": "CBS Sports",
-   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades when making predictions on Week 14 Thursday Night Football",
-   "published": "2026-12-10T23:46:22+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "'Non-negotiable' - Frank rules out January Palace exit for Mateta",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6ewvqjw4keyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Crystal Palace manager Thomas Frank has given a guarantee that striker Jean-Philippe Mateta will not leave the club in January.",
-   "published": "2026-12-10T23:39:26+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Week 14 NFL betting promos: Get nearly $4,000 in bonuses from betting apps, sportsbooks for Patriots-Vikings",
-   "link": "https://www.cbssports.com/betting/news/week-14-nfl-betting-promos-get-nearly-4000-in-bonuses-from-betting-apps-sportsbooks-for-patriots-vikings/",
-   "source": "CBS Sports",
-   "summary": "Top Week 14 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-   "published": "2026-12-10T23:26:17+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Vikings vs. Patriots odds, prediction, betting preview, start time: Thursday Night Football picks, best bets",
-   "link": "https://www.cbssports.com/betting/news/vikings-vs-patriots-odds-prediction-betting-preview-start-time-thursday-night-football-picks-best-bets/",
-   "source": "CBS Sports",
-   "summary": "Best bets and betting preview for New England Patriots vs. Minnesota Vikings on Thursday Night Football",
-   "published": "2026-12-10T23:24:09+00:00"
   },
   {
    "sport": "College Football",
@@ -178,30 +242,6 @@
    "published": "2026-12-10T22:41:17+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Chelsea in race for Nusa - Friday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Chelsea are keen on Antonio Nusa but RB Leipzig do not plan to sell the winger, Richarlison would welcome switching Tottenham for Manchester United, Liverpool open talks for…",
-   "published": "2026-12-10T22:25:55+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Will Celtic take Europa League chance after another late winner?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "After another dramatic Europa League away win, Celtic give themselves a chance to progress - but will they take it?",
-   "published": "2026-12-10T22:11:50+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Euro Leagues",
-   "link": "https://www.bbc.co.uk/sounds/play/p0psmmgc?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Why are Premier League teams struggling in this season’s Champions League?",
-   "published": "2026-12-10T22:08:00+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "Army vs. Navy Game 2026 prediction, pick, odds, spread: Black Knights, Midshipmen meet for 127th time",
    "link": "https://www.cbssports.com/college-football/news/army-navy-game-2026-prediction-picks-odds-spread-where-to-watch-live/",
@@ -216,49 +256,65 @@
    "source": "The Athletic",
    "summary": "Just like college football a year ago in universal scorn of Lane Kiffin, so it should be with Jake Dickert.",
    "published": "2026-12-10T21:39:51+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Will Jake Dickert coach Wake Forest in College Football Playoff? Demon Deacons coach plans to remain with team",
-   "link": "https://www.cbssports.com/college-football/news/will-jake-dickert-coach-wake-forest-college-football-playoff-2026/",
-   "source": "CBS Sports",
-   "summary": "Dickert plans to stick with the Demon Deacons for the remainder of the season",
-   "published": "2026-12-10T21:30:37+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Celtics, Spurs ready to write next chapter in Hinkle Fieldhouse's storied history",
-   "link": "https://www.nytimes.com/athletic/7853462/2026/12/10/nba-cup-final-hinkle-fieldhouse-celtics-spurs-history/",
-   "source": "The Athletic",
-   "summary": "The Celtics and Spurs tip off for the NBA Cup final, bragging rights and prize money Friday night.",
-   "published": "2026-12-10T21:20:59+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Michigan hires Jake Dickert: Wolverines poach CFP-bound Wake Forest coach to replace Kyle Whittingham",
-   "link": "https://www.cbssports.com/college-football/news/michigan-hires-jake-dickert-wolverines-football-coach-wake-forest/",
-   "source": "CBS Sports",
-   "summary": "The Wolverines are in line to land the Demon Deacons coach to take over for Kyle Whittingham",
-   "published": "2026-12-10T21:19:20+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "What do players have in mind for NBA Cup prize money? A truck 'to tow my other trucks'",
-   "link": "https://www.nytimes.com/athletic/7853475/2026/12/10/celtics-spurs-nba-cup-final-winnings/",
-   "source": "The Athletic",
-   "summary": "Each player on the winning Cup team takes home an extra $604,985, while the losing players walk away with $241,994 each.",
-   "published": "2026-12-10T21:03:53+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "New York Liberty hire James Wade as head coach",
-   "link": "https://www.nytimes.com/athletic/7836731/2026/12/10/new-york-liberty-hire-james-wade-coach-wnba/",
-   "source": "The Athletic",
-   "summary": "James Wade replaces Chris DeMarco, who was abruptly fired in November after one season, which resulted in a second-round playoff exit.",
-   "published": "2026-12-10T20:41:15+00:00"
   }
  ],
  "videos": [
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "5es_dTGTP7Q",
+   "title": "NBA's Nightly Recap | December 10, 2026",
+   "published": "2026-12-11T08:42:05+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "UnpshVFq9UE",
+   "title": "NBA's Top 10 Plays of the Night | December 10, 2026",
+   "published": "2026-12-11T07:13:46+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "vzTjtcCMvd8",
+   "title": "Kevin Durant (33 PTS) & Alperen Şengün (21 PTS) Combine for 54 PTS in Win Over Clippers 🔥",
+   "published": "2026-12-11T06:44:16+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "L0fGCr1TTV4",
+   "title": "STEPH CURRY: “I PROBABLY WOULDN’T HAVE WENT TO DAVIDSON” 😂",
+   "published": "2026-12-11T06:40:00+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "79_H9Smw_rM",
+   "title": "Minnesota Vikings vs New England Patriots Game Highlights | 2026 NFL Season Week 14",
+   "published": "2026-12-11T04:32:56+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "KaWaBn4a6Cc",
+   "title": "The rookie seals it off the tip drill! 🫡",
+   "published": "2026-12-11T04:30:40+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "8zieaPL7IMU",
+   "title": "Can Tommy DeVito Save The Day?! Vikings vs Patriots Week 14 Ending",
+   "published": "2026-12-11T04:26:19+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "swj37BMPfi4",
+   "title": "broke his own in-stadium record of 59 yards 🔥",
+   "published": "2026-12-11T03:55:52+00:00"
+  },
   {
    "sport": "Soccer",
    "channel": "Premier League",
@@ -270,7 +326,7 @@
    "sport": "Soccer",
    "channel": "Premier League",
    "id": "Dpu39z0h6OE",
-   "title": "Fixture Swing Incoming? | FPL 2026/27",
+   "title": "How To Get Ready For The Festive Fixture Focus | FPL 2026/27",
    "published": "2026-12-10T15:57:25+00:00"
   },
   {
@@ -286,6 +342,34 @@
    "id": "TYieeBhO864",
    "title": "Even The Commentator Was Shocked 😳🎙️",
    "published": "2026-12-10T12:59:46+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "c1P4cU0Ezd8",
+   "title": "Marcus Freeman on Notre Dame choosing Cotton Bowl over Rose Bowl in CFP | SportsCenter",
+   "published": "2026-12-11T00:57:31+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "s2wGPfiy4Ec",
+   "title": "Hour 4: More CALLers!",
+   "published": "2026-12-11T00:15:29+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "upwrhiKyJsQ",
+   "title": "Hour 3: We Continue Taking CALLers!",
+   "published": "2026-12-10T23:44:10+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "xSDNRWCtN8Y",
+   "title": "Jake Dickert to MICHIGAN 🚨 'An excellent hire for the Wolverines!' - Dusty Dvoracek 👏 | SportsCenter",
+   "published": "2026-12-10T23:27:22+00:00"
   }
  ]
 }
