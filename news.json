@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-11T01:16:43.415041+00:00",
+ "updated": "2026-12-11T04:34:06.938937+00:00",
  "items": [
+  {
+   "sport": "NFL",
+   "title": "Vikings defense stands tall, holds off Patriots as Tommy DeVito magic wears off",
+   "link": "https://www.nytimes.com/athletic/7854293/2026/12/10/vikings-patriots-nfl-score-result-takeaways-tnf/",
+   "source": "The Athletic",
+   "summary": "The Vikings defense limited the Patriots to 193 yards of offense and DeVito to just a 163-yard passing performance with two interceptions.",
+   "published": "2026-12-11T04:27:32+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Wake Forest GM Rob Schlaeger to join Jake Dickert at Michigan: Source",
+   "link": "https://www.nytimes.com/athletic/7854369/2026/12/10/wake-forest-gm-rob-schlaeger-michigan-jake-dickert/",
+   "source": "The Athletic",
+   "summary": "Schlaeger became Wake Forest's GM on Dickert's staff in January 2025 after serving in that same role at Washington State.",
+   "published": "2026-12-11T03:32:43+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Paul George explains why it'd be 'special' for Celtics to win NBA Cup for Brad Stevens",
+   "link": "https://www.cbssports.com/nba/news/paul-george-brad-stevens-celtics-spurs-nba-cup/",
+   "source": "CBS Sports",
+   "summary": "The Celtics will take on the Spurs on Friday in a building that holds major significance for Stevens",
+   "published": "2026-12-11T01:29:26+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Jaguars' J.K. Dobbins breaks silence on Broncos suspension, release",
+   "link": "https://www.cbssports.com/nfl/news/j-k-dobbins-denies-conduct-detrimental-to-team-broncos-suspension-release/",
+   "source": "CBS Sports",
+   "summary": "Dobbins pushed back on the narrative surrounding his exit from Denver",
+   "published": "2026-12-11T01:20:46+00:00"
+  },
   {
    "sport": "NBA",
    "title": "Zaire Wade, son of Dwyane Wade, charged with attempted murder, animal cruelty",
@@ -8,6 +40,14 @@
    "source": "The Athletic",
    "summary": "During an arraignment Tuesday, Zaire Wade entered a plea of not guilty, according to court records.",
    "published": "2026-12-11T01:08:34+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Zaire Wade, son of Dwyane Wade, charged with attempted murder, animal cruelty, per reports",
+   "link": "https://www.cbssports.com/nba/news/zaire-wade-charged-attempted-murder-animal-cruelty-dwyane-wade/",
+   "source": "CBS Sports",
+   "summary": "Wade, 24, is facing three felonies and has pleaded not guilty to all charges",
+   "published": "2026-12-11T01:00:14+00:00"
   },
   {
    "sport": "Soccer",
@@ -90,28 +130,12 @@
    "published": "2026-12-10T23:15:19+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "Patriots vs. Vikings odds, picks, prediction: NFL Week 14 best bets, player props for Thursday Night Football",
-   "link": "https://www.cbssports.com/betting/news/patriots-vs-vikings-odds-picks-prediction-nfl-week-14-best-bets-player-props-for-thursday-night-football/",
-   "source": "CBS Sports",
-   "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Thursday Night Football in NFL Week 14",
-   "published": "2026-12-10T23:05:27+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "Winners, losers as Jake Dickert takes Michigan job: Wolverines may have locked in long-term stability",
    "link": "https://www.cbssports.com/college-football/news/michigan-hires-jake-dickert-winners-losers/",
    "source": "CBS Sports",
    "summary": "A historic playoff run turns into a sideshow in Winston-Salem, while the Wolverines land long-term stability and Texas gets a clearer path to the semifinals",
    "published": "2026-12-10T22:59:13+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Can a midseason change save Justin Herbert? Why Mike McDaniel's firing might fuel a QB rebound",
-   "link": "https://www.cbssports.com/nfl/news/can-offensive-coordinator-save-justin-herbert-mike-mcdaniel-firing-qb-rebound/",
-   "source": "CBS Sports",
-   "summary": "The Chargers shook up their coaching staff, and Herbert might benefit down the stretch of the season",
-   "published": "2026-12-10T22:50:58+00:00"
   },
   {
    "sport": "College Football",
@@ -194,14 +218,6 @@
    "published": "2026-12-10T21:19:20+00:00"
   },
   {
-   "sport": "College Football",
-   "title": "NFL requiring early-entry draft prospects to forfeit college eligibility: Memo",
-   "link": "https://www.nytimes.com/athletic/7853507/2026/12/10/nfl-draft-prospects-college-eligibility-underclassmen/",
-   "source": "The Athletic",
-   "summary": "The league's adjusted rules will essentially block any prospect who enters the draft from returning to college football.",
-   "published": "2026-12-10T21:08:25+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "What do players have in mind for NBA Cup prize money? A truck 'to tow my other trucks'",
    "link": "https://www.nytimes.com/athletic/7853475/2026/12/10/celtics-spurs-nba-cup-final-winnings/",
@@ -240,80 +256,64 @@
    "source": "The Athletic",
    "summary": "Wemby is officially questionable for the game, as is guard Dylan Harper.",
    "published": "2026-12-10T19:48:34+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "How Stephon Castle's improved 3-point shooting has elevated the Spurs to even greater heights",
-   "link": "https://www.cbssports.com/nba/news/stephon-castle-improved-shooting-spurs-victor-wembanyama-celtics-nba-cup/",
-   "source": "CBS Sports",
-   "summary": "Castle is shooting a career-high 40% from deep entering Friday night's NBA Cup final vs. the Celtics",
-   "published": "2026-12-10T18:30:32+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Walmart heiress' $13 billion bid for Las Vegas NBA expansion team recommended for approval, per report",
-   "link": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-recommendation/",
-   "source": "CBS Sports",
-   "summary": "The NBA expansion committee has reportedly recommended Nancy Walton Laurie's bid to the board of governors",
-   "published": "2026-12-10T17:43:41+00:00"
   }
  ],
  "videos": [
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "NeK6mxfalYI",
-   "title": "Ausar Thompson never gives up on a play 😤",
-   "published": "2026-12-11T00:48:53+00:00"
+   "id": "x9aN7xeQvCE",
+   "title": "TRAIL BLAZERS at MAVERICKS | FULL GAME HIGHLIGHTS | December 10, 2026",
+   "published": "2026-12-11T04:05:11+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "lVy2RmA8sXM",
-   "title": "Coby White would not be denied 💪",
-   "published": "2026-12-11T00:44:00+00:00"
+   "id": "JoPWqDav7t0",
+   "title": "Karl-Anthony Towns DID IT ALL vs Hornets | December 10, 2026",
+   "published": "2026-12-11T03:54:39+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "KhOLsOKUtQY",
-   "title": "These two are going to be doing this all season 😂",
-   "published": "2026-12-11T00:37:52+00:00"
+   "id": "ZPnoLuaKMKU",
+   "title": "RAPTORS at BUCKS | FULL GAME HIGHLIGHTS | December 10, 2026",
+   "published": "2026-12-11T03:45:33+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "iFNBSgUa1II",
-   "title": "Trae Young with the patience and drops a dime to Dybantsa 😤.",
-   "published": "2026-12-11T00:34:59+00:00"
+   "id": "sUgk0WL2Xe8",
+   "title": "PELICANS at NETS | FULL GAME HIGHLIGHTS | December 10, 2026",
+   "published": "2026-12-11T03:43:10+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "MJIJsVmgUbo",
-   "title": "Shedeur Proves Himself AND Matt Wrong",
-   "published": "2026-12-11T00:01:05+00:00"
+   "id": "KaWaBn4a6Cc",
+   "title": "The rookie seals it off the tip drill! 🫡",
+   "published": "2026-12-11T04:30:40+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "TzV6HfDz11M",
-   "title": "Power Rankings + Former Texans (S) Glover Quin joins the show! | Lots To Say",
-   "published": "2026-12-10T23:49:34+00:00"
+   "id": "8zieaPL7IMU",
+   "title": "Can Tommy DeVito Save The Day?! Vikings vs Patriots Week 14 Ending",
+   "published": "2026-12-11T04:26:19+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "DFQTHxw9C-E",
-   "title": "What a life",
-   "published": "2026-12-10T22:02:10+00:00"
+   "id": "swj37BMPfi4",
+   "title": "broke his own in-stadium record of 59 yards 🔥",
+   "published": "2026-12-11T03:55:52+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "VabY-8xcRT0",
-   "title": "Dexter Lawrence has no Celly for Joe Burrow 😂",
-   "published": "2026-12-10T19:00:16+00:00"
+   "id": "9rZ1Q2fWYhk",
+   "title": "The drought is over! Jordan Mason gets the Vikings on the board! 🔥",
+   "published": "2026-12-11T03:20:31+00:00"
   },
   {
    "sport": "Soccer",
@@ -346,6 +346,13 @@
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
+   "id": "c1P4cU0Ezd8",
+   "title": "Marcus Freeman on Notre Dame choosing Cotton Bowl over Rose Bowl in CFP | SportsCenter",
+   "published": "2026-12-11T00:57:31+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
    "id": "s2wGPfiy4Ec",
    "title": "Hour 4: More CALLers!",
    "published": "2026-12-11T00:15:29+00:00"
@@ -363,13 +370,6 @@
    "id": "xSDNRWCtN8Y",
    "title": "Jake Dickert to MICHIGAN 🚨 'An excellent hire for the Wolverines!' - Dusty Dvoracek 👏 | SportsCenter",
    "published": "2026-12-10T23:27:22+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "OKNrBVmqo2Q",
-   "title": "Hour 2: Paul Finebaum Continues Reacting to Dickert Finalizing Deal To Michigan",
-   "published": "2026-12-10T23:05:42+00:00"
   }
  ]
 }
