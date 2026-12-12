@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-12T10:13:10.495643+00:00",
+ "updated": "2026-12-12T13:00:20.372322+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "Listen: Off the Ball with guest Paul McStay",
+   "link": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_scotland_fm?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "The most petty and ill-informed football show on radio.",
+   "published": "2026-12-12T14:00:00+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Ohio State DC Matt Patricia resigns: Buckeyes' four-loss season yields first major staff change",
+   "link": "https://www.cbssports.com/college-football/news/matt-patricia-resigns-ohio-state-defensive-coordinator/",
+   "source": "CBS Sports",
+   "summary": "Ohio State failed to recover from losing seven NFL Draft picks on Patricia's side of the football in 2026",
+   "published": "2026-12-12T12:56:40+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Jake Dickert, Lane Kiffin and the CFP calendar: Is this the new normal for college football?",
+   "link": "https://www.nytimes.com/athletic/7856350/2026/12/12/jake-dickert-lane-kiffin-cfp-coaching-changes-calendar/",
+   "source": "The Athletic",
+   "summary": "\"I don’t know if there’s any villains here. It’s just people caught up in circumstances,\" Florida AD Scott Stricklin said.",
+   "published": "2026-12-12T11:00:47+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Meet the rugby coach who helps Myles Garrett hit even harder",
+   "link": "https://www.nytimes.com/athletic/7855333/2026/12/12/myles-garrett-la-rams-rugby-collision-coach/",
+   "source": "The Athletic",
+   "summary": "Known as the “Collision Coach,” Billy Coffey shared his methods with the NFL’s reigning Defensive Player of the Year.",
+   "published": "2026-12-12T10:22:00+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Who are Republic of Ireland's World Cup opponents?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cj1dvylllygxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "BBC Sport NI looks at Republic of Ireland's World Cup Group H opponents USA, Sweden and Philippines.",
+   "published": "2026-12-12T10:18:49+00:00"
+  },
   {
    "sport": "College Football",
    "title": "How to watch 2026 Heisman Trophy ceremony: Ohio State's Jeremiah Smith aims for history",
@@ -88,22 +128,6 @@
    "source": "BBC Sport",
    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
    "published": "2026-12-12T07:01:02+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Tottenham boost European hopes with narrow win over Charlton",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmwy8j40x5ljo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Tottenham moved level on points with London City Lionesses in the Champions League qualification spots with a needlessly narrow home win over Women's Super League bottom side…",
-   "published": "2026-12-12T06:21:26+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Arsenal hit four in win over Everton",
-   "link": "https://www.bbc.co.uk/sport/football/videos/crjeqj0plw9qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Taylor Hinds scored a stunning individual goal before Alessia Russo hit a double as Arsenal began life after Renee Slegers with an impressive Women's Super League victory at…",
-   "published": "2026-12-12T06:18:26+00:00"
   },
   {
    "sport": "NBA",
@@ -202,22 +226,6 @@
    "published": "2026-12-11T23:09:58+00:00"
   },
   {
-   "sport": "College Football",
-   "title": "LSU offensive coordinator Charlie Weis Jr. accepts same role at Alabama",
-   "link": "https://www.nytimes.com/athletic/7856452/2026/12/11/lsu-charlie-weis-offensive-coordinator-alabama/",
-   "source": "The Athletic",
-   "summary": "Weis will leave longtime boss Lane Kiffin to join an LSU rival on Kalen DeBoer’s staff after DeBoer fired Ryan Grubb.",
-   "published": "2026-12-11T22:44:16+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "A bittersweet Heisman moment: Gio Lopez navigates Wake Forest coaching drama as Jake Dickert bolts to Michigan",
-   "link": "https://www.cbssports.com/college-football/news/gio-lopez-wake-forest-heisman-trophy-jake-dickert-michigan/",
-   "source": "CBS Sports",
-   "summary": "The Demon Deacons quarterback called the coach's abrupt departure for Michigan ahead of the CFP a sour note, but he remains locked in on Heisman weekend and the Rose Bowl",
-   "published": "2026-12-11T22:33:56+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Magic Johnson denies report he's seeking investors to bid on Seattle NBA expansion franchise",
    "link": "https://www.cbssports.com/nba/news/magic-johnson-denies-bid-seattle-nba-franchise-report/",
@@ -248,14 +256,6 @@
    "source": "The Athletic",
    "summary": "LaPorta has averaged 11.4 yards per reception on 232 career catches since entering the league in 2023.",
    "published": "2026-12-11T20:50:41+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL players save more than $1.18 million in fines via appeals process, NFLPA announces",
-   "link": "https://www.nytimes.com/athletic/7856183/2026/12/11/nfl-players-association-fine-money-reduced/",
-   "source": "The Athletic",
-   "summary": "A new appeals process will refund players some of their fine money if they have not been repeat offenders by season's end.",
-   "published": "2026-12-11T20:30:46+00:00"
   }
  ],
  "videos": [
@@ -318,6 +318,13 @@
   {
    "sport": "Soccer",
    "channel": "Premier League",
+   "id": "Qmo0FjgXP6Q",
+   "title": "FPL Deadline Countdown | Last-Minute Advice | GW15",
+   "published": "2026-12-12T12:35:41+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
    "id": "rd18udYiGw8",
    "title": "\"I Don't Care About Goalies!\" 😅🧤",
    "published": "2026-12-11T17:00:10+00:00"
@@ -335,13 +342,6 @@
    "id": "htcWwGrIg0w",
    "title": "THIS Brentford Player Is Making Things Happen! 👏",
    "published": "2026-12-11T15:30:15+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "0jvjbVMet2U",
-   "title": "HILARIOUS Yaya Toure and Eden Hazard Moment 😂",
-   "published": "2026-12-11T13:00:31+00:00"
   },
   {
    "sport": "College Football",
