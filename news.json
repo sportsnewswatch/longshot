@@ -1,53 +1,149 @@
 {
- "updated": "2026-12-13T18:59:15.184443+00:00",
+ "updated": "2026-12-13T21:56:46.279457+00:00",
  "items": [
   {
-   "sport": "NFL",
-   "title": "NFL Simulator 2026: Live forecast of the playoff picture and outcomes for every team",
-   "link": "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/",
+   "sport": "Soccer",
+   "title": "Bundesliga",
+   "link": "https://www.bbc.co.uk/iplayer/episode/l005953j?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Watch highlights from matchday 13 in the Bundesliga.",
+   "published": "2026-12-13T21:50:21+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Colorado State to name Montana State's Brent Vigen next football coach: Reports",
+   "link": "https://www.nytimes.com/athletic/7860423/2026/12/13/colorado-state-brent-vigen-jim-mora-football-coach/",
    "source": "The Athletic",
-   "summary": "",
-   "published": "2026-12-13T18:50:13+00:00"
+   "summary": "Vigen led the Bobcats to the FCS championship last season and will replace Jim Mora, who was fired after one season in Fort Collins.",
+   "published": "2026-12-13T21:49:52+00:00"
   },
   {
    "sport": "NFL",
-   "title": "Introducing the NFL Simulator’s Playoff Assistant",
-   "link": "https://www.nytimes.com/athletic/interactive/nfl-playoff-simulator-2026-assistant-chat-tool-how-it-works/",
+   "title": "Baker Mayfield stuns Ravens on last-second TD throw, keeps Bucs’ slim playoff hopes alive",
+   "link": "https://www.nytimes.com/athletic/7860299/2026/12/13/buccaneers-ravens-score-results-baker-mayfield-stats/",
    "source": "The Athletic",
-   "summary": "",
-   "published": "2026-12-13T18:48:56+00:00"
+   "summary": "The throw to Cade Otton came on the final play after a back-and-forth fourth quarter, and sent the Ravens to their eighth consecutive loss.",
+   "published": "2026-12-13T21:43:19+00:00"
   },
   {
    "sport": "Soccer",
-   "title": "Chawinga voted BBC Women's Footballer of the Year",
-   "link": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo?at_medium=RSS&at_campaign=rss",
+   "title": "Man Utd stay in relegation zone after defeat by bottom side Palace",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "Kansas City Current and Malawi forward Temwa Chawinga is voted BBC World Service Women's Footballer of the Year 2026.",
-   "published": "2026-12-13T18:35:22+00:00"
+   "summary": "Manchester United remain in the Premier League relegation zone after Jean-Philippe Mateta's double secures a priceless victory for bottom club Crystal Palace.",
+   "published": "2026-12-13T21:37:00+00:00"
   },
   {
    "sport": "Soccer",
-   "title": "'Special moment' - Lincoln and Norwich unite for Clement",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmgqxd04ez1no?at_medium=RSS&at_campaign=rss",
+   "title": "Arsenal thrash Bournemouth to extend lead at top of table",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c8e39dd2w1x4o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "Norwich City interim boss Ryan Garry praises Lincoln City's \"outstanding\" treatment of the Canaries as they created a \"special moment\" to pay tribute to Philippe Clement.",
-   "published": "2026-12-13T18:33:39+00:00"
+   "summary": "Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium.",
+   "published": "2026-12-13T21:29:13+00:00"
   },
   {
    "sport": "NFL",
-   "title": "Mike Tomlin's coaching future: NFL teams looking to hire former Steelers coach face possible roadblock",
-   "link": "https://www.cbssports.com/nfl/news/mike-tomlins-coaching-future-possible-roadblock-could-prevent-teams-from-hiring/",
+   "title": "Bo Nix, Broncos keep bid for AFC’s No. 1 playoff seed alive with walk-off win over Jets",
+   "link": "https://www.nytimes.com/athletic/7860340/2026/12/13/broncos-jets-score-results-bo-nix/",
+   "source": "The Athletic",
+   "summary": "Denver claimed its 17th straight victory in one-score games, while New York fell to 4-9, on Wil Lutz's last-second field goal.",
+   "published": "2026-12-13T21:29:06+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Jackson hits hat-trick as Aston Villa demolish Coventry",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Nicolas Jackson scores a hat-trick as Aston Villa thrash Coventry City in the first Premier League game between the clubs for 25 years.",
+   "published": "2026-12-13T21:28:12+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Brighton end winless run with victory against Everton",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Pascal Gross and Charalampos Kostoulas were on target as Brighton ende a four-match winless run in the Premier League with a deserved victory over a tepid Everton.",
+   "published": "2026-12-13T21:28:04+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "O'Nien gets first Premier League goal as Sunderland draw with Forest",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ck053dd930rpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Centre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest.",
+   "published": "2026-12-13T21:27:54+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Bears struggle to put away lowly Dolphins. How concerning is Chicago's defense?",
+   "link": "https://www.nytimes.com/athletic/7859866/2026/12/13/bears-dolphins-score-results-takeaways-caleb-williams/",
+   "source": "The Athletic",
+   "summary": "The Bears continue to play to the level of their competition. But they also continue to win, despite suffering some concerning injuries.",
+   "published": "2026-12-13T21:27:48+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Commanders emerge with dramatic OT win over Texans to keep playoff hopes alive",
+   "link": "https://www.nytimes.com/athletic/7859579/2026/12/13/texans-commanders-score-results-takeaways-cj-stroud/",
+   "source": "The Athletic",
+   "summary": "Late-game interception by rookie linebacker Sonny Styles helps spark rally.",
+   "published": "2026-12-13T21:17:03+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Bengals outlast Chiefs in the rain, capitalizing on Patrick Mahomes’ 3 turnovers",
+   "link": "https://www.nytimes.com/athletic/7847658/2026/12/13/chiefs-bengals-takeaways-result-score/",
+   "source": "The Athletic",
+   "summary": "The result has major playoff implications, with the Bengals putting pressure on the Pittsburgh Steelers for the top of the AFC North.",
+   "published": "2026-12-13T21:15:53+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Shedeur Sanders, Browns steamroll Falcons to improve playoff chances",
+   "link": "https://www.nytimes.com/athletic/7859361/2026/12/13/falcons-browns-score-results-shedeur-sanders/",
+   "source": "The Athletic",
+   "summary": "Sanders had the most accurate day of his young career, completing his first 16 passes, a franchise record.",
+   "published": "2026-12-13T21:14:08+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Lions top Titans, but injuries, Chuck Clark ejection could affect looming Vikings matchup",
+   "link": "https://www.nytimes.com/athletic/7859591/2026/12/13/titans-lions-score-results-chuck-clark-jameson-williams/",
+   "source": "The Athletic",
+   "summary": "Clark could be suspended for punch, charging field, while injuries also continue to mount for Detroit.",
+   "published": "2026-12-13T21:09:21+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Crystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings",
+   "published": "2026-12-13T21:01:31+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Burnham rejects claims his Man City dealings look 'dodgy'",
+   "link": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "The PM says he has acted with \"full transparency\" in declaring the events he attended during his time as Mayor of Greater Manchester.",
+   "published": "2026-12-13T21:00:24+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Use DraftKings promo code to get $150 in bonus bets for 49ers-Rams, Bills-Packers, NFL betting",
+   "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-49ers-rams-bills-packers-nfl-betting/",
    "source": "CBS Sports",
-   "summary": "Tomlin's contract with the Steelers makes things complicated",
-   "published": "2026-12-13T18:27:21+00:00"
+   "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NFL Week 14",
+   "published": "2026-12-13T20:39:29+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Title feels like a formality for Arsenal side yet to hit top gear",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Why does Arsenal's Premier League title defence increasingly feel like a formality, despite the Gunners failing to hit top gear so far?",
-   "published": "2026-12-13T18:24:49+00:00"
+   "sport": "College Football",
+   "title": "Julian Sayin to return to Ohio State: Buckeyes QB re-signs after elbow injury derailed offense this season",
+   "link": "https://www.cbssports.com/college-football/news/julian-sayin-return-ohio-state-qb-buckeyes-elbow-injury-re-signs/",
+   "source": "CBS Sports",
+   "summary": "The former Heisman finalist missed the final five games of the season after fracturing his elbow against Indiana",
+   "published": "2026-12-13T18:36:15+00:00"
   },
   {
    "sport": "College Football",
@@ -74,70 +170,6 @@
    "published": "2026-12-13T18:05:45+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Le Tissier scores at both ends as Man Utd held by Brighton",
-   "link": "https://www.bbc.co.uk/sport/football/videos/ckd6180qp3lwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Manchester United captain Maya le Tissier scores at both ends of the pitch as her side miss the chance to go third in the Women's Super League in a draw with Brighton & Hove…",
-   "published": "2026-12-13T18:04:34+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Palace hold defending champions Man City in entertaining draw",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cwnv4l3d146ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Manchester City's winless run in the Women's Super League extends to three games as a resilient Crystal Palace hold the defending champions in an entertaining draw.",
-   "published": "2026-12-13T18:03:08+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL Week 14 expert picks, best bets, odds: Will the Seahawks rout the Giants? Who wins Rams or 49ers?",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-14-expert-picks-odds-best-bets-teasers-survivor-picks/",
-   "source": "CBS Sports",
-   "summary": "CBSSports.com and SportsLine break down every single NFL game in Week 14",
-   "published": "2026-12-13T18:01:27+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Week 14 NFL picks, Bengals-Chiefs, Packers-Bills",
-   "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-week-14-nfl-picks-bengals-chiefs-packers-bills/",
-   "source": "CBS Sports",
-   "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL Sunday",
-   "published": "2026-12-13T17:37:28+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Steve Cherundolo balances dual roles as USMNT aims to use Jamaica friendly to build toward 2028 Olympics",
-   "link": "https://www.cbssports.com/soccer/news/steve-cherundolo-balances-dual-roles-usmnt-jamaica-friendly-2028-olympics/",
-   "source": "CBS Sports",
-   "summary": "The USMNT's roster for Sunday features plenty of young players earning their first opportunities",
-   "published": "2026-12-13T17:23:38+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Colts vs. Eagles odds, Week 14 NFL picks, prediction, spread: Betting preview, best bets for Sunday",
-   "link": "https://www.cbssports.com/betting/news/colts-vs-eagles-odds-week-14-nfl-picks-prediction-spread-betting-preview-best-bets/",
-   "source": "CBS Sports",
-   "summary": "Here's everything bettors need to know for Colts vs. Eagles in NFL Week 14",
-   "published": "2026-12-13T17:23:21+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Broncos vs. Jets odds, Week 14 NFL picks, prediction, spread: Betting preview, best bets for Sunday",
-   "link": "https://www.cbssports.com/betting/news/broncos-vs-jets-odds-week-14-nfl-picks-prediction-spread-betting-preview-best-bets/",
-   "source": "CBS Sports",
-   "summary": "Here's everything bettors need to know for Broncos vs. Jets in NFL Week 14",
-   "published": "2026-12-13T17:22:39+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Bears vs. Dolphins odds, Week 14 NFL predictions: Use Polymarket promo code CBSSPORTS for $25 bonus",
-   "link": "https://www.cbssports.com/prediction/news/bears-vs-dolphins-odds-week-14-nfl-predictions-use-polymarket-promo-code-cbssports-25-bonus/",
-   "source": "CBS Sports",
-   "summary": "Use the latest Polymarket promo code to make predictions for Bears vs. Dolphins in NFL Week 14",
-   "published": "2026-12-13T17:21:26+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "LSU, Lane Kiffin giving 'strong consideration' to internal OC option after Charlie Weis Jr. jumps to Alabama",
    "link": "https://www.cbssports.com/college-football/news/lsu-lane-kiffin-joe-cox-internal-offensive-corrdinator-charlie-weis-alabama/",
@@ -160,30 +192,6 @@
    "source": "CBS Sports",
    "summary": "The former Alabama coach said it's time for 'academic compromise' when it comes to college football's calendar",
    "published": "2026-12-13T16:04:42+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "How Arsenal and Bournemouth's players rated in their Premier League match.",
-   "published": "2026-12-13T15:56:27+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Gennaro Gattuso's redemption arc takes shape as Lazio end Roma drought, fuel Scudetto dreams",
-   "link": "https://www.cbssports.com/soccer/news/gennaro-gattusos-redemption-arc-takes-shape-as-lazio-end-roma-drought-fuel-scudetto-dreams/",
-   "source": "CBS Sports",
-   "summary": "Lazio ended a six-match winless streak against their fiercest rivals, extending their lead atop Serie A",
-   "published": "2026-12-13T15:24:48+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Power conferences prepare to police themselves as the college sports bill hangs on a Hail Mary",
-   "link": "https://www.cbssports.com/college-football/news/power-conferences-protect-college-sports-act-ncaa/",
-   "source": "CBS Sports",
-   "summary": "Time is running out on the Protect College Sports Act",
-   "published": "2026-12-13T15:00:54+00:00"
   },
   {
    "sport": "NBA",
@@ -216,14 +224,6 @@
    "source": "The Athletic",
    "summary": "In the midst of all the NBA Cup's bells and whistles, Robertson was given his flowers in a permanent way.",
    "published": "2026-12-13T10:00:38+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "2027 Heisman Trophy contenders: Malachi Toney leads early race with star quarterbacks in pursuit",
-   "link": "https://www.cbssports.com/college-football/news/2027-heisman-trophy-contenders-malachi-toney/",
-   "source": "CBS Sports",
-   "summary": "With the 2026 Heisman race in the books, it's time to start looking ahead to the 2027 season",
-   "published": "2026-12-13T01:22:14+00:00"
   },
   {
    "sport": "NBA",
@@ -262,58 +262,58 @@
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "Nv9sOS7wi-w",
-   "title": "Steph on him & LeBron being born at the same hospital in Akron, Ohio 😂",
-   "published": "2026-12-13T16:40:09+00:00"
+   "id": "3fA9DHdfqYY",
+   "title": "Jordan Poole Gets The Shooter’s Bounce For His First Nets Bucket",
+   "published": "2026-12-13T20:40:28+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "bs-jrOS0wls",
-   "title": "NBA's Nightly Recap | December 12, 2026",
-   "published": "2026-12-13T08:25:54+00:00"
+   "id": "i2R90YlGVb4",
+   "title": "Trey Murphy III Debuts in Brooklyn in Style, Then Gets His First Bucket",
+   "published": "2026-12-13T20:27:59+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "XZnvUpSJm2I",
-   "title": "NBA's Top 10 Plays of the Night | December 12, 2026",
-   "published": "2026-12-13T06:40:07+00:00"
+   "id": "6hzPo7HbmIs",
+   "title": "After capturing the Cup, 2026 @emirates NBA Cup MVP Jayson Tatum and the @Celtics are back in action",
+   "published": "2026-12-13T19:41:14+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "oYEN8l9rWfM",
-   "title": "Kingston Flemings DROPS 16 PTS & 17 AST in Historic Performance",
-   "published": "2026-12-13T06:17:45+00:00"
+   "id": "_FzdN9wouzo",
+   "title": "After being crowned the 2026 @emirates  NBA Cup Champions, the @Celtics  seek their 5th straight win",
+   "published": "2026-12-13T19:39:22+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "dfxzN6fcbqU",
-   "title": "Bears are cooking again.",
-   "published": "2026-12-13T18:49:49+00:00"
+   "id": "iV5xpvlL5TA",
+   "title": "Kansas City Chiefs vs Cincinnati Bengals Game Highlights | 2026 NFL Season Week 14",
+   "published": "2026-12-13T21:43:40+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "7RYSk3wsVk4",
-   "title": "nothing like having dad at your game 🥹",
-   "published": "2026-12-13T18:46:15+00:00"
+   "id": "hPcPyy9lGZI",
+   "title": "QJ breaks a tackle and scores a BOLTS' TD!",
+   "published": "2026-12-13T21:41:16+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "R8sE2dKLEnA",
-   "title": "CALEB TO KALIF!! THAT'S SIX. 🐻💨",
-   "published": "2026-12-13T18:39:59+00:00"
+   "id": "KFEHZ-Mzqgs",
+   "title": "Texans vs Commanders Week 14 Overtime Finish!",
+   "published": "2026-12-13T21:34:49+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "4OmmAP4kAqo",
-   "title": "Goff calls up Williams for a HUGE Lions' pickup and TD!",
-   "published": "2026-12-13T18:38:04+00:00"
+   "id": "3Tb3Um7TgwY",
+   "title": "Can Patrick Mahomes Come Up BIG In The Clutch?! Chiefs vs Bengals Week 14 Ending",
+   "published": "2026-12-13T21:34:45+00:00"
   },
   {
    "sport": "Soccer",
