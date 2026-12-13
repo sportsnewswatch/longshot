@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-13T04:43:05.365877+00:00",
+ "updated": "2026-12-13T07:49:08.278906+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "How fans versus owners battle gives Pochettino opportunity at Man Utd",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "BBC Sport columnist Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists, sometimes they have to…",
+   "published": "2026-12-13T07:39:01+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Who am I? Guess WSL star No 15",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck0j305wj3xzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Work out the identity of today's player in as few attempts as possible.",
+   "published": "2026-12-13T07:24:21+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm62pvewx9w0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "published": "2026-12-13T07:10:23+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Chiefs-Bengals score predictions: Why our experts like Kansas City by a field goal",
+   "link": "https://www.nytimes.com/athletic/7847658/2026/12/13/chiefs-bengals-takeaways-result-score/",
+   "source": "The Athletic",
+   "summary": "The Chiefs haven't won in Cincinnati since 1984, but our writers like them to get in done in a game that promises to be close.",
+   "published": "2026-12-13T05:01:53+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Bills-Packers score predictions: Why our experts like high scores on a cold Lambeau night",
+   "link": "https://www.nytimes.com/athletic/7847692/2026/12/13/bills-packers-takeaways-result-score/",
+   "source": "The Athletic",
+   "summary": "The Bills have a chance to clinch a playoff spot, which the Packers need a win to improve their shot at the postseason.",
+   "published": "2026-12-13T05:01:14+00:00"
+  },
   {
    "sport": "College Football",
    "title": "2027 Heisman Trophy contenders: Malachi Toney leads early race with star quarterbacks in pursuit",
@@ -122,36 +162,12 @@
    "published": "2026-12-12T22:23:26+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Steve Cherundolo balances dual roles as USMNT aims to use Jamaica friendly to build toward 2028 Olympics",
-   "link": "https://www.cbssports.com/soccer/news/steve-cherundolo-balances-dual-roles-usmnt-jamaica-friendly-2028-olympics/",
-   "source": "CBS Sports",
-   "summary": "The USMNT's roster for Sunday features plenty of young players earning their first opportunities",
-   "published": "2026-12-12T22:00:23+00:00"
-  },
-  {
    "sport": "NFL",
    "title": "Dolphins vs. Bears: Miami names starting QB against Chicago as Malik Willis eyes his return from IR",
    "link": "https://www.cbssports.com/nfl/news/dolphins-name-kyle-mccord-starter-vs-bears-malik-willis/",
    "source": "CBS Sports",
    "summary": "Willis returned to the practice field this week after spending the last four weeks on IR",
    "published": "2026-12-12T21:39:31+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Drama, chaos and uncertainty - a game to sum up Man City's season",
-   "link": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on…",
-   "published": "2026-12-12T21:19:01+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "No Lankshear, no problem for Boro - Sam Parkin's EFL takeaways",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm93r5x3r766o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Final score pundit and former Swindon, Luton and Northampton striker Sam Parkin selects his takeaways from the Championship, League One and League Two.",
-   "published": "2026-12-12T21:04:19+00:00"
   },
   {
    "sport": "NFL",
@@ -194,28 +210,12 @@
    "published": "2026-12-12T16:41:09+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "NFL Week 14 last-minute picks, predictions, best bets: Jets stun Broncos at home, Jaguars roll in primetime",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-14-last-minute-picks-predictions-best-bets-jets-broncos-jaguars/",
-   "source": "CBS Sports",
-   "summary": "Need some last-minute advice on how to bet the Week 14 slate? Allow us to be of assistance",
-   "published": "2026-12-12T16:18:19+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "If the Pelicans have a plan, it should start with flipping Michael Porter Jr. and trading Zion Williamson",
    "link": "https://www.cbssports.com/nba/news/pelicans-michael-porter-jr-trade-zion-williamson-joe-dumars/",
    "source": "CBS Sports",
    "summary": "Chances are, Joe Dumars will do the exact opposite",
    "published": "2026-12-12T16:07:15+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Drew Mestemaker declares for 2027 NFL Draft. Will he be the No. 1 pick?",
-   "link": "https://www.nytimes.com/athletic/7857139/2026/12/12/drew-mestemaker-nfl-draft-oklahoma-state/",
-   "source": "The Athletic",
-   "summary": "Drew Mestemaker threw for a combined 8,305 yards over his two seasons as a starter, first at North Texas and this year at Oklahoma State.",
-   "published": "2026-12-12T14:27:05+00:00"
   },
   {
    "sport": "NBA",
