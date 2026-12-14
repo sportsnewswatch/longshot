@@ -1,21 +1,125 @@
 {
- "updated": "2026-12-14T19:16:10.795390+00:00",
+ "updated": "2026-12-14T21:55:36.549573+00:00",
  "items": [
+  {
+   "sport": "NFL",
+   "title": "2027 NFL Draft order, full list of first-round picks: Dolphins take lead in Jeremiah Smith sweepstakes",
+   "link": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-first-round-picks-dolphins-jeremiah-smith-sweepstakes/",
+   "source": "CBS Sports",
+   "summary": "Miami, the Titans and the Chargers headline the battle for the No. 1 overall pick, while the Jets hold three selections inside the top 12",
+   "published": "2026-12-14T21:42:44+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "PSG rival Arsenal for Nusa - Tuesday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Arsenal will face competition from Paris St-Germain for RB Leipzig's Antonio Nusa, while Victor Osimhen is keen to join Manchester United.",
+   "published": "2026-12-14T21:06:44+00:00"
+  },
   {
    "sport": "NFL",
    "title": "Renner's 2027 NFL mock draft: A new No. 1 overall pick, four top-10 QBs as Dolphins move to top spot",
    "link": "https://www.cbssports.com/nfl/draft/news/renners-2027-nfl-mock-draft-new-no-1-pick-four-top-10-qbs-dolphins-move-top-spot/",
    "source": "CBS Sports",
-   "summary": "Six different quarterbacks come off the board, and Heisman-winner Jeremiah Smith falls out of the top spot in Mike Renner's latest mock draft.",
-   "published": "2026-12-14T18:56:58+00:00"
+   "summary": "Six different quarterbacks come off the board, and Heisman winner Jeremiah Smith falls out of the top spot in Mike Renner's latest mock draft",
+   "published": "2026-12-14T21:04:32+00:00"
   },
   {
    "sport": "NFL",
-   "title": "Patriots releasing starting DT Christian Barmore, per report",
-   "link": "https://www.cbssports.com/nfl/news/patriots-releasing-starting-dt-christian-barmore-landing-spots/",
+   "title": "Steelers vs. Jaguars prediction: Will Pittsburgh win third straight? Can Jacksonville rebound from loss?",
+   "link": "https://www.cbssports.com/nfl/news/jaguars-vs-steelers-prediction-how-to-watch-mnf/",
    "source": "CBS Sports",
-   "summary": "Barmore will now be subject to waivers",
-   "published": "2026-12-14T18:51:28+00:00"
+   "summary": "Two 8-4 AFC contenders meet on 'Monday Night Football' as Pittsburgh chases the AFC North lead and Jacksonville tries to snap out of a recent turnover slump",
+   "published": "2026-12-14T21:00:50+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL suspends Lions' Chuck Clark for throwing punch, rushing field after ejection vs. Titans",
+   "link": "https://www.cbssports.com/nfl/news/chuck-clark-loses-mind-lions-safety-ejected-throwing-punch-jc-latham-ejection/",
+   "source": "CBS Sports",
+   "summary": "Clark lost his mind during a timeout in the second quarter, and he will now pay for it",
+   "published": "2026-12-14T20:56:38+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Lions safety Chuck Clark suspended 1 game after ejection, outburst vs. Titans",
+   "link": "https://www.nytimes.com/athletic/7862888/2026/12/14/chuck-clark-suspended-lions-safety/",
+   "source": "The Athletic",
+   "summary": "Unless he wins an appeal, Clark will miss the Lions' next game Sunday in Minnesota against the NFC North rival Vikings.",
+   "published": "2026-12-14T20:38:38+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Today's top games to watch, best bets, odds: Steelers vs. Jaguars on MNF, Nets vs. Pistons and more",
+   "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-steelers-vs-jaguars-on-mnf-nets-vs-pistons-and-more/",
+   "source": "CBS Sports",
+   "summary": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
+   "published": "2026-12-14T20:30:47+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Today's top games to watch, best bets, odds: Steelers vs. Jaguars on MNF, Nets vs. Pistons and more",
+   "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-steelers-vs-jaguars-on-mnf-nets-vs-pistons-and-more/",
+   "source": "CBS Sports",
+   "summary": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
+   "published": "2026-12-14T20:30:47+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Former Florida RB Chris Rainey facing battery charges, wife cites CTE concerns",
+   "link": "https://www.nytimes.com/athletic/7857857/2026/12/14/chris-rainey-battery-charges-cte-florida-nfl/",
+   "source": "The Athletic",
+   "summary": "Rainey's wife posted a message on his Instagram on Friday, raising concerns about his mental health.",
+   "published": "2026-12-14T20:20:37+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Former Florida RB Chris Rainey facing battery charges, wife cites CTE concerns",
+   "link": "https://www.nytimes.com/athletic/7857857/2026/12/14/chris-rainey-battery-charges-cte-florida-nfl/",
+   "source": "The Athletic",
+   "summary": "Rainey's wife posted a message on his Instagram on Friday, raising concerns about his mental health.",
+   "published": "2026-12-14T20:20:37+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Officials should have given Bills option to keep clock running on final drive",
+   "link": "https://www.nytimes.com/athletic/7863334/2026/12/14/bills-officials-mistake-game-winning-drive-packers/",
+   "source": "The Athletic",
+   "summary": "Buffalo should have been allowed to start the game clock after a Green Bay encroachment penalty on the Bills' game-winning drive.",
+   "published": "2026-12-14T20:19:44+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "South Alabama vs. Fresno State prediction, pick, odds, spread: Jaguars, Bulldogs meet in San Juan Bowl",
+   "link": "https://www.cbssports.com/college-football/news/south-alabama-fresno-state-prediction-pick-odds-spread-where-to-watch-live-san-juan-bowl-2026/",
+   "source": "CBS Sports",
+   "summary": "The first-ever college football bowl game from Puerto Rico kicks off Wednesday on CBS Sports Network",
+   "published": "2026-12-14T20:00:32+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "NBA rumors: Celtics, Warriors among five Anthony Davis suitors; could Knicks trade Karl-Anthony Towns?",
+   "link": "https://www.cbssports.com/nba/news/nba-rumors-celtics-warriors-anthony-davis-knicks-trade-karl-anthony-towns/",
+   "source": "CBS Sports",
+   "summary": "The answer to the latter is probably not, but KAT's free agency looms heavy",
+   "published": "2026-12-14T19:40:10+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "PGA Tour cards, Masters invites earned; LeBron James nabs first hole-in-one; notable hosts going away in 2028?",
+   "link": "https://www.cbssports.com/golf/news/pga-tour-cards-masters-invites-lebron-james-hole-in-one/",
+   "source": "CBS Sports",
+   "summary": "The Monday Tee Sheet dives into this weekend across the golf landscape from Q-School to an NBA superstar's huge achievement",
+   "published": "2026-12-14T19:38:54+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "LaNorris Sellers re-signs with South Carolina, thinning portal, 2027 NFL Draft QB market",
+   "link": "https://www.nytimes.com/athletic/7863150/2026/12/14/lanorris-sellers-south-carolina-return-draft/",
+   "source": "The Athletic",
+   "summary": "Sellers would have been one of the most coveted quarterbacks in the portal if he had decided to play his final year of college elsewhere.",
+   "published": "2026-12-14T19:38:00+00:00"
   },
   {
    "sport": "NBA",
@@ -24,14 +128,6 @@
    "source": "The Athletic",
    "summary": "Robinson, who left the Knicks for the Celtics when New York chose not to re-sign him, had said that the Knicks \"kicked me out of here.\"",
    "published": "2026-12-14T18:39:00+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "How're the aging 49ers as good as ever? It starts with George Kittle, the MVP of vibes",
-   "link": "https://www.nytimes.com/athletic/7863403/2026/12/14/san-francisco-49ers-george-kittle-team-vibes-fun/",
-   "source": "The Athletic",
-   "summary": "SANTA CLARA, Calif. — The memory of the angst Nick Bosa felt months ago added heaviness to his words Sunday. Transformed his usually dry, witty delivery into something more…",
-   "published": "2026-12-14T18:37:11+00:00"
   },
   {
    "sport": "Soccer",
@@ -48,22 +144,6 @@
    "source": "The Athletic",
    "summary": "Several Wake staffers traveled to Ann Arbor over the weekend for meetings with Dickert but will return to the Demon Deacons for the CFP.",
    "published": "2026-12-14T18:27:31+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Bears suffer two major injuries: How will Devin Bush Jr., Stephen Carlson ACL tears impact postseason hopes?",
-   "link": "https://www.cbssports.com/nfl/news/bears-suffer-two-major-injuries-devin-bush-jr-stephen-carlson-acl-tears-impact/",
-   "source": "CBS Sports",
-   "summary": "Two Bears saw their seasons end in Week 14",
-   "published": "2026-12-14T18:22:22+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Tucker Kraft suffers significant MCL tear and Packers TE likely to undergo surgery, per report",
-   "link": "https://www.cbssports.com/nfl/news/packers-tucker-kraft-knee-injury-update-bills-week-14/",
-   "source": "CBS Sports",
-   "summary": "Kraft was carted off in the first quarter of Sunday's Week 14 loss to the Bills",
-   "published": "2026-12-14T18:12:30+00:00"
   },
   {
    "sport": "Soccer",
@@ -106,30 +186,6 @@
    "published": "2026-12-14T17:37:07+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "Troy Aikman reunites with talent manager who sealed his original deal with ESPN",
-   "link": "https://www.nytimes.com/athletic/7863328/2026/12/14/troy-aikman-josh-pyatt-caa-agent-espn/",
-   "source": "The Athletic",
-   "summary": "Facing an uncertain future, ESPN's lead NFL game analyst has brought back his longtime dealmaking consigliere to help navigate next moves.",
-   "published": "2026-12-14T17:34:14+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Eagles stars defend 'leader' Nick Sirianni after shutout loss: Can Super Bowl-winning coach save his job?",
-   "link": "https://www.cbssports.com/nfl/news/eagles-defend-nick-sirianni-after-loss-can-coach-save-his-job/",
-   "source": "CBS Sports",
-   "summary": "The results give Philadelphia a reason to move on from Sirianni, but the locker room has not given up on him",
-   "published": "2026-12-14T17:30:19+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Pick Six: Breaking down NFL playoff picture, plus craziest stats from Week 14 and 'MNF' picks",
-   "link": "https://www.cbssports.com/nfl/news/pick-six-breaking-down-nfl-playoff-picture-craziest-stats-week-14/",
-   "source": "CBS Sports",
-   "summary": "Here's everything you need to know about the NFL for Dec. 14",
-   "published": "2026-12-14T17:28:48+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "College Football Playoff odds, picks, predictions: Indiana-BYU, Miami-Texas Tech lead Round 1",
    "link": "https://www.cbssports.com/college-football/news/college-football-playoff-odds-picks-predictions-2026-indiana-byu-miami-texas-tech/",
@@ -146,36 +202,12 @@
    "published": "2026-12-14T17:22:05+00:00"
   },
   {
-   "sport": "College Football",
-   "title": "Jeremiah Smith wins 2026 Heisman Trophy: Ohio State star claims award after historic season for Buckeyes",
-   "link": "https://www.cbssports.com/college-football/news/jeremiah-smith-heisman-trophy-2026-winner/",
-   "source": "CBS Sports",
-   "summary": "Smith becomes the fourth full-time wide receiver to ever win the Heisman",
-   "published": "2026-12-14T17:20:01+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "PGA Tour cards, Masters invites earned; LeBron James nabs first hole-in-one; notable hosts going away in 2028?",
-   "link": "https://www.cbssports.com/golf/news/pga-tour-cards-masters-invites-lebron-james-hole-in-one/",
-   "source": "CBS Sports",
-   "summary": "The Monday Tee Sheet dives into this weekend across the golf landscape from Q-School to an NBA superstar's huge achievement",
-   "published": "2026-12-14T17:02:30+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Spurs will get glimpse at future with Dylan Harper, Stephon Castle as they navigate life without De'Aaron Fox",
    "link": "https://www.cbssports.com/nba/news/spurs-future-dylan-harper-stephon-castle-life-without-deaaron-fox/",
    "source": "CBS Sports",
    "summary": "San Antonio is about to get an extended look at how their young core manages without the veteran guard",
    "published": "2026-12-14T16:57:54+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Steve Spurrier thinks 24-team CFP may not last long",
-   "link": "https://www.nytimes.com/athletic/7862974/2026/12/14/steve-spurrier-24-team-cfp/",
-   "source": "The Athletic",
-   "summary": "\"I sort of made a prediction that I give this about three years of this (24-team field),\" Spurrier said on Saturday.",
-   "published": "2026-12-14T15:34:29+00:00"
   },
   {
    "sport": "NBA",
@@ -192,30 +224,6 @@
    "source": "BBC Sport",
    "summary": "Fans of both clubs were warned not to use pyrotechnics ahead of the Premier Sports Cup final at Hampden.",
    "published": "2026-12-14T15:02:39+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "NBA trade candidates: Who's eligible to be dealt on Dec. 15? Who needs to wait? And who can't be moved at all?",
-   "link": "https://www.cbssports.com/nba/news/nba-trade-candidates-rumors-deadline-december-15-2026/",
-   "source": "CBS Sports",
-   "summary": "NBA trade season unofficially opens on Tuesday when a huge list of players become eligible to be moved",
-   "published": "2026-12-14T15:00:51+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "2026 College Football Playoff odds: Ranking the first-round games that provide the most upset potential",
-   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-ranking-potential-upsets-odds/",
-   "source": "CBS Sports",
-   "summary": "Will we have multiple first-round upsets for the second straight season?",
-   "published": "2026-12-14T14:59:36+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Which college arena could host the NBA Cup next? Cameron Indoor Stadium, Allen Fieldhouse among top options",
-   "link": "https://www.cbssports.com/nba/news/nba-cup-final-venue-college-arena-2027/",
-   "source": "CBS Sports",
-   "summary": "The NBA Cup title game appears headed for another college arena in 2027, so let's examine some of the best options",
-   "published": "2026-12-14T14:30:53+00:00"
   },
   {
    "sport": "Soccer",
@@ -248,17 +256,16 @@
    "source": "BBC Sport",
    "summary": "Manchester United can't stop conceding goals and it risks costing them their place in the Premier League.",
    "published": "2026-12-14T13:07:01+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Man City lawyer Pannick 'confident' as appeal begins",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.",
-   "published": "2026-12-14T12:46:18+00:00"
   }
  ],
  "videos": [
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "8re8jRSNvno",
+   "title": "Steph Breaks Down Passing Ray Allen for FIRST ALL-TIME in MADE THREES 💯",
+   "published": "2026-12-14T20:29:47+00:00"
+  },
   {
    "sport": "NBA",
    "channel": "NBA",
@@ -281,11 +288,11 @@
    "published": "2026-12-14T17:55:58+00:00"
   },
   {
-   "sport": "NBA",
-   "channel": "NBA",
-   "id": "5pk5jj_D4pM",
-   "title": "LeBron was HYPE for his first ever hole-in-one 🥳⛳️ (🎥: LeBron James/IG)",
-   "published": "2026-12-14T17:55:40+00:00"
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "iYCt_ls6e58",
+   "title": "and he immediately found Jordan Love 🤝",
+   "published": "2026-12-14T21:00:21+00:00"
   },
   {
    "sport": "NFL",
@@ -309,11 +316,11 @@
    "published": "2026-12-14T15:00:09+00:00"
   },
   {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "o0asGzaUTO8",
-   "title": "Josh Allen Every Throw & Run | Week 14",
-   "published": "2026-12-14T05:08:33+00:00"
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "jEd5IlUvl_c",
+   "title": "Erling Haaland’s Movement Is ELITE 🧠💡",
+   "published": "2026-12-14T19:35:06+00:00"
   },
   {
    "sport": "Soccer",
@@ -337,11 +344,25 @@
    "published": "2026-12-14T08:00:07+00:00"
   },
   {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "TFIhX9GYG6k",
-   "title": "EVERY Goal From The Weekend’s Matches | 2026/27 Premier League Highlights",
-   "published": "2026-12-14T00:44:37+00:00"
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "wqz3HAMB_78",
+   "title": "Hour 1: Chris Low, On3",
+   "published": "2026-12-14T21:18:11+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "mAeT_G7PlT0",
+   "title": "Should players have more flexibility to transfer early?",
+   "published": "2026-12-14T20:00:10+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "mGPGk5Vdmvk",
+   "title": "A little landscaping advice for BYU ahead of its CFP matchup. 😂",
+   "published": "2026-12-14T19:23:15+00:00"
   },
   {
    "sport": "College Football",
@@ -349,27 +370,6 @@
    "id": "6h1BdVBrzmo",
    "title": "Is the BYU Frozen Field Controversy Overblown? | College GameDay Podcast",
    "published": "2026-12-14T18:39:05+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "7vd-Mymndgg",
-   "title": "Michael Irvin is VERY CONFIDENT in his Miami Hurricanes ahead of the CFP 📈 | First Take",
-   "published": "2026-12-14T17:11:16+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "QfA5iPXLQlk",
-   "title": "Did Michigan’s AD Make a Major Misstep in the Jake Dickert Saga? | College GameDay Podcast",
-   "published": "2026-12-14T17:09:38+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "1esh3xjQa_Q",
-   "title": "First round College Football Playoff Previews & Predictions | Always College Football",
-   "published": "2026-12-14T14:29:54+00:00"
   }
  ]
 }
