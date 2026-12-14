@@ -1,6 +1,110 @@
 {
- "updated": "2026-12-14T10:47:34.168386+00:00",
+ "updated": "2026-12-14T13:43:33.943646+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "USMNT's future is in good hands with its youth movement, regardless of who becomes head coach",
+   "link": "https://www.cbssports.com/soccer/news/usmnt-youth-movement-cavan-sullivan-julian-hall-2026-jamaica/",
+   "source": "CBS Sports",
+   "summary": "A youth-focused version of the USMNT closed out 2026 with a 4-0 win over Jamaica on Sunday, a game win which Cavan Sullivan notched his first brace",
+   "published": "2026-12-14T13:11:30+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "'A force of nature' - Rangers & Scotland winger Johnston dies",
+   "link": "https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Former Rangers, West Bromwich Albion and Scotland forward Willie Johnston has died aged 79.",
+   "published": "2026-12-14T13:07:47+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Can Man Utd find an answer to their defensive mess?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Manchester United can't stop conceding goals and it risks costing them their place in the Premier League.",
+   "published": "2026-12-14T13:07:01+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Steelers vs. Jaguars odds, Week 14 NFL predictions: Use Polymarket promo code CBSSPORTS for $25 bonus",
+   "link": "https://www.cbssports.com/prediction/news/steelers-vs-jaguars-odds-week-14-nfl-predictions-use-polymarket-promo-code-cbssports-for-25-bonus/",
+   "source": "CBS Sports",
+   "summary": "Make Monday Night Football predictions for Pittsburgh vs. Jacksonville in NFL Week 14",
+   "published": "2026-12-14T13:00:47+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL Week 15 early odds: Vikings slight favorites in heavyweight matchup with Lions, Jets favored on the road",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-early-odds-vikings-lions-2026/",
+   "source": "CBS Sports",
+   "summary": "The Vikings have gone from underdogs to favorites against the Lions, while the Chiefs' spread against the Patriots has ballooned amid quarterback uncertainty",
+   "published": "2026-12-14T12:58:58+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Man City lawyer Pannick 'confident' as appeal begins",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.",
+   "published": "2026-12-14T12:46:18+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Instant grades for college football’s coaching hires: Brian Kelly to Western Michigan gets an A-",
+   "link": "https://www.nytimes.com/athletic/7835543/2026/12/14/college-football-coaching-carousel-hires-grades/",
+   "source": "The Athletic",
+   "summary": "Each grade is based on how much the hire makes sense and whether it satisfies what a program needed going into a coaching search.",
+   "published": "2026-12-14T12:45:26+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Manchester City appeal, explained: Can City overturn 114 guilty verdicts? What happens next?",
+   "link": "https://www.cbssports.com/soccer/news/manchester-city-appeal-explained-can-city-overturn-114-guilty-verdicts-what-happens-next/",
+   "source": "CBS Sports",
+   "summary": "The Premier League's lengthy case against Manchester City's \"disguised funding scheme\" has reached its latest stage",
+   "published": "2026-12-14T11:39:36+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Wemby lauds Ja'kobi Gillespie 'taking the opportunity' in Spurs' 24-point comeback",
+   "link": "https://www.nytimes.com/athletic/7862432/2026/12/14/wemby-jakobi-gillespie-spurs-24-point-comeback-win/",
+   "source": "The Athletic",
+   "summary": "The Spurs got a dominant evening from their star, but a surprise breakout game from a second-rounder helped spark their comeback.",
+   "published": "2026-12-14T11:31:16+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "A wild Week 14, and 2 dumb plays",
+   "link": "https://www.nytimes.com/athletic/7861797/2026/12/14/week-14-nfl-raiders-onside-kick/",
+   "source": "The Athletic",
+   "summary": "This is The Pulse, The Athletic's daily newsletter.",
+   "published": "2026-12-14T11:20:19+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Ipswich rue 'harsh' red card after Women's FA Cup exit",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr78203gn69go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Ipswich boss David Wright believes the \"special bond\" among his squad will enable them to bounce back quickly from a heartbreaking Women's FA Cup loss.",
+   "published": "2026-12-14T11:12:28+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Where should NBA Cup go after Hinkle success? Cameron? The Palestra? Rucker Park?",
+   "link": "https://www.nytimes.com/athletic/7858310/2026/12/14/nba-cup-exit-poll-future/",
+   "source": "The Athletic",
+   "summary": "Did Hinkle Fieldhouse work as a venue? Where should the Cup final go next? What changes should the NBA make? Our writers weigh in.",
+   "published": "2026-12-14T11:11:49+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "What would an Anthony Davis trade look like? Here are 7 possibilities",
+   "link": "https://www.nytimes.com/athletic/7860421/2026/12/14/anthony-davis-trades/",
+   "source": "The Athletic",
+   "summary": "Much of the NBA expects the Wizards to trade Anthony Davis before the Feb. 11 trade deadline. What deals would make sense?",
+   "published": "2026-12-14T10:58:43+00:00"
+  },
   {
    "sport": "NFL",
    "title": "What is Drew Mestemaker's NFL Draft outlook? Breaking down the top-ranked QB's tape",
@@ -24,6 +128,14 @@
    "source": "The Athletic",
    "summary": "The Rams won the offseason, but the NFC West rival 49ers continued their march through the regular season on Sunday.",
    "published": "2026-12-14T10:30:53+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Ranking all 52 College Football Playoff games: What's the best CFP game of all time?",
+   "link": "https://www.nytimes.com/athletic/7861896/best-college-football-playoff-games-all-time/",
+   "source": "The Athletic",
+   "summary": "As we enter the final year of the 12-team Playoff, we ranked all 52 CFP games over the last 12 seasons.",
+   "published": "2026-12-14T10:30:48+00:00"
   },
   {
    "sport": "NFL",
@@ -50,36 +162,12 @@
    "published": "2026-12-14T10:15:00+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "2026 NFL playoff forecast for every team: Latest odds and updates",
-   "link": "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/team-forecast-projections/",
-   "source": "The Athletic",
-   "summary": "",
-   "published": "2026-12-14T09:58:03+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL Simulator 2026: Live forecast of the playoff picture and outcomes for every team",
-   "link": "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/",
-   "source": "The Athletic",
-   "summary": "",
-   "published": "2026-12-14T09:57:40+00:00"
-  },
-  {
    "sport": "Soccer",
    "title": "Is Johansson already in danger at Motherwell?",
    "link": "https://www.bbc.co.uk/sport/football/articles/c9ly4k17kpl5o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "summary": "Problems at both ends of the pitch are making life difficult for Motherwell, with manager Alfred Johansson under increasing scrutiny, writes Amy Canavan.",
    "published": "2026-12-14T09:15:36+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Man City appeal against financial breaches verdict set to start",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.",
-   "published": "2026-12-14T08:44:40+00:00"
   },
   {
    "sport": "Soccer",
@@ -90,60 +178,12 @@
    "published": "2026-12-14T08:00:26+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Celtic target Dappa may go to English Championship - gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c65y1m4n1m4eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Rangers chairman has message for supporters as Celtic face missing out on teenage striker...",
-   "published": "2026-12-14T08:00:21+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Scottish Football Podcast",
-   "link": "https://www.bbc.co.uk/sounds/play/p0pt2fqp?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Scott Allan and John Walker analyse Rangers' 3-1 League Cup final win over Hibernian",
-   "published": "2026-12-14T08:00:00+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Who am I? Plus today's other quizzes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6d91wvevy01o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "published": "2026-12-14T07:03:40+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "'Brain team & the professor' - how Hull City are defying the odds",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "As Hull City prepare to host Tottenham on Monday, BBC Sport looks at how the Tigers have defied the odds since winning promotion to the Premier League.",
-   "published": "2026-12-14T06:41:16+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL playoff picture, Week 14: 49ers conquer NFC West; Bills keep AFC lead with dramatic win",
-   "link": "https://www.nytimes.com/athletic/7857501/2026/12/14/nfl-playoff-picture-week-14-49ers-bills/",
-   "source": "The Athletic",
-   "summary": "The 49ers clinched a division title and have their sights set on the No. 1 seed. Can the Bears, or anyone else in the NFC, catch them?",
-   "published": "2026-12-14T05:11:47+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "Submit a question for Stewart Mandel's College Football Mailbag",
    "link": "https://www.nytimes.com/athletic/7862142/2026/12/13/submit-a-question-for-stewart-mandels-college-football-mailbag-372/",
    "source": "The Athletic",
    "summary": "Happy CFP First Round Week. What’s on your mind?\nLeave your questions here. Please include your city.",
    "published": "2026-12-14T04:26:13+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "MLS Cup final storylines: Vancouver Whitecaps, New England Revolution aim to end championship heartbreak",
-   "link": "https://www.cbssports.com/soccer/news/mls-cup-final-storylines-vancouver-whitecaps-new-england-revolution-aim-to-end-championship-heartbreak/",
-   "source": "CBS Sports",
-   "summary": "The Whitecaps seek redemption after last year's defeat, while the Revolution hope their sixth MLS Cup final appearance will be the charm",
-   "published": "2026-12-14T03:45:47+00:00"
   },
   {
    "sport": "NBA",
@@ -202,22 +242,6 @@
    "published": "2026-12-13T18:05:45+00:00"
   },
   {
-   "sport": "College Football",
-   "title": "LSU, Lane Kiffin giving 'strong consideration' to internal OC option after Charlie Weis Jr. jumps to Alabama",
-   "link": "https://www.cbssports.com/college-football/news/lsu-lane-kiffin-joe-cox-internal-offensive-corrdinator-charlie-weis-alabama/",
-   "source": "CBS Sports",
-   "summary": "The Tigers reportedly have their eye on a top-candidate to call plays and lead the offense in 2027",
-   "published": "2026-12-13T17:15:32+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "College football treats the Playoff like it's both everything and nothing",
-   "link": "https://www.nytimes.com/athletic/7859573/2026/12/13/jake-dickert-michigan-until-saturday/",
-   "source": "The Athletic",
-   "summary": "Subscribe to Until Saturday, The Athletic's free college football newsletter.",
-   "published": "2026-12-13T17:04:37+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "NBA rumors: What's next for Pelicans after Trey Murphy III-Michael Porter Jr. trade, plus Nets eyeing a star?",
    "link": "https://www.cbssports.com/nba/news/nba-rumors-pelicans-zion-williamson-nets-cavaliers/",
@@ -232,30 +256,6 @@
    "source": "The Athletic",
    "summary": "Can the Lakers make pigs fly again? How risky are the Kings willing to be in the name of turning the franchise around?",
    "published": "2026-12-13T10:57:12+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Steph Curry’s son’s favorite player is on the Orlando Magic — and Steph is OK with that",
-   "link": "https://www.nytimes.com/athletic/7852111/2026/12/13/steph-curry-son-favorite-player-jamal-cain/",
-   "source": "The Athletic",
-   "summary": "When Jamal Cain dunked on Jalen Duren during the playoffs, a young Canon Curry took notice.",
-   "published": "2026-12-13T10:15:06+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Oscar Robertson, cast in bronze, is honored by the city and school he once elevated",
-   "link": "https://www.nytimes.com/athletic/7855918/2026/12/13/oscar-robertson-bronze-statue-crispus-attucks-indianapolis/",
-   "source": "The Athletic",
-   "summary": "In the midst of all the NBA Cup's bells and whistles, Robertson was given his flowers in a permanent way.",
-   "published": "2026-12-13T10:00:38+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Spurs' Tobias Harris makes season debut vs. Clippers",
-   "link": "https://www.nytimes.com/athletic/7857875/2026/12/12/spurs-tobias-harris-return-calf-clippers/",
-   "source": "The Athletic",
-   "summary": "Harris had been sidelined since the beginning of October’s training camp with a left calf strain.",
-   "published": "2026-12-12T23:45:30+00:00"
   }
  ],
  "videos": [
