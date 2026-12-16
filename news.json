@@ -1,6 +1,182 @@
 {
- "updated": "2026-12-16T15:35:07.142638+00:00",
+ "updated": "2026-12-16T18:34:50.191275+00:00",
  "items": [
+  {
+   "sport": "College Football",
+   "title": "Heisman finalist Devon Dampier returning to Utah for 2027",
+   "link": "https://www.nytimes.com/athletic/7868274/2026/12/16/devon-dampier-utah-quarterback-returning-college-football/",
+   "source": "The Athletic",
+   "summary": "Dampier finished second in Heisman Trophy voting and leads the nation with 45 total touchdowns.",
+   "published": "2026-12-16T18:31:24+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Utah QB Devon Dampier announces return: Heisman runner-up coming back to Utes in 2027",
+   "link": "https://www.cbssports.com/college-football/news/utah-devon-dampier-return-2027-heisman-runner-up/",
+   "source": "CBS Sports",
+   "summary": "As the unbeaten Utes gear up for a College Football Playoff run, their Heisman finalist has plans for an encore next season",
+   "published": "2026-12-16T18:24:25+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "One fatal flaw for all 12 teams in the College Football Playoff: What could doom each contender",
+   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-team-fatal-flaws/",
+   "source": "CBS Sports",
+   "summary": "From offensive struggles and defensive concerns to injuries and off-field distractions, even the nation's best teams face obstacles to a national title",
+   "published": "2026-12-16T18:07:41+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "NBA blow-it-up rankings: How badly all 30 teams need to tear down their rosters and start over",
+   "link": "https://www.cbssports.com/nba/news/nba-blow-it-up-rankings-2026-27/",
+   "source": "CBS Sports",
+   "summary": "We're ranking from the Spurs, who shouldn't touch a thing, to a handful of teams that need completely fresh starts",
+   "published": "2026-12-16T18:07:19+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Watford owner Pozzo in talks to sell Championship club",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
+   "published": "2026-12-16T17:59:05+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Anthony Richardson wants to prove he can be the Colts' 'franchise guy'",
+   "link": "https://www.nytimes.com/athletic/7868246/2026/12/16/anthony-richardson-colts-future/",
+   "source": "The Athletic",
+   "summary": "Richardson, a free agent after this season, has shown growth since returning as Indianapolis' starter over the last two games.",
+   "published": "2026-12-16T17:57:50+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Clubs set to agree £220m Scottish Premiership TV rights deal",
+   "link": "https://www.bbc.co.uk/news/articles/cx7v2p2zj851o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Clubs could agree to the proposed six-year agreement with Sky Sports and Premier Sports in the coming days.",
+   "published": "2026-12-16T17:52:08+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Bucky Irving excused from team activities by Buccaneers after posts hinting at retirement",
+   "link": "https://www.nytimes.com/athletic/7867925/2026/12/16/bucky-irving-status-unclear-bucs-statement-retirement/",
+   "source": "The Athletic",
+   "summary": "Bowles said in a statement: “Bucky is an important member of the Buccaneers organization, and we will continue to provide him support.”",
+   "published": "2026-12-16T17:49:36+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Texas Tech, Indiana finalizing nonconference matchups in 2028 and 2029",
+   "link": "https://www.cbssports.com/college-football/news/texas-tech-indiana-nonconference-2028-2029/",
+   "source": "CBS Sports",
+   "summary": "Curt Cignetti has drawn criticism over soft schedules in the past, but the Hoosiers' nonconference schedule is about to get much tougher",
+   "published": "2026-12-16T17:38:06+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Predicting full 14-team NFL playoff field heading into Week 15: Bills earn AFC's top seed, Bears win NFC North",
+   "link": "https://www.cbssports.com/nfl/news/predicting-full-14-team-nfl-playoff-field-bills-afc-nfc/",
+   "source": "CBS Sports",
+   "summary": "With four weeks remaining in the regular season, our computer model projects all 14 playoff teams, every postseason matchup and the winner of Super Bowl LXI",
+   "published": "2026-12-16T17:27:11+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Arsenal agree deal to appoint Cushing as manager",
+   "link": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.",
+   "published": "2026-12-16T17:22:44+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Texas Tech's Cody Campbell backs playing Thomas Castellanos as CFP mulls possible forfeiture",
+   "link": "https://www.cbssports.com/college-football/news/texas-tech-thomas-castellanos-cfp-forfeit-cody-campbell/",
+   "source": "CBS Sports",
+   "summary": "The Red Raiders' board chairman and billionaire booster called NCAA president Charlie Baker a 'coward' as Texas Tech weighs defying an eligibility ruling that could jeopardize its…",
+   "published": "2026-12-16T17:02:10+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "2027 NFL Draft QBs decision updates: Who's turning pro? Who's returning to school?",
+   "link": "https://www.nytimes.com/athletic/7864275/nfl-draft-2027-quarterbacks-mestemaker-simmons/",
+   "source": "The Athletic",
+   "summary": "Missouri's Austin Simmons and Oklahoma State's Drew Mestemaker have joined the 2027 draft as underclassmen.",
+   "published": "2026-12-16T17:00:57+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Cavs in crisis: Cavaliers desperately need to shake it up, but there's no easy (or good) solution",
+   "link": "https://www.cbssports.com/nba/news/cavaliers-shake-it-up-kenny-atkinson-donovan-mitchell-jarrett-allen-evan-mobley/",
+   "source": "CBS Sports",
+   "summary": "Amid a wildly disappointing season, Cleveland seems desperate for answers where there are none",
+   "published": "2026-12-16T17:00:09+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for South Alabama-Fresno State, Suns-Pistons, NBA picks",
+   "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-south-alabama-fresno-state-suns-pistons-nba-picks/",
+   "source": "CBS Sports",
+   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Wednesday's top games",
+   "published": "2026-12-16T16:59:00+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Ole Miss working to hire Jeremy Pruitt despite NCAA show-cause penalty stemming from Tennessee",
+   "link": "https://www.cbssports.com/college-football/news/ole-miss-jeremy-pruitt-ncaa-show-cause-penalty-tennessee/",
+   "source": "CBS Sports",
+   "summary": "Pete Golding is assembling a staff loaded with former Alabama assistants, but adding another Nick Saban disciple comes with significant complications",
+   "published": "2026-12-16T16:42:33+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Does being bottom of Premiership at Christmas mean you're doomed?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwr5gy9ne006o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Three quarters of the Scottish Premiership are in the fight for Europe and the one to avoid relegation. But how do they stand as Christmas looms?",
+   "published": "2026-12-16T16:40:52+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Texas Tech billionaire booster says QB Thomas Castellanos is ‘going to play either way’",
+   "link": "https://www.nytimes.com/athletic/7867985/2026/12/16/texas-tech-football-qb-thomas-castellanos-cody-campbell/",
+   "source": "The Athletic",
+   "summary": "Campbell called NCAA president Charlie Baker a 'coward' on ESPN's Get Up.",
+   "published": "2026-12-16T16:18:56+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Betting promos for college football bowl games 2026: Get nearly $4K in bonuses at sportsbooks, betting apps",
+   "link": "https://www.cbssports.com/betting/news/betting-promos-for-college-football-bowl-games-2026-get-nearly-4k-in-bonuses-at-sportsbooks-betting-apps/",
+   "source": "CBS Sports",
+   "summary": "Best college football betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics and Hard Rock Bet for 2026-27 college football bowl games",
+   "published": "2026-12-16T16:10:43+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Fifa to revamp Peace Prize after Trump controversy",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
+   "published": "2026-12-16T16:06:39+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts…",
+   "published": "2026-12-16T16:05:17+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Dundee won't rush finding Pressley's successor - Longwell",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwy7rll0z725o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Dundee interim boss David Longwell says it could take weeks to appoint Steven Pressley's successor and confirms he will be involved in the search for a new head coach.",
+   "published": "2026-12-16T15:54:07+00:00"
+  },
   {
    "sport": "NFL",
    "title": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
@@ -8,6 +184,14 @@
    "source": "CBS Sports",
    "summary": "SportsLine's advanced model has simulated every game on the Week 15 NFL schedule 10,000 times and locked in its NFL best bets today",
    "published": "2026-12-16T15:30:38+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Use FanDuel promo code to get $200 bonus bets for South Alabama-Fresno State, Heat-Grizzlies NBA on Wednesday",
+   "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-south-alabama-fresno-state-heat-grizzlies-nba-on-wednesday/",
+   "source": "CBS Sports",
+   "summary": "Sign up to wager on Wednesday's top games with the latest FanDuel promo code to get your bonus bets",
+   "published": "2026-12-16T15:22:07+00:00"
   },
   {
    "sport": "NFL",
@@ -26,14 +210,6 @@
    "published": "2026-12-16T15:05:54+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "Bucky Irving retirement speculation grows as Buccaneers star shares message about football future",
-   "link": "https://www.cbssports.com/nfl/news/bucky-irving-retirement-speculation-buccaneers-message-football-future/",
-   "source": "CBS Sports",
-   "summary": "The 24-year-old Buccaneers star fueled retirement speculation with an emotional Instagram message after a series of cryptic social media posts",
-   "published": "2026-12-16T15:04:43+00:00"
-  },
-  {
    "sport": "Soccer",
    "title": "Arsenal won title despite most injuries in Europe",
    "link": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
@@ -48,6 +224,14 @@
    "source": "CBS Sports",
    "summary": "Pete Prisco reveals all of his Week 15 picks, including the Broncos to roll over the Raiders",
    "published": "2026-12-16T14:55:08+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "NBA rumors: Warriors would trade Draymond Green before Jimmy Butler; Knicks 'aggressive' in big-man pursuit",
+   "link": "https://www.cbssports.com/nba/news/nba-trade-rumors-warriors-draymond-green-jimmy-butler-knicks/",
+   "source": "CBS Sports",
+   "summary": "Golden State is believed to have eyes on Anthony Davis, which would likely cost them Green",
+   "published": "2026-12-16T14:40:39+00:00"
   },
   {
    "sport": "NBA",
@@ -72,220 +256,50 @@
    "source": "CBS Sports",
    "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football, NBA, NFL betting on Wednesday",
    "published": "2026-12-16T14:29:26+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Use DraftKings promo code to get $150 in bonus bets for Lakers-Timberwolves, South Alabama-Fresno State",
-   "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-lakers-timberwolves-south-alabama-fresno-state/",
-   "source": "CBS Sports",
-   "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football, NBA, NFL betting on Wednesday",
-   "published": "2026-12-16T14:29:26+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Lakers-Timberwolves, South Alabama-Fresno State",
-   "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-lakers-timberwolves-south-alabama-fresno-state/",
-   "source": "CBS Sports",
-   "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA, NFL betting on Wednesday",
-   "published": "2026-12-16T14:24:19+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Lakers-Timberwolves, South Alabama-Fresno State",
-   "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-lakers-timberwolves-south-alabama-fresno-state/",
-   "source": "CBS Sports",
-   "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA, NFL betting on Wednesday",
-   "published": "2026-12-16T14:24:19+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Lakers-Timberwolves, South Alabama-Fresno State",
-   "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-lakers-timberwolves-south-alabama-fresno-state/",
-   "source": "CBS Sports",
-   "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA, NFL betting on Wednesday",
-   "published": "2026-12-16T14:24:19+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Browns vs. Giants NFL odds, trends, parlay: Historic matchup of bounce-back playoff contenders Sunday on CBS",
-   "link": "https://www.cbssports.com/betting/news/browns-vs-giants-nfl-odds-trends-parlay-historic-matchup-of-bounce-back-playoff-contenders-sunday-on-cbs/",
-   "source": "CBS Sports",
-   "summary": "NFL history of sorts will be made Sunday when the Browns visit the Giants on CBS",
-   "published": "2026-12-16T14:16:49+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Texas Tech's wild QB saga: A timeline of how multiple eligibility battles led to chaos ahead of CFP",
-   "link": "https://www.cbssports.com/college-football/news/texas-tech-qb-timeline-thomas-castellanos-cfp-chaos-brendan-sorsby/",
-   "source": "CBS Sports",
-   "summary": "A timeline of the lawsuits, roster turnover and bizarre twists that left the Red Raiders in quarterback turmoil four days before their first-round clash with Miami",
-   "published": "2026-12-16T14:14:21+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Texas Tech loses QB days before CFP kicks off; Buccaneers' Bucky Irving might be retiring",
-   "link": "https://www.cbssports.com/college-football/news/texas-tech-loses-qb-days-before-cfp-kicks-off-buccaneers-bucky-irving-might-be-retiring/",
-   "source": "CBS Sports",
-   "summary": "Plus the top 50 NBA trade candidates",
-   "published": "2026-12-16T14:04:17+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Texas Tech loses QB days before CFP kicks off; Buccaneers' Bucky Irving might be retiring",
-   "link": "https://www.cbssports.com/college-football/news/texas-tech-loses-qb-days-before-cfp-kicks-off-buccaneers-bucky-irving-might-be-retiring/",
-   "source": "CBS Sports",
-   "summary": "Plus the top 50 NBA trade candidates",
-   "published": "2026-12-16T14:04:17+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Texas Tech loses QB days before CFP kicks off; Buccaneers' Bucky Irving might be retiring",
-   "link": "https://www.cbssports.com/college-football/news/texas-tech-loses-qb-days-before-cfp-kicks-off-buccaneers-bucky-irving-might-be-retiring/",
-   "source": "CBS Sports",
-   "summary": "Plus the top 50 NBA trade candidates",
-   "published": "2026-12-16T14:04:17+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "When is the EFL Cup semi-final draw?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "The semi-final draw for this season's EFL Cup will take place later this week",
-   "published": "2026-12-16T14:02:39+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Man City will still qualify for Europe if they win EFL Cup",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Manchester City will qualify for Europe if they win the EFL Cup - even though they have been found guilty of breaching financial rules.",
-   "published": "2026-12-16T13:25:47+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Sorrow & joy - why Notts' new badge ideas are causing a stir",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ckregy41np91o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Notts County's plans to redesign their badge with a single magpie are causing a mixture of sorrow and joy in the city.",
-   "published": "2026-12-16T13:23:56+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "South Alabama vs. Fresno State college football parlay: First-ever San Juan Bowl on CBS Sports Network",
-   "link": "https://www.cbssports.com/betting/news/south-alabama-vs-fresno-state-college-football-parlay-first-ever-puerto-rico-bowl-on-cbs-sports-network/",
-   "source": "CBS Sports",
-   "summary": "The San Juan Bowl in Puerto Rico debuts tonight on CBS Sports Network with South Alabama facing Fresno State",
-   "published": "2026-12-16T13:07:20+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Newcastle United announce plan to build new stadium",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
-   "published": "2026-12-16T13:03:29+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "'It still feels like the beginning' - Timber extends Arsenal deal",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c3dx1w7djjk2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Defender Jurrien Timber sign a new long-term contract with Arsenal until 2031.",
-   "published": "2026-12-16T12:18:16+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Everton to stage gigs at Hill Dickinson Stadium",
-   "link": "https://www.bbc.co.uk/news/articles/c6vg2xq21nkxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Stadium shows and summer concerts are part of plans revealed by Everton FC.",
-   "published": "2026-12-16T12:08:37+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Tennessee-Iowa is 2026's fourth on-campus Big Ten vs. SEC game. Are more coming?",
-   "link": "https://www.nytimes.com/athletic/7865268/2026/12/16/tennessee-iowa-college-football-cfp-big-ten-sec/",
-   "source": "The Athletic",
-   "summary": "Saturday’s College Football Playoff matchup in Knoxville could provide a glimpse of future Big Ten-SEC regular-season matchups.",
-   "published": "2026-12-16T12:00:58+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Victor Wembanyama is nearing Wilt territory — and thinking about a Chinese proverb",
-   "link": "https://www.nytimes.com/athletic/7867439/2026/12/16/victor-wembanyama-spurs-win-wilt-chamberlain/",
-   "source": "The Athletic",
-   "summary": "After another standout performance, Wembanyama reflected on how the Spurs are thriving through their injury woes.",
-   "published": "2026-12-16T11:55:01+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
-   "published": "2026-12-16T11:31:58+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "The 'S&P of sports' just launched an NBA-based index. Here's what that means",
-   "link": "https://www.nytimes.com/athletic/7866004/2026/12/16/nba-cme-sports-index-finance-commodity/",
-   "source": "The Athletic",
-   "summary": "The index, listed on the Chicago Mercantile Exchange, is yet another example of the blending worlds of sports and finance.",
-   "published": "2026-12-16T11:30:14+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Miami's offense is better in 2026, but are the Canes built for another Playoff run?",
-   "link": "https://www.nytimes.com/athletic/7865956/2026/12/16/miami-hurricanes-college-football-playoff-mensah-toney/",
-   "source": "The Athletic",
-   "summary": "Miami has won 11 games this season despite significant issues on defense, notably when it comes to stopping the passing game.",
-   "published": "2026-12-16T11:22:13+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "The last bowl season of its kind, plus Texas Tech’s QB in eligibility limbo",
-   "link": "https://www.nytimes.com/athletic/7867334/2026/12/16/college-football-bowl-season-change-the-pulse/",
-   "source": "The Athletic",
-   "summary": "This is The Pulse, The Athletic's daily newsletter.",
-   "published": "2026-12-16T11:17:34+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "NBA board of governors to meet virtually. Here's what could be discussed",
-   "link": "https://www.nytimes.com/athletic/7866415/2026/12/16/nba-board-of-governors-meeting-expansion-europe-sales/",
-   "source": "The Athletic",
-   "summary": "The NBA board of governors' virtual meeting could cover a variety of topics, including expansion and, potentially, team sales.",
-   "published": "2026-12-16T11:15:07+00:00"
   }
  ],
  "videos": [
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "c7hNG3kjfdQ",
-   "title": "NBA's Nightly Recap | December 15, 2026",
-   "published": "2026-12-16T09:22:24+00:00"
+   "id": "xZHJwUvfiWg",
+   "title": "“A guy my age… grew up watching Bron here… means a lot to play here”",
+   "published": "2026-12-16T18:17:36+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "hbsKKP82kXg",
-   "title": "NBA's Top Plays of the Night | December 15, 2026",
-   "published": "2026-12-16T08:11:39+00:00"
+   "id": "X4vCfC62h08",
+   "title": "Wemby with the slick soccer juggling ⚽️",
+   "published": "2026-12-16T18:14:55+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "pUZyUhQgXNI",
-   "title": "NUGGETS at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 15, 2026",
-   "published": "2026-12-16T07:19:21+00:00"
+   "id": "G_4AszRg4rA",
+   "title": "NBA Rooks Episode 2: “Dinner With The Acuffs\"",
+   "published": "2026-12-16T17:00:26+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "b2F2ou7MMMw",
-   "title": "Carter Bryant on his first career start - Wemby tells him “you’re an NBA starter now”",
-   "published": "2026-12-16T05:27:23+00:00"
+   "id": "vD8Z3OSWHeY",
+   "title": "See the full Kia Rookie Ladder on the NBA App!",
+   "published": "2026-12-16T15:37:24+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "lldXsp8ia1o",
+   "title": "Full Week 15 Power Rankings Show! | 2026 Season",
+   "published": "2026-12-16T17:57:30+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "yh43Z5XgQtg",
+   "title": "got in position and got it done 💪",
+   "published": "2026-12-16T17:00:23+00:00"
   },
   {
    "sport": "NFL",
@@ -302,18 +316,11 @@
    "published": "2026-12-16T01:30:20+00:00"
   },
   {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "WeFKsUTmuGo",
-   "title": "you love to see it",
-   "published": "2026-12-16T01:00:06+00:00"
-  },
-  {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "ubYLWyxtzMs",
-   "title": "Week 15 Preview + Kurt Warner Joins | NFL Report",
-   "published": "2026-12-16T00:44:54+00:00"
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "qV4MjoyELoA",
+   "title": "Ben White Celebrates In Style 🕺",
+   "published": "2026-12-16T16:01:11+00:00"
   },
   {
    "sport": "Soccer",
@@ -337,11 +344,25 @@
    "published": "2026-12-16T11:00:17+00:00"
   },
   {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "j_Tt07whiKo",
-   "title": "You’ve NEVER Seen A Goal Like This! ↩️",
-   "published": "2026-12-15T16:01:04+00:00"
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "grpU2GmILCg",
+   "title": "How Arch Manning's College Football Playoff performance will impact his NFL draft stock | First Take",
+   "published": "2026-12-16T18:22:50+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "cskz_oIrYew",
+   "title": "Boise State at Texas: College Football Playoff Preview & Prediction | Always College Football",
+   "published": "2026-12-16T18:00:23+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "OAab8__LVLs",
+   "title": "Iowa at Tennessee: College Football Playoff Preview & Prediction | Always College Football",
+   "published": "2026-12-16T17:30:06+00:00"
   },
   {
    "sport": "College Football",
@@ -349,27 +370,6 @@
    "id": "8V938_fB16A",
    "title": "Will 4 QBs go in the TOP 🔟 in the 2027 NFL Draft?! | Get Up",
    "published": "2026-12-16T15:23:13+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "LJ69VAEont4",
-   "title": "Pete Thamel has the answers for Texas Tech 👀",
-   "published": "2026-12-16T14:30:59+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "scLb-4tQZZk",
-   "title": "Georgia LB Chris Cole on his football passion, pre-med track & the Bulldogs' CFP prep | SportsCenter",
-   "published": "2026-12-16T14:01:01+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "qlr3jGFIUHc",
-   "title": "Bear Bachmeir on playing BYU football with his brother | SportsCenter",
-   "published": "2026-12-16T13:25:07+00:00"
   }
  ]
 }
