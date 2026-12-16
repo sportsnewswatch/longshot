@@ -1,6 +1,190 @@
 {
- "updated": "2026-12-16T09:44:43.598217+00:00",
+ "updated": "2026-12-16T12:43:13.476604+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "Newcastle United announce plan to build new stadium",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
+   "published": "2026-12-16T12:24:05+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "'It still feels like the beginning' - Timber extends Arsenal deal",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c3dx1w7djjk2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Defender Jurrien Timber sign a new long-term contract with Arsenal until 2031.",
+   "published": "2026-12-16T12:18:16+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL QB Power Rankings Week 15: Brock Purdy's historic surge continues as Patrick Mahomes struggles",
+   "link": "https://www.cbssports.com/nfl/news/nfl-qb-power-rankings-week-15-brock-purdy-patrick-mahomes-shedeur-sanders/",
+   "source": "CBS Sports",
+   "summary": "Brock Purdy continues his historic run atop the rankings, while Patrick Mahomes struggles and several quarterbacks make dramatic moves entering Week 15",
+   "published": "2026-12-16T12:16:57+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Everton to stage gigs at Hill Dickinson Stadium",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2xq21nkxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Stadium shows and summer concerts are part of plans revealed by Everton FC.",
+   "published": "2026-12-16T12:08:37+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Tennessee-Iowa is 2026's fourth on-campus Big Ten vs. SEC game. Are more coming?",
+   "link": "https://www.nytimes.com/athletic/7865268/2026/12/16/tennessee-iowa-college-football-cfp-big-ten-sec/",
+   "source": "The Athletic",
+   "summary": "Saturday’s College Football Playoff matchup in Knoxville could provide a glimpse of future Big Ten-SEC regular-season matchups.",
+   "published": "2026-12-16T12:00:58+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Kirk Cousins, Drew Lock or Mac Jones? Inside the Vikings’ quarterback options for 2027",
+   "link": "https://www.nytimes.com/athletic/7866296/2026/12/16/kirk-cousins-free-agency-minnesota-vikings/",
+   "source": "The Athletic",
+   "summary": "The Vikings traded for Cousins to help them this season, but he could be the team's best quarterback option for 2027 — and perhaps beyond.",
+   "published": "2026-12-16T11:55:11+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Victor Wembanyama is nearing Wilt territory — and thinking about a Chinese proverb",
+   "link": "https://www.nytimes.com/athletic/7867439/2026/12/16/victor-wembanyama-spurs-win-wilt-chamberlain/",
+   "source": "The Athletic",
+   "summary": "After another standout performance, Wembanyama reflected on how the Spurs are thriving through their injury woes.",
+   "published": "2026-12-16T11:55:01+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "AFC playoff picture: Ranking wild card contenders as Steelers, Browns battle for final postseason spot",
+   "link": "https://www.cbssports.com/nfl/news/afc-playoff-picture-ranking-wild-card-contenders-steelers-browns/",
+   "source": "CBS Sports",
+   "summary": "The AFC North could send three teams to the playoffs, but Pittsburgh and Cleveland are not safe just yet",
+   "published": "2026-12-16T11:52:23+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+   "published": "2026-12-16T11:31:58+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "The 'S&P of sports' just launched an NBA-based index. Here's what that means",
+   "link": "https://www.nytimes.com/athletic/7866004/2026/12/16/nba-cme-sports-index-finance-commodity/",
+   "source": "The Athletic",
+   "summary": "The index, listed on the Chicago Mercantile Exchange, is yet another example of the blending worlds of sports and finance.",
+   "published": "2026-12-16T11:30:14+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Miami's offense is better in 2026, but are the Canes built for another Playoff run?",
+   "link": "https://www.nytimes.com/athletic/7865956/2026/12/16/miami-hurricanes-college-football-playoff-mensah-toney/",
+   "source": "The Athletic",
+   "summary": "Miami has won 11 games this season despite significant issues on defense, notably when it comes to stopping the passing game.",
+   "published": "2026-12-16T11:22:13+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "The last bowl season of its kind, plus Texas Tech’s QB in eligibility limbo",
+   "link": "https://www.nytimes.com/athletic/7867334/2026/12/16/college-football-bowl-season-change-the-pulse/",
+   "source": "The Athletic",
+   "summary": "This is The Pulse, The Athletic's daily newsletter.",
+   "published": "2026-12-16T11:17:34+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "How Justin Herbert found his rhythm and Kyle Shanahan fooled the Rams in Week 14",
+   "link": "https://www.nytimes.com/athletic/7866130/2026/12/16/nfl-week-14-chargers-justin-herbert/",
+   "source": "The Athletic",
+   "summary": "Herbert had his best passing day of the season, racking up 272 yards and three TDs.",
+   "published": "2026-12-16T11:15:26+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "NBA board of governors to meet virtually. Here's what could be discussed",
+   "link": "https://www.nytimes.com/athletic/7866415/2026/12/16/nba-board-of-governors-meeting-expansion-europe-sales/",
+   "source": "The Athletic",
+   "summary": "The NBA board of governors' virtual meeting could cover a variety of topics, including expansion and, potentially, team sales.",
+   "published": "2026-12-16T11:15:07+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Ranking the uniforms of every College Football Playoff team, from Wake Forest to Texas",
+   "link": "https://www.nytimes.com/athletic/7865766/2026/12/16/college-football-playoff-team-uniforms-rankings-wake-forest-texas/",
+   "source": "The Athletic",
+   "summary": "There aren’t many bad uniforms in the College Football Playoff field, but one stands out above the rest.",
+   "published": "2026-12-16T11:10:56+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "College football viewership dipped. Is it a blip or bigger commentary on the sport?",
+   "link": "https://www.nytimes.com/athletic/7866221/2026/12/16/college-football-tv-ratings-viewership-down/",
+   "source": "The Athletic",
+   "summary": "With a full college football season's worth of data, what to make of declining viewership?",
+   "published": "2026-12-16T11:00:33+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "What are the best programs that have never made the College Football Playoff?",
+   "link": "https://www.nytimes.com/athletic/7864106/2026/12/16/college-football-best-teams-playoff/",
+   "source": "The Athletic",
+   "summary": "Reaching the four- or 12-team CFP felt like a real accomplishment — a claim 31 programs can make. But what about the other schools?",
+   "published": "2026-12-16T11:00:16+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Mandel's Mailbag: Is SEC clearly king? Can Wake Forest survive losing Jake Dickert for CFP?",
+   "link": "https://www.nytimes.com/athletic/7866776/2026/12/16/sec-best-conference-cfb-wake-forest/",
+   "source": "The Athletic",
+   "summary": "Plus, is the CFP a referendum on Texas, whether the Protect College Sports Act still has a chance and more reader questions.",
+   "published": "2026-12-16T10:52:44+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Can Thomas Castellanos play? How the Texas Tech QB got here is 2026 college football in a nutshell",
+   "link": "https://www.nytimes.com/athletic/7866618/2026/12/16/thomas-castellanos-texas-tech-ruling-cfp/",
+   "source": "The Athletic",
+   "summary": "The eligibility saga of Texas Tech's starting quarterback dates to one game three years, four schools and several court rulings ago.",
+   "published": "2026-12-16T10:45:35+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Man vs. machine NFL power rankings, Week 15: Broncos are undefeated in one-score games",
+   "link": "https://www.nytimes.com/athletic/7866198/2026/12/16/man-vs-machine-nfl-power-rankings-week-15-broncos/",
+   "source": "The Athletic",
+   "summary": "The machines are seeing that Seattle outscored the Giants and Cowboys 74-20 over the last two weeks and now ranks second behind the 49ers.",
+   "published": "2026-12-16T10:32:48+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "I played with Brock Purdy in college. One halftime moment shows why he’s the MVP favorite",
+   "link": "https://www.nytimes.com/athletic/7863261/2026/12/16/brock-purdy-college-mvp-belief/",
+   "source": "The Athletic",
+   "summary": "Chase Allen played with Purdy for four years at Iowa State.",
+   "published": "2026-12-16T10:30:30+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "What does it take to rehab a torn ACL? Jimmy Butler takes us inside a day in his recovery",
+   "link": "https://www.nytimes.com/athletic/7787516/2026/12/16/jimmy-butler-acl-recovery-inside-day/",
+   "source": "The Athletic",
+   "summary": "\"I can promise and guarantee you that. I've been through much harder things before.\"",
+   "published": "2026-12-16T10:27:19+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "2027 NFL Draft: Projected order for all 32 teams",
+   "link": "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/nfl-draft-projections-2027/",
+   "source": "The Athletic",
+   "summary": "",
+   "published": "2026-12-16T09:58:49+00:00"
+  },
   {
    "sport": "Soccer",
    "title": "No win in nine - can O'Neil save big-spending Ipswich?",
@@ -34,14 +218,6 @@
    "published": "2026-12-16T07:45:30+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
-   "published": "2026-12-16T07:28:27+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "NBA fans sit close enough to touch the players. What happens when they cross the line?",
    "link": "https://www.nytimes.com/athletic/7850376/2026/12/16/nba-fans-courtside-players-altercations-fights/",
@@ -56,22 +232,6 @@
    "source": "The Athletic",
    "summary": "The altercation resulted in Jokić’s 10th career ejection and Morant’s sixth.",
    "published": "2026-12-16T06:55:33+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Who am I? Plus today's other quizzes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cklyej4xvny9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "published": "2026-12-16T06:44:05+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-   "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-   "source": "CBS Sports",
-   "summary": "The full schedule for the 2026-27 college football bowl season",
-   "published": "2026-12-16T05:59:36+00:00"
   },
   {
    "sport": "NBA",
@@ -96,166 +256,6 @@
    "source": "The Athletic",
    "summary": "Bastian Morales and Sergio Cabello stole around $900,000 worth of goods from the Cincinnati-area and Memphis homes, authorities said.",
    "published": "2026-12-16T03:38:38+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Two Chilean men plead guilty to burglary charges involving homes of Joe Burrow, Ja Morant",
-   "link": "https://www.nytimes.com/athletic/7866852/2026/12/15/chilean-men-plead-guilty-burglary-joe-burrow-ja-morant/",
-   "source": "The Athletic",
-   "summary": "Bastian Morales and Sergio Cabello stole around $900,000 worth of goods from the Cincinnati-area and Memphis homes, authorities said.",
-   "published": "2026-12-16T03:38:38+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "House passes Protect College Sports Act to put Senate on clock to decide its fate",
-   "link": "https://www.cbssports.com/college-football/news/protect-college-sports-act-passes-house-of-representatives-senate-ncaa/",
-   "source": "CBS Sports",
-   "summary": "The PCSA is still alive after a late vote by the House sends the bill to the Senate, but time is of the essence",
-   "published": "2026-12-16T03:11:50+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Where to watch Liverpool vs. Bournemouth prediction: Live stream EFL Carabao Cup, picks, kickoff time, lineups",
-   "link": "https://www.cbssports.com/soccer/news/where-to-watch-liverpool-vs-bournemouth-prediction-live-stream-efl-carabao-cup-picks-kickoff-time-lineups/",
-   "source": "CBS Sports",
-   "summary": "Bournemouth pay a visit to Andoni Iraola, with a spot in the Carabao Cup semifinals on the line",
-   "published": "2026-12-16T03:03:48+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Nuggets vs. Trail Blazers picks, odds, prediction: Use the Polymarket promo code CBSSPORTS and get a $25 bonus",
-   "link": "https://www.cbssports.com/prediction/news/nuggets-vs-trail-blazers-picks-odds-prediction-use-the-polymarket-promo-code-cbssports-and-get-a-25-bonus-dec-15/",
-   "source": "CBS Sports",
-   "summary": "The Portland Trail Blazers host the Denver Nuggets on Tuesday, and we look at the top prices on the prediction markets at Kalshi",
-   "published": "2026-12-16T02:40:18+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Protect College Sports Act passes House. Now, it faces a tight deadline to pass through Senate",
-   "link": "https://www.nytimes.com/athletic/7866978/2026/12/15/protect-college-sports-act-house-vote/",
-   "source": "The Athletic",
-   "summary": "The PCSA looked to be gridlocked last week, but now goes back to the Senate, which adjourns for the year on Friday.",
-   "published": "2026-12-16T02:01:11+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Pelicans owner confirms talks with Kentucky but says she wants to keep team in New Orleans",
-   "link": "https://www.nytimes.com/athletic/7866765/2026/12/15/pelicans-new-orleans-future-louisiana-gayle-benson/",
-   "source": "The Athletic",
-   "summary": "Pelicans and Saints owner Gayle Benson acknowledged the possibility that the team could relocate, though she wants to stay in New Orleans.",
-   "published": "2026-12-16T00:32:03+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Spurs vs. Cavaliers odds, NBA picks, prediction, start time: Use Polymarket promo code CBSSPORTS for $25 bonus",
-   "link": "https://www.cbssports.com/prediction/news/spurs-vs-cavaliers-odds-nba-picks-prediction-start-time-use-polymarket-promo-code-cbssports-for-25-bonus/",
-   "source": "CBS Sports",
-   "summary": "San Antonio and Cleveland face off in the NBA on Tuesday, and you can make picks for the game at Polymarket",
-   "published": "2026-12-16T00:00:19+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Feds: Damon Jones tried to bribe Malik Beasley, used info from Ty Lue without coach’s knowledge",
-   "link": "https://www.nytimes.com/athletic/7866570/2026/12/15/damon-jones-ty-lue-malik-beasley-gambling-indictment/",
-   "source": "The Athletic",
-   "summary": "New legal filing says former NBA player used information gained outside his role as a volunteer coach as part of gambling scheme.",
-   "published": "2026-12-15T23:43:46+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "One reason why each College Football Playoff team can win the national championship",
-   "link": "https://www.cbssports.com/college-football/news/how-college-football-playoff-teams-can-win-cfp-national-championship-2026-27/",
-   "source": "CBS Sports",
-   "summary": "All 12 teams have a reason to believe they can win it all heading into this week's first-round games",
-   "published": "2026-12-15T23:20:51+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Cherki's perfect response serves as reminder of magical talent",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
-   "published": "2026-12-15T23:20:06+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Texas Tech QB Thomas Castellanos ruled ineligible days before CFP opener vs. Miami",
-   "link": "https://www.cbssports.com/college-football/news/texas-tech-qb-thomas-castellanos-ineligible-cfp-miami/",
-   "source": "CBS Sports",
-   "summary": "Will Hammond is expected to step back in under center against Miami after a Kentucky judge sided with the NCAA just days before Texas Tech's playoff opener",
-   "published": "2026-12-15T23:00:40+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Deion Sanders gets emotional about Shedeur's NFL success, recalls painful criticism before draft",
-   "link": "https://www.cbssports.com/nfl/news/deion-sanders-shedeur-sanders-nfl-cleveland-browns-2026/",
-   "source": "CBS Sports",
-   "summary": "As Shedeur Sanders blossoms into a potential franchise quarterback in Cleveland, his father hasn't forgotten the criticism that preceded his son's NFL arrival",
-   "published": "2026-12-15T22:59:49+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Use FanDuel promo code to get $200 bonus bets for North Carolina vs. NC State, NBA, college football",
-   "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-north-carolina-vs-nc-state-nba-college-basketball/",
-   "source": "CBS Sports",
-   "summary": "Sign up to wager on Tuesday's top games with the latest FanDuel promo code to get your bonus bets",
-   "published": "2026-12-15T22:54:06+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL head coach hot seat rankings: Kellen Moore among coaches who are feeling the heat entering Week 15",
-   "link": "https://www.cbssports.com/nfl/news/nfl-head-coach-hot-seat-rankings-kellen-moore-feeling-heat-entering-week-15/",
-   "source": "CBS Sports",
-   "summary": "Moore is one of eight head coaches who might be coaching for his job",
-   "published": "2026-12-15T22:49:03+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Texas Tech is college football's canary in the coal mine again, but Thomas Castellanos shouldn't pay the price",
-   "link": "https://www.cbssports.com/college-football/news/thomas-castellanos-texas-tech-ineligible-cfp/",
-   "source": "CBS Sports",
-   "summary": "A court ruling four days before a CFP clash with Miami sidelined the quarterback over an eligibility rule the NCAA is already phasing out",
-   "published": "2026-12-15T22:20:54+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15",
-   "link": "https://www.nytimes.com/athletic/7866311/2026/12/15/nfl-playoff-scenarios-week-15/",
-   "source": "The Athletic",
-   "summary": "The Jaguars, Broncos, Panthers, Lions and Vikings also have a shot to get into the postseason this week.",
-   "published": "2026-12-15T22:15:49+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Don’t cry for Texas Tech and Thomas Castellanos — that’s the risk of judge roulette",
-   "link": "https://www.nytimes.com/athletic/7866393/2026/12/15/thomas-castellanos-texas-tech-eligibility/",
-   "source": "The Athletic",
-   "summary": "No one made Texas Tech take on the risk of counting on a player whose eligibility could be be turned on and off from courtroom to courtroom.",
-   "published": "2026-12-15T22:12:57+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Texans reportedly claim Christian Barmore off waivers as Houston looks to fix struggling defense",
-   "link": "https://www.cbssports.com/nfl/news/texans-claim-christian-barmore-waivers-patriots/",
-   "source": "CBS Sports",
-   "summary": "Christian Barmore is headed to Houston just one day after his surprising release from New England, giving the Texans a potentially valuable addition to their struggling defense",
-   "published": "2026-12-15T22:04:23+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Sherrone Moore's former assistant sues Michigan, claiming ex-coach's abuse was an 'open secret'",
-   "link": "https://www.cbssports.com/college-football/news/sherrone-moores-lawsuit-assistant-michigan-abuse/",
-   "source": "CBS Sports",
-   "summary": "Paige Shiver's 31-page court filing accuses university school officials of knowingly permitting a pattern of sexual harassment and abuse from the former coach",
-   "published": "2026-12-15T21:42:00+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Patriots use final IR return on TreVeyon Henderson, not A.J. Brown",
-   "link": "https://www.nytimes.com/athletic/7866331/2026/12/15/patriots-treveyon-henderson-aj-brown-ir/",
-   "source": "The Athletic",
-   "summary": "Brown can return if New England makes the playoffs, but his regular season is done in first year with Pats.",
-   "published": "2026-12-15T21:37:45+00:00"
   }
  ],
  "videos": [
@@ -318,6 +318,20 @@
   {
    "sport": "Soccer",
    "channel": "Premier League",
+   "id": "4oWzpgviNis",
+   "title": "Bruno Guimaraes Protecting The Ball At All Costs 🤭",
+   "published": "2026-12-16T11:01:16+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "vqIV75vENHA",
+   "title": "Liverpool Win The Title In Style! | Liverpool v Tottenham Hotspur 2024/25",
+   "published": "2026-12-16T11:00:17+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
    "id": "j_Tt07whiKo",
    "title": "You’ve NEVER Seen A Goal Like This! ↩️",
    "published": "2026-12-15T16:01:04+00:00"
@@ -328,20 +342,6 @@
    "id": "aR47k5QlYmQ",
    "title": "Nottingham Forest has some SERIOUS ballers 👀🏀",
    "published": "2026-12-15T14:05:46+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "7O9W_ovcKiw",
-   "title": "BEST Outside of the Boot Goals in the Premier League!",
-   "published": "2026-12-15T14:00:18+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "KDlBEWRlOu0",
-   "title": "Incredible Last-Minute Emi Martinez Save! 🇦🇷🧤",
-   "published": "2026-12-15T07:00:02+00:00"
   },
   {
    "sport": "College Football",
