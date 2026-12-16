@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-16T00:58:32.270184+00:00",
+ "updated": "2026-12-16T03:35:27.096003+00:00",
  "items": [
+  {
+   "sport": "College Football",
+   "title": "House passes Protect College Sports Act to put Senate on clock to decide its fate",
+   "link": "https://www.cbssports.com/college-football/news/protect-college-sports-act-passes-house-of-representatives-senate-ncaa/",
+   "source": "CBS Sports",
+   "summary": "The PCSA is still alive after a late vote by the House sends the bill to the Senate, but time is of the essence",
+   "published": "2026-12-16T03:11:50+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+   "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+   "source": "CBS Sports",
+   "summary": "The full schedule for the 2026-27 college football bowl season",
+   "published": "2026-12-16T02:49:28+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Nuggets vs. Trail Blazers picks, odds, prediction: Use the Polymarket promo code CBSSPORTS and get a $25 bonus",
+   "link": "https://www.cbssports.com/prediction/news/nuggets-vs-trail-blazers-picks-odds-prediction-use-the-polymarket-promo-code-cbssports-and-get-a-25-bonus-dec-15/",
+   "source": "CBS Sports",
+   "summary": "The Portland Trail Blazers host the Denver Nuggets on Tuesday, and we look at the top prices on the prediction markets at Kalshi",
+   "published": "2026-12-16T02:40:18+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Protect College Sports Act passes House. Now, it faces a tight deadline to pass through Senate",
+   "link": "https://www.nytimes.com/athletic/7866978/2026/12/15/protect-college-sports-act-house-vote/",
+   "source": "The Athletic",
+   "summary": "The PCSA looked to be gridlocked last week, but now goes back to the Senate, which adjourns for the year on Friday.",
+   "published": "2026-12-16T02:01:11+00:00"
+  },
   {
    "sport": "NBA",
    "title": "Pelicans owner confirms talks with Kentucky but says she wants to keep team in New Orleans",
@@ -178,22 +210,6 @@
    "published": "2026-12-15T21:28:32+00:00"
   },
   {
-   "sport": "NBA",
-   "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Cavaliers-Spurs, Buffalo-North Texas bowl game",
-   "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-cavaliers-spurs-buffalo-north-texas-bowl-game/",
-   "source": "CBS Sports",
-   "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA betting on Tuesday",
-   "published": "2026-12-15T21:27:19+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Cavaliers-Spurs, Buffalo-North Texas bowl game",
-   "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-cavaliers-spurs-buffalo-north-texas-bowl-game/",
-   "source": "CBS Sports",
-   "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA betting on Tuesday",
-   "published": "2026-12-15T21:27:19+00:00"
-  },
-  {
    "sport": "Soccer",
    "title": "MLS commissioner Don Garber expresses 'cautious optimism' on Whitecaps' future in Vancouver",
    "link": "https://www.cbssports.com/soccer/news/mls-commissioner-don-garber-expresses-cautious-optimism-on-whitecaps-future-in-vancouver/",
@@ -218,22 +234,6 @@
    "published": "2026-12-15T21:00:31+00:00"
   },
   {
-   "sport": "NBA",
-   "title": "Use DraftKings promo code to get $150 in bonus bets for Cavaliers-Spurs, Buffalo-North Texas, college football",
-   "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-cavaliers-spurs-buffalo-north-texas-college-football/",
-   "source": "CBS Sports",
-   "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football, NBA betting on Tuesday",
-   "published": "2026-12-15T20:36:38+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Use DraftKings promo code to get $150 in bonus bets for Cavaliers-Spurs, Buffalo-North Texas, college football",
-   "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-cavaliers-spurs-buffalo-north-texas-college-football/",
-   "source": "CBS Sports",
-   "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football, NBA betting on Tuesday",
-   "published": "2026-12-15T20:36:38+00:00"
-  },
-  {
    "sport": "Soccer",
    "title": "Prince William criticises football finance regulations",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmz6q50np066o?at_medium=RSS&at_campaign=rss",
@@ -242,12 +242,12 @@
    "published": "2026-12-15T20:35:36+00:00"
   },
   {
-   "sport": "College Football",
-   "title": "Ole Miss hires Tosh Lupoi as defensive coordinator, reuniting him with Pete Golding",
-   "link": "https://www.nytimes.com/athletic/7866103/2026/12/15/tosh-lupoi-ole-miss-hiring-defensive-coordinator/",
+   "sport": "NBA",
+   "title": "Pacers assistant Jenny Boucek isn’t candidate for Indiana Fever job, Rick Carlisle says",
+   "link": "https://www.nytimes.com/athletic/7866076/2026/12/15/jenny-boucek-pacers-fever-indiana-carlisle/",
    "source": "The Athletic",
-   "summary": "The hiring reunites Lupoi with Ole Miss coach Pete Golding, the man he succeeded as Alabama’s defensive coordinator in 2019.",
-   "published": "2026-12-15T20:13:18+00:00"
+   "summary": "“She would be a great candidate for NBA teams to talk to about head coaching positions in the NBA,” Carlisle said.",
+   "published": "2026-12-15T20:01:01+00:00"
   },
   {
    "sport": "Soccer",
@@ -262,30 +262,51 @@
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "g1p3yJfA-UM",
-   "title": "The Spurs look to extend their win streak to 5 🤠",
-   "published": "2026-12-15T20:43:54+00:00"
+   "id": "SBe5hl7ymFw",
+   "title": "Wemby goes through the defense and throws down a powerful and-1 slam 😤🔥",
+   "published": "2026-12-16T03:08:49+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "6dORHbW5JCg",
-   "title": "This young fans reaction to getting a LeBron jersey for Hanukkah (via jeffskverskyyoutube/YT)",
-   "published": "2026-12-15T20:09:43+00:00"
+   "id": "SFZRAtko8Ik",
+   "title": "Jarrett Allen goes upstairs for a monster alley-oop slam 😤💥",
+   "published": "2026-12-16T02:25:09+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "QsbmkXRDWro",
-   "title": "NBA on Fire - 2026/27 - Episode 8",
-   "published": "2026-12-15T17:05:38+00:00"
+   "id": "skg3nO5Bbxg",
+   "title": "Stephon Castle beats the buzzer from deep and Wemby loves it🔥",
+   "published": "2026-12-16T02:20:58+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "RncebEutDUg",
-   "title": "Ian Eagle 🤝 Emmanuel Berbari on the same call for the Nets vs the same opponent",
-   "published": "2026-12-15T16:06:28+00:00"
+   "id": "DGgqxQDmfJs",
+   "title": "WEMBY’S HANDLE IS CATCHING UP TO THAT RANGE 😳🔥",
+   "published": "2026-12-16T01:59:43+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "QFqfpXhZKXw",
+   "title": "is Shedeur Sanders the guy?",
+   "published": "2026-12-16T01:30:20+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "WeFKsUTmuGo",
+   "title": "you love to see it",
+   "published": "2026-12-16T01:00:06+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "ubYLWyxtzMs",
+   "title": "Week 15 Preview + Kurt Warner Joins | NFL Report",
+   "published": "2026-12-16T00:44:54+00:00"
   },
   {
    "sport": "NFL",
@@ -293,27 +314,6 @@
    "id": "-syQVIJpFuE",
    "title": "Chiefs and Bengals. best out of division rivalry?",
    "published": "2026-12-16T00:00:11+00:00"
-  },
-  {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "RQK5Mv_6-QA",
-   "title": "had to celebrate after making a play 🫢",
-   "published": "2026-12-15T23:00:01+00:00"
-  },
-  {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "jAmHRqC3bd0",
-   "title": "NFL Power Rankings Week 15: Browns crack Top 10, Chiefs plummet",
-   "published": "2026-12-15T21:00:12+00:00"
-  },
-  {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "flKrtEswDKM",
-   "title": "3 Shots to Get Past an NFL All-Pro Undetected | NFL R2EZ powered by Verizon",
-   "published": "2026-12-15T20:00:15+00:00"
   },
   {
    "sport": "Soccer",
@@ -346,30 +346,30 @@
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
+   "id": "jJmHy29tSLU",
+   "title": "Hmm 😂",
+   "published": "2026-12-16T03:06:50+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "9UUUnq79ZSc",
+   "title": "The kicker was feeling it 🔥",
+   "published": "2026-12-16T03:06:24+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "1KkNk6OLdKk",
+   "title": "Kennesaw State vs. Tulsa | IS4S Salute to Veterans Bowl | ESPN College Football",
+   "published": "2026-12-16T02:12:39+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
    "id": "efxCHXN9p_c",
    "title": "Hour 4: Is this a Dating Show?",
    "published": "2026-12-16T00:18:03+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "J4807JFv5jw",
-   "title": "Hour 3:  Kirk Bohls, Houston Chronicle",
-   "published": "2026-12-15T23:41:36+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "2mjaAcS9Ewo",
-   "title": "Hour 2: Max Olson",
-   "published": "2026-12-15T22:32:34+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "bG1CfaHRX4I",
-   "title": "'I think [Thomas Castellanos] is going to play' - Greg McElroy on Texas Tech QB | SportsCenter",
-   "published": "2026-12-15T22:19:24+00:00"
   }
  ]
 }
