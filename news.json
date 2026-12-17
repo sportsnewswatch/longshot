@@ -1,61 +1,221 @@
 {
- "updated": "2026-12-17T09:40:13.745652+00:00",
+ "updated": "2026-12-17T12:39:11.496132+00:00",
  "items": [
   {
-   "sport": "Soccer",
-   "title": "The evolution of Arsenal - what is the next step for Arteta?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
-   "published": "2026-12-17T08:43:19+00:00"
+   "sport": "NFL",
+   "title": "Drew Allar, Will Howard or the 2027 NFL Draft? Welcome to the Steelers' increasingly complicated QB future",
+   "link": "https://www.cbssports.com/nfl/news/drew-allar-will-howard-2027-nfl-draft-steelers-complicated-qb-future/",
+   "source": "CBS Sports",
+   "summary": "With the top quarterback prospects potentially out of reach, Pittsburgh needs to know more about its in-house options",
+   "published": "2026-12-17T12:08:11+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Week 15 Super Bowl stock report: Seahawks return to dominant form, Rams fade into darkness",
+   "link": "https://www.cbssports.com/nfl/news/week-15-super-bowl-stock-report-playoff-picture-seahawks-rams/",
+   "source": "CBS Sports",
+   "summary": "We assess the NFL title race after Week 14 and identify three upcoming games that could reshape the Super Bowl picture",
+   "published": "2026-12-17T12:04:53+00:00"
   },
   {
    "sport": "Soccer",
-   "title": "Le Tissier dreaming of World Cup with England",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss",
+   "title": "Fletcher has 'lot of potential' despite lack of United minutes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.",
-   "published": "2026-12-17T08:14:46+00:00"
+   "summary": "Tyler Fletcher has potential but must keep pushing to impress new manager Mauricio Pochettino after a frustrating few months since travelling with Scotland to the World Cup,…",
+   "published": "2026-12-17T12:03:43+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "This Week in Sports Trivia: Dec. 17, 2026",
+   "link": "https://www.nytimes.com/athletic/7867973/2026/12/17/this-week-in-sports-trivia-december-17-2026/",
+   "source": "The Athletic",
+   "summary": "How closely were you following the sports news this week? Find out and test your knowledge by taking The Athletic's weekly quiz.",
+   "published": "2026-12-17T12:00:33+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "This Week in Sports Trivia: Dec. 17, 2026",
+   "link": "https://www.nytimes.com/athletic/7867973/2026/12/17/this-week-in-sports-trivia-december-17-2026/",
+   "source": "The Athletic",
+   "summary": "How closely were you following the sports news this week? Find out and test your knowledge by taking The Athletic's weekly quiz.",
+   "published": "2026-12-17T12:00:33+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "This Week in Sports Trivia: Dec. 17, 2026",
+   "link": "https://www.nytimes.com/athletic/7867973/2026/12/17/this-week-in-sports-trivia-december-17-2026/",
+   "source": "The Athletic",
+   "summary": "How closely were you following the sports news this week? Find out and test your knowledge by taking The Athletic's weekly quiz.",
+   "published": "2026-12-17T12:00:33+00:00"
   },
   {
    "sport": "Soccer",
-   "title": "The Spurs player who returned four months after brain surgery",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss",
+   "title": "Russo scores hat-trick as Arsenal thrash Inter",
+   "link": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham.",
-   "published": "2026-12-17T07:59:07+00:00"
+   "summary": "Alessia Russo scores a hat-trick as Arsenal thrash Inter Milan in Italy - but they still have to settle for a place in the Women's Champions League knockout play-offs.",
+   "published": "2026-12-17T11:53:02+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Can Bears' offense find consistency in tough final stretch? What the film reveals",
+   "link": "https://www.nytimes.com/athletic/7869131/2026/12/17/bears-offense-consistency-film-review/",
+   "source": "The Athletic",
+   "summary": "A thinned-out tight end group has complicated matters for Ben Johnson as Bills and NFC North foes loom to finish season.",
+   "published": "2026-12-17T11:52:51+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "A moment in NBA history, plus more CFP mess",
+   "link": "https://www.nytimes.com/athletic/7869078/2026/12/17/nba-expansion-thomas-castellanos-the-pulse/",
+   "source": "The Athletic",
+   "summary": "The is The Pulse, The Athletic's daily newsletter.",
+   "published": "2026-12-17T11:16:48+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Giannis Antetokounmpo held to season low as Heat's old problems resurface in Memphis",
+   "link": "https://www.nytimes.com/athletic/7869483/2026/12/17/miami-heat-memphis-grizzlies-nba/",
+   "source": "The Athletic",
+   "summary": "Miami’s biggest problem on Wednesday was Giannis Antetokounmpo’s quietest night of the season.",
+   "published": "2026-12-17T11:15:54+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Texas Tech knocks off Miami … if a local judge delivers: Oddly specific Playoff predictions",
+   "link": "https://www.nytimes.com/athletic/7868830/2026/12/17/college-football-playoff-predictions-texas-tech-miami/",
+   "source": "The Athletic",
+   "summary": "Can Indiana get over the injustice of playing on the road? Can anyone score points in the Iowa-Tennessee game? Can Boise State stop Texas?",
+   "published": "2026-12-17T11:10:14+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "What Arch Manning, Texas offense must fix to make a deep Playoff run",
+   "link": "https://www.nytimes.com/athletic/7868331/2026/12/17/arch-manning-texas-offense-college-football-playoff/",
+   "source": "The Athletic",
+   "summary": "Manning’s 16 turnovers are the third-most among FBS quarterbacks this season, but it hasn’t all been on him.",
+   "published": "2026-12-17T11:10:09+00:00"
   },
   {
    "sport": "Soccer",
-   "title": "Tahirovic 'rejected Old Firm' to join Genk - gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cr8688q9yxleo?at_medium=RSS&at_campaign=rss",
+   "title": "Belgian FA considers legal action against Fifa over Balogun",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "Genk's Benjamin Tahirovic says he turned down Celtic and Rangers this summer, while the Ibrox club are linked with Lech Poznan's Terry Yegbe.",
-   "published": "2026-12-17T07:32:19+00:00"
+   "summary": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
+   "published": "2026-12-17T11:05:43+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "CFP Haters Guide: Texas, Georgia have done much to earn your disdain",
+   "link": "https://www.nytimes.com/athletic/7868511/2026/12/17/cfp-haters-guide-which-teams-deserve-hate/",
+   "source": "The Athletic",
+   "summary": "Consider this a guide for the unbiased on the teams in the field most worthy of your support and of your scorn.",
+   "published": "2026-12-17T11:05:26+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "How 2 blowout postseason losses to Tennessee forced Kirk Ferentz to push Iowa forward",
+   "link": "https://www.nytimes.com/athletic/7869205/2026/12/17/iowa-tennessee-taxslayer-citrus-bowl-kirk-ferentz/",
+   "source": "The Athletic",
+   "summary": "Iowa’s willingness to course-correct rather than simply move on after two bowl trouncings helped the Hawkeyes build toward their CFP debut.",
+   "published": "2026-12-17T11:00:03+00:00"
   },
   {
    "sport": "Soccer",
-   "title": "Can Palmer salvage his season with Chelsea?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
+   "title": "How to follow the Premier League on the BBC this weekend",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty?",
-   "published": "2026-12-17T07:13:29+00:00"
+   "summary": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC.",
+   "published": "2026-12-17T10:57:33+00:00"
   },
   {
    "sport": "Soccer",
-   "title": "Who am I? Plus today's other quizzes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c9vg2251rgpjo?at_medium=RSS&at_campaign=rss",
+   "title": "Hake hopes Hearts and Aberdeen interviews aid Pafos",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq62pp835rr9o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "published": "2026-12-17T06:28:04+00:00"
+   "summary": "Rene Hake reveals he was interviewed for the recent vacancies with Heart of Midlothian and Aberdeen - and hopes inside knowledge will help his Pafos side defeat the Edinburgh…",
+   "published": "2026-12-17T10:51:38+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "From millions to billions: Explaining the NBA's wild run-up in franchise valuations",
+   "link": "https://www.nytimes.com/athletic/7768446/2026/12/17/nba-expansion-teams-las-vegas-seattle-valuations-cost/",
+   "source": "The Athletic",
+   "summary": "One major inflection point in today's ownership landscape? Suspended Clippers owner Steve Ballmer.",
+   "published": "2026-12-17T10:47:10+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL Week 15 ATS picks: It's elimination weekend, and a lot of bad coaches can finally exhale",
+   "link": "https://www.nytimes.com/athletic/7866635/2026/12/17/nfl-week-15-predictions-betting-picks/",
+   "source": "The Athletic",
+   "summary": "How is it possible that with so many lousy performances this season no one has gotten fired?",
+   "published": "2026-12-17T10:30:22+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Joe Burrow is having fun again. Now comes the hard part",
+   "link": "https://www.nytimes.com/athletic/7866557/2026/12/17/joe-burrow-bengals-nfl-playoffs-lsu/",
+   "source": "The Athletic",
+   "summary": "The Bengals' enigmatic QB doesn't fit neatly into a stereotype. That works when trying to will a franchise to somewhere it's never been.",
+   "published": "2026-12-17T10:30:19+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Is this the 49ers' biggest chance yet? How this team compares to Kyle Shanahan's best",
+   "link": "https://www.nytimes.com/athletic/7868510/2026/12/17/49ers-kyle-shanahan-brock-purdy-history/",
+   "source": "The Athletic",
+   "summary": "Shanahan's 10th season was supposed to be solid, not spectacular, but this group seems to be defying the laws of time.",
+   "published": "2026-12-17T10:30:10+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "2027 NFL head coach candidates: Sean McDermott, Brian Flores, Grant Udinski among top names",
+   "link": "https://www.nytimes.com/athletic/7868223/2026/12/17/nfl-head-coach-candidates-2027/",
+   "source": "The Athletic",
+   "summary": "No NFL coaches have been fired yet, but that doesn't mean there won't be changes. Here's who to keep an eye on during the 2027 hiring cycle.",
+   "published": "2026-12-17T10:28:02+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "The Curt Cignetti Conspiracy Index: What's fact and fiction?",
+   "link": "https://www.nytimes.com/athletic/7869432/2026/12/17/curt-cignetti-versus-cfp/",
+   "source": "The Athletic",
+   "summary": "We took a closer look at the facts, separating the Indiana coach's criticisms into four arguments.",
+   "published": "2026-12-17T10:15:08+00:00"
   },
   {
    "sport": "Soccer",
-   "title": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
-   "link": "https://www.bbc.co.uk/sport/articles/cm93rvwpg4r4o?at_medium=RSS&at_campaign=rss",
+   "title": "Earps saves five penalties in London City shootout win",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "Fleetwood have never reached the Carabao Cup quarter-finals before.",
-   "published": "2026-12-17T06:24:11+00:00"
+   "summary": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup.",
+   "published": "2026-12-17T10:06:15+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "College Football Playoff coach confidential: Is Georgia unbeatable? Biggest sleeper?",
+   "link": "https://www.nytimes.com/athletic/7867959/2026/12/17/college-football-playoff-coach-predictions-national-title/",
+   "source": "The Athletic",
+   "summary": "Coaches dish on who can win the national championship, Playoff sleepers, players to watch, upset predictions and more.",
+   "published": "2026-12-17T10:05:26+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Man City put three past Austria Vienna but miss out on top four",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Manchester City beat Austria Vienna 3-0 in their final fixture of the league phase, but results elsewhere mean they fail to reach the Champions League quarter-finals…",
+   "published": "2026-12-17T10:02:11+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Will Sheikh Mansour be forced to sell Man City?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "One name was conspicuous by its absence in the so-called 'circle of trust' for Manchester City's financial wrong-doing - that of owner Sheikh Mansour. Could the IFR still force a…",
+   "published": "2026-12-17T09:55:54+00:00"
   },
   {
    "sport": "NBA",
@@ -96,166 +256,6 @@
    "source": "CBS Sports",
    "summary": "The Minnesota Timberwolves host the Los Angeles Lakers on Wednesday, and we're going over the top prices on the prediction markets at Polymarket",
    "published": "2026-12-17T01:30:21+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "What I’m hearing on Nikola Jokić’s frustration, Aaron Gordon and potential Nuggets trades",
-   "link": "https://www.nytimes.com/athletic/7869046/2026/12/16/denver-nuggets-aaron-gordon-nikola-jokic-trade-intel/",
-   "source": "The Athletic",
-   "summary": "The Nuggets, mired in a mediocre start to the season, have been active in trade talks.",
-   "published": "2026-12-17T01:07:21+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Bulls' Caleb Wilson uncertain of return date from hand injury but 'feels great'",
-   "link": "https://www.nytimes.com/athletic/7869215/2026/12/16/bulls-caleb-wilson-injury-update-return-timeline-uncertain/",
-   "source": "The Athletic",
-   "summary": "Asked how it feels to shoot and handle, Wilson said his hand “feels great. I feel like I’m in a great place.”",
-   "published": "2026-12-17T00:53:22+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL Week 15 injuries: Lions licking wounds; Bucky Irving excused from practice by Bucs",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/",
-   "source": "CBS Sports",
-   "summary": "Trevor Lawrence enters concussion protocol on a short week, Mike Evans and Deebo Samuel are questionable for Thursday night, and updates on every practice report",
-   "published": "2026-12-17T00:37:41+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Why Arsenal & Man City enter play-offs without fear",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
-   "published": "2026-12-17T00:20:59+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Indiana vs. BYU prediction, pick, odds, spread: Defending champs carry a grievance into CFP opener",
-   "link": "https://www.cbssports.com/college-football/news/indiana-byu-prediction-picks-cfp-first-round-2026/",
-   "source": "CBS Sports",
-   "summary": "The 2026-27 College Football Playoff kicks off Friday night with an intriguing first-round matchup",
-   "published": "2026-12-17T00:04:30+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "CFP to forfeit Texas Tech, send Miami to quarterfinals if ineligible QB Thomas Castellanos plays",
-   "link": "https://www.cbssports.com/college-football/news/cfp-forfeit-texas-tech-miami-ineligible-thomas-castellanos/",
-   "source": "CBS Sports",
-   "summary": "After a meeting today, the College Football Playoff is siding with the NCAA on Castellanos' eligibility case",
-   "published": "2026-12-16T23:03:12+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "College football player MicahJo Barnett died of 'natural' causes, autopsy report says",
-   "link": "https://www.nytimes.com/athletic/7868838/2026/12/16/micahjo-bennett-death-cause-autopsy-natural/",
-   "source": "The Athletic",
-   "summary": "Police said heat and dehydration were not factors in the death of Barnett, who died after scoring a touchdown in the first quarter.",
-   "published": "2026-12-16T23:00:58+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Falcons' Corey Levin says NFL acknowledged 3 incorrect false-start calls against him",
-   "link": "https://www.nytimes.com/athletic/7868941/2026/12/16/falcons-corey-levin-false-start-penalties-browns-nfl/",
-   "source": "The Athletic",
-   "summary": "\"I think they just said they were blatantly wrong,\" Levin said of the three penalties called during Sunday's loss to the Browns.",
-   "published": "2026-12-16T22:58:22+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Lions fan site concocts devious scheme to get rival QB Caleb Williams in Pro Bowl — at great cost to the Bears",
-   "link": "https://www.cbssports.com/nfl/news/caleb-williams-contract-bears-pro-bowl-lions-fan-site/",
-   "source": "CBS Sports",
-   "summary": "Detroit fans are putting their hatred of Chicago aside, hoping a Pro Bowl selection for Caleb Williams could create a costly problem for the Bears",
-   "published": "2026-12-16T22:50:04+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Why Lions fans are being encouraged to vote Bears QB Caleb Williams into the Pro Bowl",
-   "link": "https://www.nytimes.com/athletic/7868854/2026/12/16/caleb-williams-pro-bowl-voting-lions-fans-bears-fifth-year-option/",
-   "source": "The Athletic",
-   "summary": "A Pro Bowl selection could increase the projected cost of Williams’ fifth-year option by more than $14 million. Lions fans are helping.",
-   "published": "2026-12-16T22:47:52+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Celtics vs. Wizards odds, NBA picks, prediction, start time: Use Polymarket promo code CBSSPORTS for $25 bonus",
-   "link": "https://www.cbssports.com/prediction/news/celtics-vs-wizards-odds-nba-picks-prediction-start-time-use-polymarket-promo-code-cbssports-for-25-bonus/",
-   "source": "CBS Sports",
-   "summary": "Make picks, predictions at Polymarket for Wizards vs. Celtics on Wednesday, Dec. 16",
-   "published": "2026-12-16T22:46:15+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for South Alabama-Fresno State, Pistons-Suns, NBA picks",
-   "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-south-alabama-fresno-state-pistons-suns-nba-picks/",
-   "source": "CBS Sports",
-   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Wednesday's top games",
-   "published": "2026-12-16T22:41:18+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for South Alabama-Fresno State, Pistons-Suns, NBA picks",
-   "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-south-alabama-fresno-state-pistons-suns-nba-picks/",
-   "source": "CBS Sports",
-   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Wednesday's top games",
-   "published": "2026-12-16T22:41:18+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Use FanDuel promo code to get $200 bonus bets for Fresno State-South Alabama, Heat-Grizzlies NBA on Wednesday",
-   "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-fresno-state-south-alabama-heat-grizzlies-nba-on-wednesday/",
-   "source": "CBS Sports",
-   "summary": "Sign up to wager on Wednesday's top games with the latest FanDuel promo code to get your bonus bets",
-   "published": "2026-12-16T22:06:20+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Cardinals executive Ryan Gold, suspended for gambling violations, facing felony charge",
-   "link": "https://www.nytimes.com/athletic/7868580/2026/12/16/cardinals-executive-ryan-gold-suspended-gambling-violations-felony/",
-   "source": "The Athletic",
-   "summary": "Gold, the Cardinals’ director of college scouting, was suspended by the NFL in July for violating the league’s gambling policy.",
-   "published": "2026-12-16T21:35:33+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Cardinals exec Ryan Gold expected to be charged with felony related to gambling, per report",
-   "link": "https://www.cbssports.com/nfl/news/suspended-cardinals-executive-ryan-gold-charged-with-felony-gambling/",
-   "source": "CBS Sports",
-   "summary": "Arizona's director of college scouting is scheduled to plead guilty on Jan. 19 following an NFL investigation into leaked draft picks and prohibited bets",
-   "published": "2026-12-16T21:04:11+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Agent's Take: NFL players making good use of a contract year with rising performances",
-   "link": "https://www.cbssports.com/nfl/news/agents-take-nfl-players-contract-years-parker-washington-geno-smith/",
-   "source": "CBS Sports",
-   "summary": "These six players have given themselves a chance at earning good money this offseason",
-   "published": "2026-12-16T20:59:40+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Tennessee vs. Iowa: Which offense has the edge ahead of an expected CFP defensive slugfest",
-   "link": "https://www.cbssports.com/college-football/news/tennessee-iowa-which-offense-has-edge-cfp-defensive-slugfest/",
-   "source": "CBS Sports",
-   "summary": "The Vols and Hawkeyes bring elite defenses into Saturday's first-round clash, but someone has to score eventually",
-   "published": "2026-12-16T20:42:28+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Giants bench struggling kicker Dominic Zvada; Ben Sauls taking over",
-   "link": "https://www.nytimes.com/athletic/7868548/2026/12/16/new-york-giants-bench-dominic-zvada-ben-sauls/",
-   "source": "The Athletic",
-   "summary": "Zvada has missed eight field goal attempts this season, tied for most in the league.",
-   "published": "2026-12-16T20:34:42+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Today's top games to watch, best bets, odds: Mavericks vs. Nets, San Juan Bowl and more",
-   "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-mavericks-vs-nets-san-juan-bowl-and-more/",
-   "source": "CBS Sports",
-   "summary": "Find best bets and props for the biggest games in sports on Wednesday from the SportsLine Projection Model and top CBS Sports experts",
-   "published": "2026-12-16T20:30:20+00:00"
   }
  ],
  "videos": [
@@ -318,6 +318,13 @@
   {
    "sport": "Soccer",
    "channel": "Premier League",
+   "id": "KlEpkgfZQnE",
+   "title": "How Iraola's Tactics Have TRANSFORMED Wirtz",
+   "published": "2026-12-17T12:05:54+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
    "id": "qV4MjoyELoA",
    "title": "Ben White Celebrates In Style 🕺",
    "published": "2026-12-16T16:01:11+00:00"
@@ -337,11 +344,11 @@
    "published": "2026-12-16T11:01:16+00:00"
   },
   {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "vqIV75vENHA",
-   "title": "Liverpool Win The Title In Style! | Liverpool v Tottenham Hotspur 2024/25",
-   "published": "2026-12-16T11:00:17+00:00"
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "hNQwaucSwI0",
+   "title": "Can Boise State SHOCK Texas in the College Football Playoff? | The Kickoff",
+   "published": "2026-12-17T12:00:29+00:00"
   },
   {
    "sport": "College Football",
@@ -363,13 +370,6 @@
    "id": "80fJQ-s4Fes",
    "title": "Hour 3: Callers",
    "published": "2026-12-16T23:15:29+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "wKqlqXAsLEY",
-   "title": "🚨Indiana is on the Road to Greatness, BYU Plans to Stop Them! 👀 Indiana vs BYU Preview",
-   "published": "2026-12-16T23:00:28+00:00"
   }
  ]
 }
