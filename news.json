@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-17T06:45:41.650382+00:00",
+ "updated": "2026-12-17T09:40:13.745652+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "The evolution of Arsenal - what is the next step for Arteta?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
+   "published": "2026-12-17T08:43:19+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Le Tissier dreaming of World Cup with England",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.",
+   "published": "2026-12-17T08:14:46+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "The Spurs player who returned four months after brain surgery",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham.",
+   "published": "2026-12-17T07:59:07+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Tahirovic 'rejected Old Firm' to join Genk - gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr8688q9yxleo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Genk's Benjamin Tahirovic says he turned down Celtic and Rangers this summer, while the Ibrox club are linked with Lech Poznan's Terry Yegbe.",
+   "published": "2026-12-17T07:32:19+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Can Palmer salvage his season with Chelsea?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty?",
+   "published": "2026-12-17T07:13:29+00:00"
+  },
   {
    "sport": "Soccer",
    "title": "Who am I? Plus today's other quizzes",
@@ -98,30 +138,6 @@
    "published": "2026-12-17T00:04:30+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
-   "published": "2026-12-16T23:56:54+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Women's Champions League Power Rankings: Bayern stun reigning champs Barcelona; Chelsea sneak to No. 4",
-   "link": "https://www.cbssports.com/soccer/news/womens-champions-league-power-rankings-bayern-stun-reigning-champs-barcelona-chelsea-sneak-to-no-4/",
-   "source": "CBS Sports",
-   "summary": "Here's how the Women's Champions League teams rank after Matchday 6 as we look ahead to the knockout phase",
-   "published": "2026-12-16T23:32:49+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
-   "published": "2026-12-16T23:24:15+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "CFP to forfeit Texas Tech, send Miami to quarterfinals if ineligible QB Thomas Castellanos plays",
    "link": "https://www.cbssports.com/college-football/news/cfp-forfeit-texas-tech-miami-ineligible-thomas-castellanos/",
@@ -168,14 +184,6 @@
    "source": "CBS Sports",
    "summary": "Make picks, predictions at Polymarket for Wizards vs. Celtics on Wednesday, Dec. 16",
    "published": "2026-12-16T22:46:15+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Klara Buhl leads Bayern to surprise 4-2 win over Barcelona to close league phase of Women's Champions League",
-   "link": "https://www.cbssports.com/soccer/news/klara-buhl-leads-bayern-to-surprise-4-2-win-over-barcelona-to-close-league-phase-of-womens-champions-league/",
-   "source": "CBS Sports",
-   "summary": "Buhl completed a brace by the 18th minute to kickstart a commanding win over the reigning champions and send Bayern to the quarterfinals of the competition",
-   "published": "2026-12-16T22:44:23+00:00"
   },
   {
    "sport": "NBA",
@@ -248,17 +256,37 @@
    "source": "CBS Sports",
    "summary": "Find best bets and props for the biggest games in sports on Wednesday from the SportsLine Projection Model and top CBS Sports experts",
    "published": "2026-12-16T20:30:20+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Vrancken demands 'top level' as Hearts enter defining four days",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cq772p22dlkgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Wouter Vrancken urges Hearts to deliver their best performance of the season in their must-win Conference League decider against Pafos as they enter a potentially season-defining…",
-   "published": "2026-12-16T19:54:15+00:00"
   }
  ],
  "videos": [
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "QQvwENuZU0E",
+   "title": "NBA's Nightly Recap | December 16, 2026",
+   "published": "2026-12-17T06:51:44+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "rg_AfaVU2zc",
+   "title": "Count the Wemby blocks 👽",
+   "published": "2026-12-17T06:44:37+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "EtjTBvisDIA",
+   "title": "Austin Reaves TOOK OVER with 35 PTS vs Timberwolves | December 16, 2026",
+   "published": "2026-12-17T06:36:52+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "hnPCnT93foI",
+   "title": "Luka Dončić GOES OFF with 42 PTS vs Timberwolves | December 16, 2026",
+   "published": "2026-12-17T06:33:33+00:00"
+  },
   {
    "sport": "NFL",
    "channel": "NFL",
@@ -286,6 +314,62 @@
    "id": "LthOiS8NaGc",
    "title": "so quick ⭐️",
    "published": "2026-12-17T01:00:03+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "qV4MjoyELoA",
+   "title": "Ben White Celebrates In Style 🕺",
+   "published": "2026-12-16T16:01:11+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "piOXsnYBEok",
+   "title": "Saliba or van Dijk? 👀",
+   "published": "2026-12-16T14:01:14+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "4oWzpgviNis",
+   "title": "Bruno Guimaraes Protecting The Ball At All Costs 🤭",
+   "published": "2026-12-16T11:01:16+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "vqIV75vENHA",
+   "title": "Liverpool Win The Title In Style! | Liverpool v Tottenham Hotspur 2024/25",
+   "published": "2026-12-16T11:00:17+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "9UNmHVno904",
+   "title": "Can Miami SURVIVE Texas Tech in the College Football Playoff? | The Kickoff",
+   "published": "2026-12-17T01:00:02+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "_M20UinGyhY",
+   "title": "The Rise of Thomas Castellanos | College GameDay Podcast",
+   "published": "2026-12-16T23:30:37+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "80fJQ-s4Fes",
+   "title": "Hour 3: Callers",
+   "published": "2026-12-16T23:15:29+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "wKqlqXAsLEY",
+   "title": "🚨Indiana is on the Road to Greatness, BYU Plans to Stop Them! 👀 Indiana vs BYU Preview",
+   "published": "2026-12-16T23:00:28+00:00"
   }
  ]
 }
