@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-19T09:30:05.179216+00:00",
+ "updated": "2026-12-19T12:34:18.921374+00:00",
  "items": [
+  {
+   "sport": "College Football",
+   "title": "How many times does Tennessee's marching band play 'Rocky Top'? Just talk to the trombones",
+   "link": "https://www.nytimes.com/athletic/7629154/2026/12/19/tennessee-marching-band-rocky-top-song/",
+   "source": "The Athletic",
+   "summary": "Vols fans (and opponents) hear the song before, during and after games. And a trombone player is quietly keeping count all the while.",
+   "published": "2026-12-19T12:00:42+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Miami-Texas Tech score predictions: Can Thomas Castellanos pull off a CFP upset?",
+   "link": "https://www.nytimes.com/athletic/7873507/2026/12/19/miami-texas-tech-result-score/",
+   "source": "The Athletic",
+   "summary": "Beyond the storyline of Thomas Castellanos' eligibility, Miami-Texas Tech is a good football story between two teams that spend big.",
+   "published": "2026-12-19T12:00:12+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Door 'even more closed' on Endrick exit - Mourinho",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
+   "published": "2026-12-19T11:42:40+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Muller and Gauld help Vancouver win first MLS Cup",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
+   "published": "2026-12-19T10:38:08+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Bloodied and bruised, BYU's Bear Bachmeier bulldozes Indiana in CFP breakout",
+   "link": "https://www.nytimes.com/athletic/7874510/2026/12/19/byu-quarterback-bear-bachmeier-indiana/",
+   "source": "The Athletic",
+   "summary": "No matter what gets in his way, BYU's sophomore QB with a fullback's mentality keeps pushing forward. On Friday, Indiana couldn't stop him.",
+   "published": "2026-12-19T10:29:40+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Rangers 'deeply concerned' over Rommens penalty denial",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Rangers say they are \"deeply concerned\" with the process that led to no penalty being awarded for a challenge on Tuur Rommens in Sunday's Premier Sports Cup final victory over…",
+   "published": "2026-12-19T10:29:06+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "How to watch 2026 FCS playoffs semifinals: TV, start times and streaming info",
+   "link": "https://www.nytimes.com/athletic/7871329/2026/12/19/fcs-playoffs-semifinals-odds-how-to-watch-2026/",
+   "source": "The Athletic",
+   "summary": "A century-old rivalry, the defending national champs and record-breaking players highlight this weekend's FCS semifinals.",
+   "published": "2026-12-19T10:10:12+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Curt Cignetti complained about lack of respect, but Indiana never fully delivered",
+   "link": "https://www.nytimes.com/athletic/7874472/2026/12/19/curt-cignetti-indiana-byu-season-ends/",
+   "source": "The Athletic",
+   "summary": "For all the conspiracy theories about the selection committee, it turns out No. 9 may have been a tad too high for Indiana.",
+   "published": "2026-12-19T10:00:49+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "The Browns, Bears and other teams we underestimated",
+   "link": "https://www.nytimes.com/athletic/7872972/2026/12/19/browns-bears-underestimated-teams-playoff-percentage/",
+   "source": "The Athletic",
+   "summary": "The NFL season always has unexpected twists. Here are the dark horse teams our Playoff Simulator had to reconsider.",
+   "published": "2026-12-19T10:00:37+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Football Daily",
+   "link": "https://www.bbc.co.uk/sounds/play/p0ptztml?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Does the Bournemouth squad believe that they can win the Europa League?",
+   "published": "2026-12-19T10:00:00+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Do Celtic face goalkeeping conundrum for critical spell?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation.",
+   "published": "2026-12-19T09:40:07+00:00"
+  },
   {
    "sport": "Soccer",
    "title": "'Rangers' Danilo faces doubt over Botafogo future' - gossip",
@@ -26,14 +114,6 @@
    "published": "2026-12-19T07:39:44+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
-   "published": "2026-12-19T07:34:41+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "College Football Playoff picks: Predictions against the spread, odds, betting lines for first round games",
    "link": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-predictions-spread-odds-betting-lines-first-round-2026/",
@@ -48,14 +128,6 @@
    "source": "BBC Sport",
    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
    "published": "2026-12-19T06:30:52+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "The people in football with a mission to save lives",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
-   "published": "2026-12-19T06:18:18+00:00"
   },
   {
    "sport": "NFL",
@@ -106,22 +178,6 @@
    "published": "2026-12-19T05:35:52+00:00"
   },
   {
-   "sport": "College Football",
-   "title": "2026 College Football Playoff bracket: Full schedule, scores for 12-team field with dates, times, locations",
-   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/",
-   "source": "CBS Sports",
-   "summary": "How the 11 games of the 12-team College Football Playoff are set up as the postseason begins",
-   "published": "2026-12-19T05:35:49+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Georgia vs. BYU: Peach Bowl preview, odds as Cougars advance to face Bulldogs in College Football Playoff",
-   "link": "https://www.cbssports.com/college-football/news/georgia-byu-peach-bowl-preview-odds-college-football-playoff/",
-   "source": "CBS Sports",
-   "summary": "The Bulldogs will begin their College Football Playoff journey against BYU in the Peach Bowl",
-   "published": "2026-12-19T05:33:40+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Historic Michael Jordan basketball card sells for record $5.55 million",
    "link": "https://www.nytimes.com/athletic/7874197/2026/12/19/michael-jordan-basketball-card-record-sale/",
@@ -130,36 +186,12 @@
    "published": "2026-12-19T05:33:26+00:00"
   },
   {
-   "sport": "College Football",
-   "title": "College Football Playoff schedule: 12-team bracket, scores, games, kickoff times, locations for 2026-27 CFP",
-   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-scores-2026-27/",
-   "source": "CBS Sports",
-   "summary": "Breaking down the schedule for the 12-team College Football Playoff bracket",
-   "published": "2026-12-19T05:32:13+00:00"
-  },
-  {
    "sport": "NFL",
    "title": "NFL Week 15 injury report: Lions' Jahmyr Gibbs back in action, Rams' Myles Garrett questionable",
    "link": "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/",
    "source": "CBS Sports",
    "summary": "The Jacksonville Jaguars will be without quarterback Trevor Lawrence (concussion)",
    "published": "2026-12-19T05:29:27+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-   "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-   "source": "CBS Sports",
-   "summary": "The full schedule for the 2026-27 college football bowl season",
-   "published": "2026-12-19T05:29:08+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Texas-Boise State score predictions: Can Arch Manning and the Longhorns deliver?",
-   "link": "https://www.nytimes.com/athletic/7873005/2026/12/19/texas-boise-state-result-score/",
-   "source": "The Athletic",
-   "summary": "The Broncos are by far the biggest underdog in the first round of the College Football Playoff. What needs to happen to make this close?",
-   "published": "2026-12-19T05:01:28+00:00"
   },
   {
    "sport": "NBA",
@@ -176,38 +208,6 @@
    "source": "CBS Sports",
    "summary": "CBSSports.com and SportsLine break down every single NFL game in Week 15 table",
    "published": "2026-12-19T00:39:50+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Bears vs. Bills prediction, odds, pick: Caleb Williams looks to outduel Josh Allen in Saturday night showdown",
-   "link": "https://www.cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen/",
-   "source": "CBS Sports",
-   "summary": "Both 11-2 powerhouses face off in a potential Super Bowl preview featuring two offenses averaging an identical 30 points per game with their starting QBs",
-   "published": "2026-12-19T00:37:43+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "MLS Cup predictions, how to watch: New England Revolution, Vancouver Whitecaps set to battle for first title",
-   "link": "https://www.cbssports.com/soccer/news/mls-cup-predictions-how-to-watch-new-england-revolution-vancouver-whitecaps/",
-   "source": "CBS Sports",
-   "summary": "Both clubs will be seeking their first MLS Cup wins on Friday",
-   "published": "2026-12-18T22:35:48+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.",
-   "published": "2026-12-18T21:46:09+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
-   "published": "2026-12-18T21:17:26+00:00"
   },
   {
    "sport": "NBA",
@@ -320,13 +320,20 @@
    "channel": "Premier League",
    "id": "tTHvqP0wGmw",
    "title": "FPL Deadline Countdown | Last-Minute Advice | GW16",
-   "published": "2026-12-18T10:56:28+00:00"
+   "published": "2026-12-19T10:05:27+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "SiLB3eXHoY4",
+   "title": "Matheus Cunha DANCES at the Emirates! 🏄‍♂️",
+   "published": "2026-12-19T10:00:21+00:00"
   },
   {
    "sport": "Soccer",
    "channel": "Premier League",
    "id": "oBUa_eZ-iXQ",
-   "title": "How Did David De Gea SAVE This? 🧤🚫",
+   "title": "Just David De Gea Doing His Job… 🧤🚫",
    "published": "2026-12-18T17:00:26+00:00"
   },
   {
@@ -335,13 +342,6 @@
    "id": "9iGgAqYsC44",
    "title": "Rock, Paper, Scissors, SHOOT? 😂",
    "published": "2026-12-18T14:00:26+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "jo5GGqjGCL0",
-   "title": "Arsenal Fans Had NO IDEA What Was Coming... | Arsenal v Man Utd 2023/24",
-   "published": "2026-12-18T13:00:25+00:00"
   },
   {
    "sport": "College Football",
