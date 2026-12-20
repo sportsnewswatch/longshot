@@ -1,69 +1,157 @@
 {
- "updated": "2026-12-20T00:34:16.040335+00:00",
+ "updated": "2026-12-20T03:32:27.124189+00:00",
  "items": [
   {
    "sport": "College Football",
+   "title": "Arch Manning's future at Texas remains murky, and the NFL isn't his only option",
+   "link": "https://www.cbssports.com/college-football/news/arch-manning-texas-football-future-nfl-draft-transfer-portal/",
+   "source": "CBS Sports",
+   "summary": "Manning's camp held preliminary conversations earlier this season with other programs about a potential transfer for 2027, adding intrigue to his looming decision",
+   "published": "2026-12-20T03:00:37+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Kirk Ferentz's legacy-altering win demands fresh respect for Iowa's mastered identity",
+   "link": "https://www.nytimes.com/athletic/7875684/2026/12/19/kirk-ferentz-iowa-football-tennessee-cfp/",
+   "source": "The Athletic",
+   "summary": "Ferentz has 224 victories at Iowa, but externally his career accomplishments get listed with an asterisk. A CFP victory should change that.",
+   "published": "2026-12-20T02:47:11+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Gary Trent Jr. investigation: Bucks stripped of two first-round picks, fined $15M for circumventing salary cap",
+   "link": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-salary-cap-circumvention/",
+   "source": "CBS Sports",
+   "summary": "General manager Jon Horst has also been suspended until next summer and Trent's agency was fined $750,000",
+   "published": "2026-12-20T02:34:37+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "NBA strips Bucks of 2 picks, voids part of Gary Trent Jr. deal for salary cap circumvention",
+   "link": "https://www.nytimes.com/athletic/7768227/2026/12/19/gary-trent-jr-bucks-punish-salary-cap/",
+   "source": "The Athletic",
+   "summary": "General manager Jon Horst is suspended for the rest of the season, while the Bucks lose first-round picks in 2031 and 2032.",
+   "published": "2026-12-20T01:54:24+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Bears vs. Bills prediction, odds, pick: Caleb Williams, Josh Allen duel in Saturday night showdown",
+   "link": "https://www.cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen/",
+   "source": "CBS Sports",
+   "summary": "Both 11-2 powerhouses face off in a potential Super Bowl preview featuring two offenses averaging an identical 30 points per game with their starting QBs",
+   "published": "2026-12-20T01:32:12+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Boise State's loss to Texas pushes Group of Six to 0-5 in CFP: Will it get any easier in 24-team era?",
+   "link": "https://www.cbssports.com/college-football/news/boise-states-texas-group-six-cfp-24-team-era/",
+   "source": "CBS Sports",
+   "summary": "Boise State's loss to Texas was another example of a non-Power Four team struggling to compete in college football's new era",
+   "published": "2026-12-20T01:22:10+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Dolphins elevate QB Malik Willis against his former team: How his performance could impact draft",
+   "link": "https://www.cbssports.com/nfl/news/dolphins-elevate-qb-malik-willis-against-hformer-team-performance-impact-draft/",
+   "source": "CBS Sports",
+   "summary": "Willis sat out the last five games due to a groin injury",
+   "published": "2026-12-20T01:16:31+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Seahawks escape Eagles to bolster playoff position, as injury spoils Joe Milton III’s big day",
+   "link": "https://www.nytimes.com/athletic/7875693/2026/12/19/seahawks-eagles-nfl-2026-score-result-takeaways/",
+   "source": "The Athletic",
+   "summary": "Sam Darnold threw two second-half TD passes as the Seahawks rallied to beat the Eagles 25-17 and end Philadelphia’s playoff hopes.",
+   "published": "2026-12-20T00:59:58+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Knicks coaches and staff receive championship rings after weekslong wait: Source",
+   "link": "https://www.nytimes.com/athletic/7875685/2026/12/19/knicks-coaches-staff-receive-rings-nba-championship-2026/",
+   "source": "The Athletic",
+   "summary": "New York assistant coaches and staffers received their championship rings at a company holiday party Saturday.",
+   "published": "2026-12-20T00:52:44+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Saquon Barkley injury: Eagles running exits Seahawks game with stinger",
+   "link": "https://www.cbssports.com/nfl/news/another-saquon-barkley-injury-eagles-running-exits-seahawks-game-stinger/",
+   "source": "CBS Sports",
+   "summary": "Barkley has dealt with stingers throughout the 2026 season.",
+   "published": "2026-12-20T00:50:08+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+   "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+   "source": "CBS Sports",
+   "summary": "The full schedule for the 2026-27 college football bowl season",
+   "published": "2026-12-20T00:48:22+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bears-Bills, Miami-Texas Tech, NFL betting",
+   "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-bills-bears-miami-texas-tech-nfl-betting/",
+   "source": "CBS Sports",
+   "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NFL betting on Saturday",
+   "published": "2026-12-20T00:44:08+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Use DraftKings promo code to get $150 bonus bets for Bills vs. Bears, NFL on Saturday",
+   "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-bills-bears-nfl-saturday/",
+   "source": "CBS Sports",
+   "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football and NFL betting on Saturday",
+   "published": "2026-12-20T00:42:04+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Iowa delivers the SEC a trash talk reality check: In 2026, the Playoff is all that matters",
+   "link": "https://www.nytimes.com/athletic/7875714/2026/12/19/sec-big-ten-postseason-record-iowa-tennessee/",
+   "source": "The Athletic",
+   "summary": "Georgia is a significant favorite to win it all, but it might soon stand alone representing the league that dominated the regular season.",
+   "published": "2026-12-20T00:41:59+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Kalshi promo code CBSSPORTS55: Claim $55 bonus for Miami-Texas Tech, Bills-Bears, NFL on Saturday",
+   "link": "https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-claim-55-bonus-for-miami-texas-tech-bills-bears-nfl-saturday/",
+   "source": "CBS Sports",
+   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades during Saturday's college football and NFL games",
+   "published": "2026-12-20T00:39:45+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Kalshi promo code CBSSPORTS55: Claim $55 bonus for Miami-Texas Tech, Bills-Bears, NFL on Saturday",
+   "link": "https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-claim-55-bonus-for-miami-texas-tech-bills-bears-nfl-saturday/",
+   "source": "CBS Sports",
+   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades during Saturday's college football and NFL games",
+   "published": "2026-12-20T00:39:45+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Texas vs. Wake Forest: Rose Bowl preview, odds as Longhorns advance to College Football Playoff quarterfinals",
+   "link": "https://www.cbssports.com/college-football/news/texas-wake-forest-rose-bowl-2027-preview-odds-college-football-playoff/",
+   "source": "CBS Sports",
+   "summary": "Interim coach Justin Kramer will lead Wake Forest in the Granddaddy of Them All after Jake Dickert's exit to Michigan",
+   "published": "2026-12-20T00:39:19+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "College Football Playoff schedule: 12-team bracket, scores, games, kickoff times, locations for 2026-27 CFP",
+   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-scores-2026-27/",
+   "source": "CBS Sports",
+   "summary": "Breaking down the schedule for the 12-team College Football Playoff bracket",
+   "published": "2026-12-20T00:37:12+00:00"
+  },
+  {
+   "sport": "NFL",
    "title": "Use FanDuel promo code to get $150 bonus bets for Texas Tech-Miami, College Football Playoff, Bills-Bears",
    "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-texas-tech-miami-college-football-playoff-bills-bears/",
    "source": "CBS Sports",
    "summary": "Sign up to wager on a huge Saturday sports slate with the latest FanDuel promo code to get your bonus bets",
    "published": "2026-12-20T00:19:04+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction",
-   "link": "https://www.cbssports.com/college-football/news/miami-texas-tech-where-to-watch-cfp-2026/",
-   "source": "CBS Sports",
-   "summary": "After a distracting week of court battles, the Hurricanes and Red Raiders will get a chance to settle their College Football Playoff first-round game on the field",
-   "published": "2026-12-20T00:16:35+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Miami vs. Texas Tech prediction, pick, spread, odds: Controversy clouds first-round CFP clash",
-   "link": "https://www.cbssports.com/college-football/news/miami-texas-tech-prediction-picks-cfp-first-round-2026/",
-   "source": "CBS Sports",
-   "summary": "The Hurricanes and Red Raiders close out the first round Saturday night, with quarterback issues in Lubbock taking center stage",
-   "published": "2026-12-20T00:16:00+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bears-Bills, Miami-Texas Tech, NFL betting",
-   "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-bills-bears-miami-texas-tech-nfl-betting/",
-   "source": "CBS Sports",
-   "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NFL betting on Saturday",
-   "published": "2026-12-20T00:15:52+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bears-Bills, Miami-Texas Tech, NFL betting",
-   "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-bills-bears-miami-texas-tech-nfl-betting/",
-   "source": "CBS Sports",
-   "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NFL betting on Saturday",
-   "published": "2026-12-20T00:15:52+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Use DraftKings promo code to get $150 bonus bets for Bills-Bears, Miami-Texas Tech, NFL on Saturday",
-   "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-bills-bears-miami-texas-tech-nfl/",
-   "source": "CBS Sports",
-   "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football and NFL betting on Saturday",
-   "published": "2026-12-20T00:12:58+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Use DraftKings promo code to get $150 bonus bets for Bills-Bears, Miami-Texas Tech, NFL on Saturday",
-   "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-bills-bears-miami-texas-tech-nfl/",
-   "source": "CBS Sports",
-   "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football and NFL betting on Saturday",
-   "published": "2026-12-20T00:12:58+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Bears vs. Bills odds, NFL picks, prediction, start time: Use Polymarket promo code CBSSPORTS for $25 bonus",
-   "link": "https://www.cbssports.com/prediction/news/bears-bills-odds-prediction-nfl-picks-start-time-use-polymarket-promo-code-cbssports-25-bonus/",
-   "source": "CBS Sports",
-   "summary": "Get a $25 bonus with the Polymarket promo code CBSSPORTS for Bills vs. Bears on Saturday night",
-   "published": "2026-12-20T00:08:59+00:00"
   },
   {
    "sport": "Soccer",
@@ -72,14 +160,6 @@
    "source": "BBC Sport",
    "summary": "Match of the Day pundits Dion Dublin and Joe Hart look at what led to the Manchester City goalkeeper Gianluigi Donnarumma gifting Hull City a goal in his side's 2-1 win in the…",
    "published": "2026-12-20T00:01:47+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Saquon Barkley injury: Eagles running exits Seahawks game with stinger",
-   "link": "https://www.cbssports.com/nfl/news/another-saquon-barkley-injury-eagles-running-exits-seahawks-game-stinger/",
-   "source": "CBS Sports",
-   "summary": "Barkley has dealt with stingers throughout the 2026 season.",
-   "published": "2026-12-20T00:01:45+00:00"
   },
   {
    "sport": "Soccer",
@@ -104,38 +184,6 @@
    "source": "BBC Sport",
    "summary": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive.",
    "published": "2026-12-19T23:57:30+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Kalshi promo code CBSSPORTS55: Claim $55 bonus for Miami-Texas Tech, Bills-Bears, NFL on Saturday",
-   "link": "https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-claim-55-bonus-miami-texas-tech-bills-bears-nfl-saturday/",
-   "source": "CBS Sports",
-   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades during Saturday's college football and NFL games",
-   "published": "2026-12-19T23:52:56+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Kalshi promo code CBSSPORTS55: Claim $55 bonus for Miami-Texas Tech, Bills-Bears, NFL on Saturday",
-   "link": "https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-claim-55-bonus-miami-texas-tech-bills-bears-nfl-saturday/",
-   "source": "CBS Sports",
-   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades during Saturday's college football and NFL games",
-   "published": "2026-12-19T23:52:56+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Braylon Staley's brutal drop ends Tennessee's CFP dreams, but teammates refuse to let him shoulder blame",
-   "link": "https://www.cbssports.com/college-football/news/braylon-staley-tennessee-dropped-touchdown-college-football-playoff-loss-iowa/",
-   "source": "CBS Sports",
-   "summary": "A dropped touchdown in the final minutes left Staley devastated, but the Volunteers rallied around their star receiver after a game full of missed opportunities",
-   "published": "2026-12-19T23:29:08+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Braylon Staley's drop will haunt Tennessee forever, but his nightmare has plenty of company",
-   "link": "https://www.nytimes.com/athletic/7875539/2026/12/19/braylon-staley-drop-tennessee-iowa-cfp/",
-   "source": "The Athletic",
-   "summary": "It’s unfair to isolate Staley’s one big mistake on a day full of Vol miscues. But there's a lot that's unfair at this level of football.",
-   "published": "2026-12-19T23:18:33+00:00"
   },
   {
    "sport": "Soccer",
@@ -186,36 +234,12 @@
    "published": "2026-12-19T20:27:08+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
-   "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-betting-lines-today-for-week-15-2026/",
-   "source": "CBS Sports",
-   "summary": "SportsLine's advanced model has simulated every game on the Week 15 NFL schedule 10,000 times and locked in its NFL best bets today",
-   "published": "2026-12-19T20:10:15+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Dolphins elevate QB Malik Willis against his former team: How his performance could impact draft",
-   "link": "https://www.cbssports.com/nfl/news/dolphins-elevate-qb-malik-willis-against-hformer-team-performance-impact-draft/",
-   "source": "CBS Sports",
-   "summary": "Willis sat out the last five games due to a groin injury",
-   "published": "2026-12-19T19:49:23+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Five-time WNBA MVP A'ja Wilson announces pregnancy, engagement to Miami Heat star Bam Adebayo",
    "link": "https://www.cbssports.com/wnba/news/aja-wilson-pregnancy-engagement-bam-adebayo/",
    "source": "CBS Sports",
    "summary": "Wilson, 30, is coming off her third consecutive MVP season",
    "published": "2026-12-19T19:10:09+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Agent's Take: The economic fallout of a potential Bucky Irving retirement",
-   "link": "https://www.cbssports.com/nfl/news/agents-take-economic-fallout-potential-bucky-irving-retirement/",
-   "source": "CBS Sports",
-   "summary": "The fallout and potential retirement from the Bucky Irving situation could have financial implications for the Buccaneers going forward.",
-   "published": "2026-12-19T19:05:25+00:00"
   },
   {
    "sport": "NBA",
@@ -232,88 +256,64 @@
    "source": "The Athletic",
    "summary": "As the NBA wraps up its expansion process in Las Vegas, eyes are turning to Seattle, where negotiations are ongoing.",
    "published": "2026-12-19T16:20:16+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Historic Michael Jordan basketball card sells for record $5.55 million",
-   "link": "https://www.nytimes.com/athletic/7874197/2026/12/19/michael-jordan-basketball-card-record-sale/",
-   "source": "The Athletic",
-   "summary": "Estimated to be worth \"several thousand dollars\" after it was pulled by a 9-year-old boy in 1998, the card sold for far more Friday.",
-   "published": "2026-12-19T05:33:26+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Pacers put in major bind with Tyrese Haliburton expected to miss 'extended' time with another hamstring injury",
-   "link": "https://www.cbssports.com/nba/news/tyrese-haliburton-injury-update-timeline-hamstring-pacers/",
-   "source": "CBS Sports",
-   "summary": "Indiana hoped to return to contention in the East with Haliburton back on the court, but things have not gone according to plan",
-   "published": "2026-12-18T21:13:00+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Today's top games to watch, best bets, odds: No. 9 Indiana at No. 8 BYU in CFP, Warriors at Raptors and more",
-   "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-no-9-indiana-at-no-8-byu-in-cfp-warriors-at-raptors-and-more/",
-   "source": "CBS Sports",
-   "summary": "Find best bets and props for the biggest games in sports on Friday from the SportsLine Projection Model and top CBS Sports experts",
-   "published": "2026-12-18T20:30:11+00:00"
   }
  ],
  "videos": [
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "3H6BiZjve88",
-   "title": "Everyone wanted in on LeBron’s chalk toss on Christmas in 2008 😂🎊",
-   "published": "2026-12-19T19:16:48+00:00"
+   "id": "YYtrpR4NirY",
+   "title": "How did Rui get this reverse layup to go down? 😱",
+   "published": "2026-12-20T02:29:36+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "16a5LruQ8aI",
-   "title": "Lakers/Warriors on Christmas in 2024 was 🍿",
-   "published": "2026-12-19T19:09:55+00:00"
+   "id": "locYZ1lQwiE",
+   "title": "Ja Morant WENT OFF with 31 PTS vs Hornets | December 19, 2026",
+   "published": "2026-12-20T02:25:12+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "WQ_G1tei6U8",
-   "title": "A superstar clash on Christmas Day loading... Nikola Jokić and Stephen Curry will battle",
-   "published": "2026-12-19T18:54:58+00:00"
+   "id": "MA2sCf1lPzA",
+   "title": "TRAIL BLAZERS at HORNETS | FULL GAME HIGHLIGHTS | December 19, 2026",
+   "published": "2026-12-20T02:21:25+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "EgiVBhfVJbY",
-   "title": "“JA?! JA!!!” 🥹 (Via _ni.yahhh/TT)",
-   "published": "2026-12-19T17:22:29+00:00"
+   "id": "WLkykaZSXBc",
+   "title": "Cooper Flagg doing it on both ends of the floor 😤",
+   "published": "2026-12-20T02:02:51+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "i4dypY7BicU",
-   "title": "vroom vroom ‼️",
-   "published": "2026-12-20T00:14:21+00:00"
+   "id": "B58Bro7_j9Q",
+   "title": "SEASON ON THE LINE...CAN THE EAGLES SLAY THE GIANT? | Seahawks vs Eagles Week 15 Crazy Ending",
+   "published": "2026-12-20T02:39:58+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "PNU-wnQXNIY",
-   "title": "And that's a Touchdown for Seattle! JSN is just too smooth with it 😮‍💨",
-   "published": "2026-12-20T00:05:45+00:00"
+   "id": "Top5aptAzHQ",
+   "title": "celly was tough 🔥",
+   "published": "2026-12-20T02:11:26+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "oxT4yHFoBfQ",
-   "title": "DEVONTA SMITH 73-YARD TD WOW 😳",
-   "published": "2026-12-19T23:57:22+00:00"
+   "id": "2yH5OWZxsMc",
+   "title": "Buffalo Bills are on the board 🦬",
+   "published": "2026-12-20T02:07:55+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "BwLn2HHF8dQ",
-   "title": "Milton launches it and Smith hauls it in for another 6!! 🏈",
-   "published": "2026-12-19T23:51:26+00:00"
+   "id": "jmeryaFyFHY",
+   "title": "Josh Allen connects with DJ Moore for an amazing catch and TD!!",
+   "published": "2026-12-20T02:04:30+00:00"
   },
   {
    "sport": "Soccer",
@@ -346,30 +346,30 @@
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "IBThTwRNUQI",
-   "title": "FCS Semifinals: South Dakota vs. South Dakota State | Full Game Highlights | ESPN College Football",
-   "published": "2026-12-20T00:15:37+00:00"
+   "id": "5BCDekjoogQ",
+   "title": "Darian Mensah scrambles and reaches for the pylon to extend Miami’s lead | ESPN College Football",
+   "published": "2026-12-20T02:23:01+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "uYaQT6E47uk",
-   "title": "Texas Tech-Miami is going to be a movie 🍿",
-   "published": "2026-12-19T23:37:28+00:00"
+   "id": "LKfmYM1AvDk",
+   "title": "Steve Sarkisian assesses Texas’ performance after advancing to Rose Bowl | ESPN College Football",
+   "published": "2026-12-20T00:27:52+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "evcPHqq3O18",
-   "title": "Josh Heupel stood behind WR Braylon Staley ❤️",
-   "published": "2026-12-19T23:28:12+00:00"
+   "id": "VnzV4nHVhYM",
+   "title": "CFP First Round 🏈 Boise State Broncos vs. Texas Longhorns | Full Game Highlights | ESPN CFB",
+   "published": "2026-12-20T00:24:54+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "CpOBYLgPnDM",
-   "title": "Iowa players discuss Tennessee’s Braylon Staley dropping a potential GW touchdown.",
-   "published": "2026-12-19T23:27:41+00:00"
+   "id": "_0rdMixf4MQ",
+   "title": "Texas Tech taking in the atmosphere 😤",
+   "published": "2026-12-20T00:21:22+00:00"
   }
  ]
 }
