@@ -1,21 +1,133 @@
 {
- "updated": "2026-12-20T09:28:52.555162+00:00",
+ "updated": "2026-12-20T12:36:09.276716+00:00",
  "items": [
   {
-   "sport": "NFL",
-   "title": "Browns-Giants score predictions: Will Shedeur Sanders keep his hot streak going?",
-   "link": "https://www.nytimes.com/athletic/7870735/2026/12/20/browns-giants-score-result-takeaways/",
+   "sport": "College Football",
+   "title": "Miami might have too many flaws to win it all. Don’t tell Mario Cristobal and the Canes",
+   "link": "https://www.nytimes.com/athletic/7876642/2026/12/20/miami-texas-tech-cristobal-cfp/",
    "source": "The Athletic",
-   "summary": "Both the Browns and Giants will aim to further cement their postseason hopes when they meet Sunday in East Rutherford.",
-   "published": "2026-12-20T08:00:15+00:00"
+   "summary": "Miami found a way to outlast Texas Tech 35-33 in double-OT in a thrilling first-round CFP game. The Hurricanes move on to face Utah.",
+   "published": "2026-12-20T12:20:30+00:00"
   },
   {
    "sport": "NFL",
-   "title": "Lions-Vikings score predictions: Why Detroit’s explosive offense could be in trouble",
-   "link": "https://www.nytimes.com/athletic/7870831/2026/12/20/lions-vikings-result-takeaways/",
+   "title": "Browns vs. Giants odds, picks, prediction, spread: Betting preview, best bets for Sunday NFL Week 15 game",
+   "link": "https://www.cbssports.com/betting/news/browns-vs-giants-odds-picks-prediction-spread-betting-preview-best-bets-for-sunday-nfl-week-15-game/",
+   "source": "CBS Sports",
+   "summary": "Here's everything bettors need to know for Browns vs. Giants in NFL Week 15",
+   "published": "2026-12-20T12:10:11+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Can Caleb Williams, Bears offense carry an injury-plagued defense down the stretch?",
+   "link": "https://www.nytimes.com/athletic/7876247/2026/12/20/bears-bills-caleb-williams-injuries-defense/",
    "source": "The Athletic",
-   "summary": "The Lions and Vikings square off with playoff berths — and a chance at the NFC North title — on the line. Here's what we think will happen.",
-   "published": "2026-12-20T08:00:12+00:00"
+   "summary": "The depleted defense struggled against Josh Allen, and now it's hurting even more going into a short week before Friday's game vs. Packers.",
+   "published": "2026-12-20T12:00:33+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Bengals vs. Panthers odds, picks, prediction, spread: NFL Week 15 betting preview, best bets for Sunday",
+   "link": "https://www.cbssports.com/betting/news/bengals-vs-panthers-odds-picks-prediction-spread-nfl-week-15-betting-preview-best-bets-for-sunday/",
+   "source": "CBS Sports",
+   "summary": "Here's everything bettors need to know for Bengals vs. Panthers in NFL Week 15",
+   "published": "2026-12-20T11:55:11+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "'Banged up' Arch Manning good enough vs. Boise State. Can he deliver more Playoff wins?",
+   "link": "https://www.nytimes.com/athletic/7876019/2026/12/20/arch-manning-texas-playoff-rose-bowl/",
+   "source": "The Athletic",
+   "summary": "As difficult as it is to reconcile, 29 starts into his career, it’s still unclear what Manning will offer on a given Saturday.",
+   "published": "2026-12-20T11:45:49+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Is it safe to believe in Arch Manning and Texas? Do so at your own risk",
+   "link": "https://www.nytimes.com/athletic/7875934/2026/12/20/texas-football-arch-manning-cfp-rose-bowl/",
+   "source": "The Athletic",
+   "summary": "Which defense will show up in the Rose Bowl? Because it’s hard to envision Texas winning without a great performance from that unit.",
+   "published": "2026-12-20T11:30:44+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Cleverley leaves Plymouth to take over at Rosenborg",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw8dvd0yj970o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Tom Cleverley leaves his role as head coach at League One side Plymouth Argyle to take over Norwegian club Rosenborg.",
+   "published": "2026-12-20T11:02:58+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Jets vs. Cardinals odds, picks, prediction, spread: NFL Week 15 betting preview, best bets for Sunday",
+   "link": "https://www.cbssports.com/betting/news/jets-vs-cardinals-odds-picks-prediction-spread-nfl-week-15-betting-preview-best-bets-for-sunday/",
+   "source": "CBS Sports",
+   "summary": "Here's everything bettors need to know for Jets vs. Cardinals in NFL Week 15",
+   "published": "2026-12-20T11:00:22+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "The NBA risks losing best part of sports, and a lot more, if it doubles down on AI",
+   "link": "https://www.nytimes.com/athletic/7873828/2026/12/20/nba-adam-silver-ai-television-gambling/",
+   "source": "The Athletic",
+   "summary": "The NBA has gone too far with gambling and big-money franchise sales. Now it might be making the same mistake with its investment in AI.",
+   "published": "2026-12-20T10:44:02+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Adam Silver dropped the hammer on the Bucks and Clippers. Is this the new NBA?",
+   "link": "https://www.nytimes.com/athletic/7876213/2026/12/20/adam-silver-nba-gary-trent-bucks-analysis/",
+   "source": "The Athletic",
+   "summary": "Will Silver and his rule-of-law methods continue from here, with the league’s investigators looking closely at other deals?",
+   "published": "2026-12-20T10:31:22+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "The last first round of the 12-team CFP delivered, from Miami’s escape to Kirk Ferentz’s tears",
+   "link": "https://www.nytimes.com/athletic/7875858/2026/12/20/college-football-playoff-first-round-miami-kirk-ferentz/",
+   "source": "The Athletic",
+   "summary": "And in perhaps the most improbably comeback of the season, Senate passed the amended Protect College Sports Act early Sunday morning.",
+   "published": "2026-12-20T10:30:42+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL Sunday Playbook: Division crowns, playoff berths and more on the line in Week 15",
+   "link": "https://www.nytimes.com/athletic/7870731/2026/12/20/nfl-week-15-what-to-watch/",
+   "source": "The Athletic",
+   "summary": "There are only four weeks left in the regular season, and there’s still a lot to be decided.",
+   "published": "2026-12-20T10:07:09+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Where does the Gary Trent Jr. punishment leave the Bucks?",
+   "link": "https://www.nytimes.com/athletic/7875989/2026/12/20/milwaukee-bucks-gary-trent-future/",
+   "source": "The Athletic",
+   "summary": "The Bucks will have over $35 million in dead salary cap money each of the next three seasons after this one.",
+   "published": "2026-12-20T10:01:42+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Dolphins vs. Packers odds, Week 15 NFL predictions: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
+   "link": "https://www.cbssports.com/prediction/news/dolphins-vs-packers-odds-week-15-nfl-predictions-use-best-kalshi-promo-code-cbssports55-for-55-bonus/",
+   "source": "CBS Sports",
+   "summary": "The Dolphins and Packers play in Week 15, and we'll look at the prediction markets available for the game on Kalshi",
+   "published": "2026-12-20T10:00:18+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Ravens vs. Steelers odds, Week 15 NFL predictions: Use Polymarket promo code CBSSPORTS for $25 bonus",
+   "link": "https://www.cbssports.com/prediction/news/ravens-vs-steelers-odds-week-15-nfl-predictions-use-polymarket-promo-code-cbssports-for-25-bonus/",
+   "source": "CBS Sports",
+   "summary": "Use the latest Polymarket promo code to make predictions for Ravens vs. Steelers in NFL Week 15",
+   "published": "2026-12-20T10:00:17+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "2026 NFL playoff forecast for every team: Latest odds and updates",
+   "link": "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/team-forecast-projections/",
+   "source": "The Athletic",
+   "summary": "",
+   "published": "2026-12-20T09:58:55+00:00"
   },
   {
    "sport": "College Football",
@@ -82,62 +194,6 @@
    "published": "2026-12-20T06:20:43+00:00"
   },
   {
-   "sport": "College Football",
-   "title": "What's next for Texas Tech after heartbreaking loss? QB pursuit, defensive upgrades headline offseason needs",
-   "link": "https://www.cbssports.com/college-football/news/texas-tech-heartbreaking-qb-pursuit-defensive-upgrades-offseason-needs/",
-   "source": "CBS Sports",
-   "summary": "The Red Raiders head into the offseason facing plenty of questions as they try to take the next step as a Playoff contender",
-   "published": "2026-12-20T06:18:08+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-   "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-   "source": "CBS Sports",
-   "summary": "The full schedule for the 2026-27 college football bowl season",
-   "published": "2026-12-20T06:01:53+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "College Football Playoff quarterfinal odds: Georgia, Notre Dame open as double-digit favorites",
-   "link": "https://www.nytimes.com/athletic/7875584/2026/12/20/cfp-quarterfinal-odds-georgia-notre-dame-texas/",
-   "source": "The Athletic",
-   "summary": "Georgia is the biggest favorite of the four CFP quarterfinals. Notre Dame is also a double-digit favorite against Iowa.",
-   "published": "2026-12-20T06:00:37+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Prisco's Week 15 NFL picks: Vikings tackle Lions in NFC North showdown, Rams edge Cowboys",
-   "link": "https://www.cbssports.com/nfl/news/priscos-week-15-nfl-picks-bills-bears-vikings-lions/",
-   "source": "CBS Sports",
-   "summary": "Pete Prisco reveals all of his Week 15 picks, including the Broncos to roll over the Raiders",
-   "published": "2026-12-20T06:00:17+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Utah vs Miami: Fiesta Bowl preview, odds as Hurricanes survive Texas Tech in double overtime to face Utes",
-   "link": "https://www.cbssports.com/college-football/news/utah-miami-fiesta-bowl-preview-odds-college-football-playoff/",
-   "source": "CBS Sports",
-   "summary": "Darian Mensah and Miami outlasted Texas Tech 35-33 to set up a quarterback duel with Devon Dampier and No. 2 Utah",
-   "published": "2026-12-20T05:51:58+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL Week 15 expert picks, best bets, odds: Will Vikings get revenge vs. Lions? Take Browns over Giants?",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-expert-picks-odds-best-bets-teasers-survivor-picks/",
-   "source": "CBS Sports",
-   "summary": "CBS Sports and SportsLine experts break down every single NFL game in Week 15 table",
-   "published": "2026-12-20T05:00:47+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Bills rally behind DJ Moore to beat Bears and clinch AFC East. Who can stop them now?",
-   "link": "https://www.nytimes.com/athletic/7870633/2026/12/19/bears-bills-takeaways-result-score/",
-   "source": "The Athletic",
-   "summary": "Josh Allen threw four touchdown passes, including two to DJ Moore against his former team, as Buffalo overcame an early 14-0 deficit.",
-   "published": "2026-12-20T04:30:10+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Gary Trent Jr. investigation: Bucks stripped of two first-round picks, fined $15M for circumventing salary cap",
    "link": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-salary-cap-circumvention/",
@@ -152,30 +208,6 @@
    "source": "The Athletic",
    "summary": "General manager Jon Horst is suspended for the rest of the season, while the Bucks lose first-round picks in 2031 and 2032.",
    "published": "2026-12-20T01:54:24+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Bears vs. Bills prediction, odds, pick: Caleb Williams, Josh Allen duel in Saturday night showdown",
-   "link": "https://www.cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen/",
-   "source": "CBS Sports",
-   "summary": "Both 11-2 powerhouses face off in a potential Super Bowl preview featuring two offenses averaging an identical 30 points per game with their starting QBs",
-   "published": "2026-12-20T01:32:12+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Dolphins elevate QB Malik Willis against his former team: How his performance could impact draft",
-   "link": "https://www.cbssports.com/nfl/news/dolphins-elevate-qb-malik-willis-against-hformer-team-performance-impact-draft/",
-   "source": "CBS Sports",
-   "summary": "Willis sat out the last five games due to a groin injury",
-   "published": "2026-12-20T01:16:31+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Seahawks escape Eagles to bolster playoff position, as injury spoils Joe Milton III’s big day",
-   "link": "https://www.nytimes.com/athletic/7875693/2026/12/19/seahawks-eagles-nfl-2026-score-result-takeaways/",
-   "source": "The Athletic",
-   "summary": "Sam Darnold threw two second-half TD passes as the Seahawks rallied to beat the Eagles 25-17 and end Philadelphia’s playoff hopes.",
-   "published": "2026-12-20T00:59:58+00:00"
   },
   {
    "sport": "NBA",
@@ -210,14 +242,6 @@
    "published": "2026-12-20T00:01:33+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Spurs crying out for a goalscorer - and a penalty",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive.",
-   "published": "2026-12-19T23:57:30+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Knicks trade rumors: Everyone (except Brunson, Towns) reportedly 'up for grabs' amid sluggish title defense",
    "link": "https://www.cbssports.com/nba/news/knicks-trade-rumors-mikal-bridges-josh-hart-og-anunoby-championship-defense/",
@@ -232,30 +256,6 @@
    "source": "CBS Sports",
    "summary": "Mitchell tore the ACL and MCL in his left knee during the Thunder's loss to the Hornets Friday night",
    "published": "2026-12-19T20:27:08+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Five-time WNBA MVP A'ja Wilson announces pregnancy, engagement to Miami Heat star Bam Adebayo",
-   "link": "https://www.cbssports.com/wnba/news/aja-wilson-pregnancy-engagement-bam-adebayo/",
-   "source": "CBS Sports",
-   "summary": "Wilson, 30, is coming off her third consecutive MVP season",
-   "published": "2026-12-19T19:10:09+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "A'ja Wilson announces pregnancy, engagement with Bam Adebayo, couple tells Vogue",
-   "link": "https://www.nytimes.com/athletic/7875001/2026/12/19/aja-wilson-bam-adebayo-pregnancy-engagement/",
-   "source": "The Athletic",
-   "summary": "“We’re built for this. I’m not the first woman to carry and have a great career,\" Wilson said. \"I’m not going to be the last.”",
-   "published": "2026-12-19T16:30:09+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "NBA, potential Seattle expansion ownership group still apart on price for franchise",
-   "link": "https://www.nytimes.com/athletic/7874899/2026/12/19/nba-seattle-expansion-team-owners-fee-price/",
-   "source": "The Athletic",
-   "summary": "As the NBA wraps up its expansion process in Las Vegas, eyes are turning to Seattle, where negotiations are ongoing.",
-   "published": "2026-12-19T16:20:16+00:00"
   }
  ],
  "videos": [
