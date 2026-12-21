@@ -1,9 +1,73 @@
 {
- "updated": "2026-12-21T03:48:03.405758+00:00",
+ "updated": "2026-12-21T07:06:08.653212+00:00",
  "items": [
   {
+   "sport": "Soccer",
+   "title": "'I felt I was representing all girls' - life as a female Premier League official",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave.",
+   "published": "2026-12-21T06:49:31+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Submit a question for Stewart Mandel's College Football Mailbag",
+   "link": "https://www.nytimes.com/athletic/7879973/2026/12/20/submit-a-question-for-stewart-mandels-college-football-mailbag-373/",
+   "source": "The Athletic",
+   "summary": "I’m very curious to see which topic garners more questions this week: CFP or PCSA?\nLeave ’em here. Please include your city.",
+   "published": "2026-12-21T04:51:25+00:00"
+  },
+  {
    "sport": "NFL",
-   "title": "Lions WR Amon-Ra St. Brown ruled out vs. Vikings with ribs injury",
+   "title": "NFL Week 15 grades for every team: Bengals fail badly against Panthers, Steelers struggle in ugly tie with",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers/",
+   "source": "CBS Sports",
+   "summary": "The Panthers clinched the NFC South with a stunning blowout of the Bengals, while the Jaguars and Bills also secured division titles in Week 15",
+   "published": "2026-12-21T04:38:24+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL playoff picture Week 15: Lions roar back into NFC North race with win over Vikings",
+   "link": "https://www.nytimes.com/athletic/7878901/2026/12/20/nfl-playoff-picture-week-15-lions-vikings/",
+   "source": "The Athletic",
+   "summary": "While the NFC North is still far from settled, four teams have already clinched division titles. That's four down and four to go.",
+   "published": "2026-12-21T04:37:36+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Gary Trent Jr. declines comment about Bucks' salary-cap punishment: 'I'm moving forward'",
+   "link": "https://www.nytimes.com/athletic/7879899/2026/12/20/gary-trent-jr-decline-comment-bucks-salary-cap-punishment/",
+   "source": "The Athletic",
+   "summary": "Trent, who's being paid $15.2 million this season, will be an unrestricted free agent this summer and can't re-sign with Milwaukee.",
+   "published": "2026-12-21T04:32:30+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Lions harass Kirk Cousins to beat Vikings, grab share of NFC North lead with Bears",
+   "link": "https://www.nytimes.com/athletic/7870831/2026/12/20/lions-vikings-result-takeaways/",
+   "source": "The Athletic",
+   "summary": "Detroit denied Minnesota's opportunity to clinch a playoff spot and kept its hopes of a division title alive.",
+   "published": "2026-12-21T04:18:12+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Mike Tomlin decries Steelers' 'lack of organization' and urgency in OT tie with Ravens",
+   "link": "https://www.nytimes.com/athletic/7879820/2026/12/20/mike-tomlin-decries-steelers-lack-of-organization-tie-ravens/",
+   "source": "The Athletic",
+   "summary": "The final sequence of Pittsburgh's overtime tie with Baltimore led to plenty of second-guessing — including from the Steelers' former coach.",
+   "published": "2026-12-21T03:52:36+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Amon-Ra St. Brown injury: Lions star wide receiver ruled out with rib injury vs. Vikings",
+   "link": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
+   "source": "CBS Sports",
+   "summary": "St. Brown did not come out of the locker room with the team after halftime",
+   "published": "2026-12-21T03:47:44+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Lions don't expect Amon-Ra St. Brown's ribs injury to be a 'long-term thing'",
    "link": "https://www.nytimes.com/athletic/7879834/2026/12/20/amon-ra-st-brown-ribs-injury-lions-vikings/",
    "source": "The Athletic",
    "summary": "St. Brown adds to the growing list of Lions All-Pro players to miss time with an injury.",
@@ -18,52 +82,20 @@
    "published": "2026-12-21T03:40:02+00:00"
   },
   {
+   "sport": "College Football",
+   "title": "Western Michigan vs. Texas State CFB picks: Could be run-heavy Potato Bowl matinee with two stellar tailbacks",
+   "link": "https://www.cbssports.com/betting/news/western-michigan-vs-texas-state-cfb-picks-could-be-run-heavy-potato-bowl-matinee-with-two-stellar-tailbacks/",
+   "source": "CBS Sports",
+   "summary": "Perhaps expect two ground-heavy attacks when Western Michigan faces Texas State on Monday afternoon in the Famous Idaho Potato Bowl",
+   "published": "2026-12-21T03:12:55+00:00"
+  },
+  {
    "sport": "NFL",
    "title": "Lions' Jack Campbell has been out of hospital for 'several weeks,' is at home resting",
    "link": "https://www.nytimes.com/athletic/7879745/2026/12/20/lions-jack-campbell-home-hospital-recovery-update/",
    "source": "The Athletic",
    "summary": "\"Sunday Night Football\" broadcaster Mike Tirico shared the positive update about the injured Lions linebacker.",
    "published": "2026-12-21T02:51:19+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Week 15 overreactions: Aaron Rodgers was right? Bears, Bengals aren't Super Bowl caliber team?",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-overreactions-nfc-east-commanders-giants-bengals-bears/",
-   "source": "CBS Sports",
-   "summary": "The Giants got a massive win, the Commanders suffered a massive loss, and other developments from the week",
-   "published": "2026-12-21T02:10:46+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL Week 15 grades for every team: Bengals fail badly against Panthers, Steelers struggle in ugly tie with",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers/",
-   "source": "CBS Sports",
-   "summary": "The Panthers clinched the NFC South with a stunning blowout of the Bengals, while the Jaguars and Bills also secured division titles in Week 15",
-   "published": "2026-12-21T01:35:34+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Steelers' Jaylen Warren echoes Aaron Rodgers, hints at larger team issues after tie vs. Ravens",
-   "link": "https://www.cbssports.com/nfl/news/steelers-jaylen-warren-echoes-aaron-rodgers-criticize-game-planning-culture-mike-mccarthy/",
-   "source": "CBS Sports",
-   "summary": "Warren is the first Steelers offensive player since Rodgers to publicly voice his frustrations with the state of the team",
-   "published": "2026-12-21T01:28:03+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL Week 15 winners and losers: Panthers, Jaguars clinch divisions while hot-seat coaches reach new lows",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-winners-losers-panthers-jaguars-hot-seat-coaches-reach-new-lows/",
-   "source": "CBS Sports",
-   "summary": "By clinching postseason berths, the Panthers and Jaguars dealt devastating blows to a couple of coaches fighting for their jobs",
-   "published": "2026-12-21T01:01:54+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "2027 NFL Draft order after Week 15: Dolphins-Chargers game in Week 16 could decide No. 1 overall pick",
-   "link": "https://www.cbssports.com/nfl/news/2027-nfl-draft-week-15-order-dolphins-chargers-top-pick/",
-   "source": "CBS Sports",
-   "summary": "The Dolphins and Chargers are locked in a battle for the No. 1 overall selection ahead of their Week 16 showdown",
-   "published": "2026-12-21T01:01:44+00:00"
   },
   {
    "sport": "Soccer",
@@ -130,14 +162,6 @@
    "published": "2026-12-20T21:12:49+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight…",
-   "published": "2026-12-20T21:04:39+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "College Football Playoff grades: BYU earns 'A' mark, Tennessee gets 'C-' in 2026 first round report card",
    "link": "https://www.cbssports.com/college-football/news/college-football-playoff-grades-first-round-2026-each-team/",
@@ -186,22 +210,6 @@
    "published": "2026-12-20T14:45:10+00:00"
   },
   {
-   "sport": "College Football",
-   "title": "Texas Tech survives courts ahead of CFP but can’t finish off Miami",
-   "link": "https://www.nytimes.com/athletic/7876817/2026/12/20/texas-tech-thomas-castellanos-miami-loss/",
-   "source": "The Athletic",
-   "summary": "Texas Tech QB Thomas Castellanos won his eligibility battle this week, but the Red Raiders couldn't hold on to their late lead at Miami.",
-   "published": "2026-12-20T14:27:53+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Charlie Weis defends Lane Kiffin's LSU after son's departure to Alabama for OC position: 'Enough Lane bashing'",
-   "link": "https://www.cbssports.com/college-football/news/charlie-weis-defends-lane-kiffins-lsu-after-sons-departure-to-alabama-for-oc-position-enough-lane-bashing/",
-   "source": "CBS Sports",
-   "summary": "The four-time Super Bowl champion and former Notre Dame coach offers insight on Charlie Weis Jr.'s coaching decision",
-   "published": "2026-12-20T14:19:35+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "The NBA risks losing best part of sports, and a lot more, if it doubles down on AI",
    "link": "https://www.nytimes.com/athletic/7873828/2026/12/20/nba-adam-silver-ai-television-gambling/",
@@ -248,100 +256,15 @@
    "source": "The Athletic",
    "summary": "New York assistant coaches and staffers received their championship rings at a company holiday party Saturday.",
    "published": "2026-12-20T00:52:44+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Knicks trade rumors: Everyone (except Brunson, Towns) reportedly 'up for grabs' amid sluggish title defense",
-   "link": "https://www.cbssports.com/nba/news/knicks-trade-rumors-mikal-bridges-josh-hart-og-anunoby-championship-defense/",
-   "source": "CBS Sports",
-   "summary": "The Knicks have lost seven of 10 and may be willing to break up their championship core",
-   "published": "2026-12-19T21:25:17+00:00"
   }
  ],
  "videos": [
   {
-   "sport": "NBA",
-   "channel": "NBA",
-   "id": "wEdtt7L7TK0",
-   "title": "Giannis Blocked the Shot, Got the And-1, Then Stared Into Your Soul 😤",
-   "published": "2026-12-20T23:58:05+00:00"
-  },
-  {
-   "sport": "NBA",
-   "channel": "NBA",
-   "id": "O1-iBWg-8AU",
-   "title": "Final 3:22 UNREAL ENDING Rockets at Raptors | December 20, 2026",
-   "published": "2026-12-20T23:48:19+00:00"
-  },
-  {
-   "sport": "NBA",
-   "channel": "NBA",
-   "id": "Cc_jWzZAnJk",
-   "title": "SUNS at GRIZZLIES | FULL GAME HIGHLIGHTS | December 20, 2026",
-   "published": "2026-12-20T23:39:55+00:00"
-  },
-  {
-   "sport": "NBA",
-   "channel": "NBA",
-   "id": "BdfxUHGos1U",
-   "title": "ROCKETS at RAPTORS | FULL GAME HIGHLIGHTS | December 20, 2026",
-   "published": "2026-12-20T23:19:14+00:00"
-  },
-  {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "gkGh-ljz17E",
-   "title": "Denver Broncos vs Las Vegas Raiders Game Highlights | 2026 NFL Season Week 15",
-   "published": "2026-12-21T00:55:39+00:00"
-  },
-  {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "cQ_oAOKBxNg",
-   "title": "the comeback kings do it again 👑",
-   "published": "2026-12-21T00:43:43+00:00"
-  },
-  {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "T1DK0XWFrQI",
-   "title": "New York Jets vs Arizona Cardinals Game Highlights | 2026 NFL Season Week 15",
-   "published": "2026-12-21T00:35:41+00:00"
-  },
-  {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "oi9_Zb4xjt8",
-   "title": "Blake Corum's best runs from 150-yard, 1-TD game vs. Cowboys | Week 15",
-   "published": "2026-12-21T00:35:22+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "VMHaCh_znjY",
-   "title": "Gabriel And Konsa Make HUGE Identical Tackle 🧱💪",
-   "published": "2026-12-20T23:00:36+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "QxFm3IAXOl0",
-   "title": "ALL The Weekend's Goals From Matchweek 16 | 2026/27 Premier League Highlights",
-   "published": "2026-12-20T22:00:34+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "9tjbiLqcyls",
-   "title": "Tzolis' First Goal For Arsenal Was SPECIAL 🥇👏",
-   "published": "2026-12-20T22:00:02+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "GolE9A49muQ",
-   "title": "Haaland's Off-the-Ball Movement Is INSANE 👀",
-   "published": "2026-12-20T09:00:13+00:00"
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "SHXiarMlVDA",
+   "title": "Was Thomas Castellanos’ arm punt against Miami the right call?",
+   "published": "2026-12-21T01:00:31+00:00"
   },
   {
    "sport": "College Football",
@@ -363,13 +286,6 @@
    "id": "JbMsg8g6-HU",
    "title": "Greg McElroy’s Top 10 takeaways from the 1st round of the CFP | Always College Football",
    "published": "2026-12-20T21:26:12+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "CR6tBfxt0K4",
-   "title": "Was this a fumble or was Thomas Castellanos really down?",
-   "published": "2026-12-20T21:09:45+00:00"
   }
  ]
 }
