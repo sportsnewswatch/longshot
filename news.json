@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-21T07:06:08.653212+00:00",
+ "updated": "2026-12-21T09:51:01.094200+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "Pocognoli - from humble beginnings to Scotland job",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Scotland head coach Sebastien Pocognoli comes across as a man who utterly believes in what he's doing, writes Tom English.",
+   "published": "2026-12-21T09:20:06+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Podcast: Weekend debrief - Rangers run riot, Celtic sharpen up & Hibs’ late collapse",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pv9prx?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Celtic ease past Aberdeen, Rangers rip through Hearts, and what happened to Hibs?",
+   "published": "2026-12-21T08:00:00+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "O'Neill plays down McGregor injury fears - gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmlyylzw9ywjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Celtic manager plays down injury fears over captain as Dinamo Bucharest winger retains Scotland hopes.",
+   "published": "2026-12-21T07:51:59+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c5dj11e8xxxro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Test your ball knowledge with today's Who Am I?, Five in Five and Brainteaser.",
+   "published": "2026-12-21T07:18:55+00:00"
+  },
   {
    "sport": "Soccer",
    "title": "'I felt I was representing all girls' - life as a female Premier League official",
@@ -122,38 +154,6 @@
    "published": "2026-12-20T22:54:58+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Bayern confident of Ngumoha deal - Monday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Bayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more.",
-   "published": "2026-12-20T22:48:41+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Napoli owner Aurelio De Laurentiis calls TV show to confirm Massimiliano Allegri's job status",
-   "link": "https://www.cbssports.com/soccer/news/napoli-owner-aurelio-de-laurentiis-calls-tv-show-massimiliano-allegris-job-status/",
-   "source": "CBS Sports",
-   "summary": "De Laurentiis phoned in to an Italian show to announce Allegri's fate after Sunday's 2-2 draw with Atalanta",
-   "published": "2026-12-20T22:47:28+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "State of play as European football enters winter break",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "As many of Europe's top leagues pause for a winter break, BBC Sport looks at the state of play across the continent.",
-   "published": "2026-12-20T22:18:55+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
-   "published": "2026-12-20T21:30:14+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "Will the Protect College Sports Act cool off the transfer portal? And 8 more big questions",
    "link": "https://www.nytimes.com/athletic/7878536/2026/12/20/protect-college-sports-act-when-rules-effect/",
@@ -259,6 +259,90 @@
   }
  ],
  "videos": [
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "7VeIUJII5ys",
+   "title": "NBA's Nightly Recap | December 20, 2026",
+   "published": "2026-12-21T07:26:27+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "pOAPc97B0jE",
+   "title": "NBA's Top 10 Plays of the Night | December 20, 2026",
+   "published": "2026-12-21T06:37:39+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "blIAM2hLU1o",
+   "title": "PACERS at CLIPPERS | FULL GAME HIGHLIGHTS | December 20, 2026",
+   "published": "2026-12-21T05:50:15+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "Jn4GxgodRyc",
+   "title": "Steph Curry Went Off for 31 PTS & 6 Threes | December 20, 2026",
+   "published": "2026-12-21T05:02:43+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "XtJzthNsO2Y",
+   "title": "Lions vs. Vikings Week 15 SNF Recap | NFL Daily",
+   "published": "2026-12-21T06:21:40+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "R9hguVzQuHE",
+   "title": "Jahmyr Gibbs' best plays from 152-yard, 2-TD game vs. Vikings | Week 15",
+   "published": "2026-12-21T04:45:14+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "y_EQCXt68iE",
+   "title": "Detroit Lions vs Minnesota Vikings Game Highlights | 2026 NFL Season Week 15",
+   "published": "2026-12-21T04:36:18+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "_zZAquAUCBY",
+   "title": "Best Plays From Sunday! | 2026 NFL Season Week 15",
+   "published": "2026-12-21T04:32:06+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "VMHaCh_znjY",
+   "title": "Gabriel And Konsa Make HUGE Identical Tackle 🧱💪",
+   "published": "2026-12-20T23:00:36+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "QxFm3IAXOl0",
+   "title": "ALL The Weekend's Goals From Matchweek 16 | 2026/27 Premier League Highlights",
+   "published": "2026-12-20T22:00:34+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "9tjbiLqcyls",
+   "title": "Tzolis' First Goal For Arsenal Was SPECIAL 🥇👏",
+   "published": "2026-12-20T22:00:02+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "GolE9A49muQ",
+   "title": "Haaland's Off-the-Ball Movement Is INSANE 👀",
+   "published": "2026-12-20T09:00:13+00:00"
+  },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
