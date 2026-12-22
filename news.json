@@ -1,21 +1,101 @@
 {
- "updated": "2026-12-22T12:45:19.522879+00:00",
+ "updated": "2026-12-22T15:40:27.784517+00:00",
  "items": [
   {
    "sport": "Soccer",
-   "title": "England superstar Bellingham honoured by hometown",
+   "title": "Bellingham takes nan as he is honoured by hometown",
    "link": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "The Real Madrid midfielder, who was born in Stourbridge, is praised as \"an inspiration\".",
-   "published": "2026-12-22T12:18:25+00:00"
+   "summary": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
+   "published": "2026-12-22T15:38:48+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "The Bounce: LeBron has bleeped around a long time. Others have found out",
+   "link": "https://www.nytimes.com/athletic/7883391/2026/12/22/lebron-james-longevity-nba-the-bounce/",
+   "source": "The Athletic",
+   "summary": "Zach Harper catches you up on the latest NBA news in our newsletter.",
+   "published": "2026-12-22T15:35:47+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFC playoff picture: Ranking 5 wild-card contenders as Packers, Rams fight for postseason spots",
+   "link": "https://www.cbssports.com/nfl/news/nfc-playoff-picture-nfl-packers-rams-2026/",
+   "source": "CBS Sports",
+   "summary": "With three weeks remaining, the NFC wild-card race is heating up",
+   "published": "2026-12-22T15:25:41+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Use DraftKings promo code to get $150 bonus bets for Arizona State-Washington, Pistons-Thunder on Tuesday",
+   "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-arizona-state-washington-pistons-thunder-tuesday/",
+   "source": "CBS Sports",
+   "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football, NBA, NFL betting on Tuesday",
+   "published": "2026-12-22T15:14:52+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Prisco's NFL Week 16 Power Rankings: Lions could make noise in playoffs thanks to improved defense",
+   "link": "https://www.cbssports.com/nfl/news/priscos-nfl-week-16-power-rankings-lions-defense-playoffs/",
+   "source": "CBS Sports",
+   "summary": "Pete Prisco shares his Week 16 Power Rankings for the 2026 NFL season, including the Panthers moving up six spots",
+   "published": "2026-12-22T15:13:06+00:00"
   },
   {
    "sport": "Soccer",
-   "title": "Legia Warsaw fans sentenced over Villa clashes",
-   "link": "https://www.bbc.co.uk/news/articles/ckz6qq6je168o?at_medium=RSS&at_campaign=rss",
+   "title": "Blackburn post loss of £15.8m despite player sales",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr9ddygepjnlo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "The eight have been sentenced over clashes in 2023 that left four police officers injured in Birmingham.",
-   "published": "2026-12-22T12:08:15+00:00"
+   "summary": "Blackburn Rovers post a loss of £15.8m for the financial year ending March 31 despite a £9.1m profit on player sales.",
+   "published": "2026-12-22T15:06:09+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Projected 2027 NFL Draft order: Chargers, Dolphins gear up for No. 1 pick 'Super Bowl'",
+   "link": "https://www.nytimes.com/athletic/7882512/2026/12/22/nfl-draft-2027-order-week-16-dolphins-chargers/",
+   "source": "The Athletic",
+   "summary": "The winner of Sunday's game in Miami likely will hold the top spot in April's draft.",
+   "published": "2026-12-22T15:00:59+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Amon-Ra St. Brown injury update: Lions star WR gets good news after tests conducted on ribs",
+   "link": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
+   "source": "CBS Sports",
+   "summary": "St. Brown did not come out of the locker room with the team after halftime on Sunday",
+   "published": "2026-12-22T15:00:06+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Eagles’ Tanner McKee to start at QB vs. Texans on Thursday, Nick Sirianni says",
+   "link": "https://www.nytimes.com/athletic/7883434/2026/12/22/nick-sirianni-says-tanner-mckee-will-start-for-eagles-vs-texans/",
+   "source": "The Athletic",
+   "summary": "With Joe Milton out, McKee gets the starting not over Cole Payton. In five games, McKee has thrown for 704 yards, two TDs and three picks.",
+   "published": "2026-12-22T14:56:24+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Scotland forward Davidson to join Tottenham",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January.",
+   "published": "2026-12-22T14:43:21+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Eagles to start Tanner McKee vs. Texans after Joe Milton III suffers ankle injury",
+   "link": "https://www.cbssports.com/nfl/news/eagles-qb-tanner-mckee-texans-joe-milton-injury/",
+   "source": "CBS Sports",
+   "summary": "The Eagles are making another quarterback change after Joe Milton III suffered an injury that could end his season, putting Tanner McKee back under center",
+   "published": "2026-12-22T14:42:16+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Knicks trade rumors: Why would the defending champions consider moving Josh Hart, Mikal Bridges or OG Anunoby?",
+   "link": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/",
+   "source": "CBS Sports",
+   "summary": "Amid a disappointing follow-up to their title, the Knicks are reportedly considering a bigger trade deadline shakeup than you might expect",
+   "published": "2026-12-22T14:40:13+00:00"
   },
   {
    "sport": "NFL",
@@ -23,15 +103,79 @@
    "link": "https://www.cbssports.com/nfl/news/six-lessons-nfl-week-15-dan-campbells-lions-steelers/",
    "source": "CBS Sports",
    "summary": "Even without a host of stars, Dan Campbell's Lions keep finding ways to win while the Steelers are proving why avoiding losing isn't the same as building a winner",
-   "published": "2026-12-22T12:02:19+00:00"
+   "published": "2026-12-22T14:32:43+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "Patriots just keep you guessing with their wildly entertaining ways",
-   "link": "https://www.nytimes.com/athletic/7882863/2026/12/22/patriots-chiefs-stunner-tommy-devito-afc-playoff-race/",
+   "sport": "Soccer",
+   "title": "Southampton fined £80K over 'inflammatory' behaviour in Boro match",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA.",
+   "published": "2026-12-22T14:26:55+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
+   "link": "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/",
+   "source": "CBS Sports",
+   "summary": "Nike parted ways with Durant on Monday, just three years into a lifetime contract signed in 2023",
+   "published": "2026-12-22T14:04:28+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "How Patriots stunned Chiefs to regain playoff position; Michigan QB Bryce Underwood to enter transfer portal",
+   "link": "https://www.cbssports.com/nfl/news/how-patriots-stunned-chiefs-to-regain-playoff-position-michigan-qb-bryce-underwood-to-enter-transfer-portal/",
+   "source": "CBS Sports",
+   "summary": "Plus, we reseed the College Football Playoff field prior to the quarterfinals",
+   "published": "2026-12-22T13:58:15+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "How Patriots stunned Chiefs to regain playoff position; Michigan QB Bryce Underwood to enter transfer portal",
+   "link": "https://www.cbssports.com/nfl/news/how-patriots-stunned-chiefs-to-regain-playoff-position-michigan-qb-bryce-underwood-to-enter-transfer-portal/",
+   "source": "CBS Sports",
+   "summary": "Plus, we reseed the College Football Playoff field prior to the quarterfinals",
+   "published": "2026-12-22T13:58:15+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Instant grades for college football’s coaching hires: Wake Forest gets a B-, Michigan an A-",
+   "link": "https://www.nytimes.com/athletic/7835543/2026/12/22/college-football-coaching-carousel-hires-grades/",
    "source": "The Athletic",
-   "summary": "Down is up and up is down with the Pats, who were supposed to be toast without Drake Maye but remain in the playoff race with Tommy DeVito.",
-   "published": "2026-12-22T12:00:12+00:00"
+   "summary": "Each grade is based on how much the hire makes sense and whether it satisfies what a program needed going into a coaching search.",
+   "published": "2026-12-22T13:45:26+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Toledo vs. Georgia Southern Cure Bowl picks: One 7-game winning streak between league champions to end Tuesday",
+   "link": "https://www.cbssports.com/betting/news/toledo-vs-georgia-southern-cure-bowl-picks-one-7-game-winning-streak-between-league-champions-to-end-tuesday/",
+   "source": "CBS Sports",
+   "summary": "Odds, spread, prediction and opt-out news as Max Johnson and the Eagles face short-handed Rockets",
+   "published": "2026-12-22T13:36:41+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Arizona State vs. Washington Independence Bowl picks: Former Pac-12 rivals reunite Tuesday, but ASU depleted",
+   "link": "https://www.cbssports.com/betting/news/arizona-state-vs-washington-independence-bowl-picks-former-pac-12-rivals-reunite-tuesday-but-asu-depleted/",
+   "source": "CBS Sports",
+   "summary": "Odds, spread, prediction and opt-out news as Demond Williams Jr. and the Huskies face short-handed Sun Devils",
+   "published": "2026-12-22T13:31:51+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Richarlison agrees to join Trabzonspor from Tottenham",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
+   "published": "2026-12-22T13:27:14+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Legia Warsaw fans sentenced over Villa clashes",
+   "link": "https://www.bbc.co.uk/news/articles/ckz6qq6je168o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "The eight were given suspended prison terms over clashes in 2023 in Birmingham.",
+   "published": "2026-12-22T12:59:55+00:00"
   },
   {
    "sport": "NBA",
@@ -43,7 +187,7 @@
   },
   {
    "sport": "NBA",
-   "title": "Erik Spoelstra's next step for red-hot Heat? Winning 'high-class challenges'",
+   "title": "The Miami Heat have won 20 of 25 games, but a troubling trend keeps emerging",
    "link": "https://www.nytimes.com/athletic/7882648/2026/12/22/erik-spoelstra-heat-high-class-challenges-giannis-antetokounmpo/",
    "source": "The Athletic",
    "summary": "Antetokounmpo was far from the only player to make a big play down the stretch to pull out a win in a game the Heat let become too close.",
@@ -56,14 +200,6 @@
    "source": "BBC Sport",
    "summary": "Lincoln report that they made an operating loss of £1.9m in the season that they won the League One title.",
    "published": "2026-12-22T11:21:29+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "A shocking comeback, plus the bleakest situation in pro sports",
-   "link": "https://www.nytimes.com/athletic/7881460/2026/12/22/patriots-chiefs-tommy-devito-the-pulse/",
-   "source": "The Athletic",
-   "summary": "This is The Pulse, The Athletic's daily newsletter.",
-   "published": "2026-12-22T11:17:34+00:00"
   },
   {
    "sport": "NBA",
@@ -82,30 +218,6 @@
    "published": "2026-12-22T10:39:11+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "How the Detroit Lions defense has found its mojo: Week 15 NFL film review",
-   "link": "https://www.nytimes.com/athletic/7882383/2026/12/22/nfl-week-15-film-review-lions-defense/",
-   "source": "The Athletic",
-   "summary": "Also, a look at why Kirk Cousins is struggling in Minnesota and Panthers offensive coordinator Brad Idzik's meteoric rise.",
-   "published": "2026-12-22T10:38:55+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL QB stock report, Week 16: The baffling case of Bo Nix",
-   "link": "https://www.nytimes.com/athletic/7881517/2026/12/22/nfl-qb-stock-rankings-bo-nix-broncos/",
-   "source": "The Athletic",
-   "summary": "Nix struggles to deliver even average QB play until the game is on the line. But when it is, he is one of the most clutch QBs in the NFL.",
-   "published": "2026-12-22T10:33:55+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL Week 16 Power Rankings: You decide",
-   "link": "https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-16/",
-   "source": "The Athletic",
-   "summary": "",
-   "published": "2026-12-22T10:30:50+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Steph Curry embodies the difference between healthy and junk confidence",
    "link": "https://www.nytimes.com/athletic/7881033/2026/12/22/steph-curry-confidence-healthy-junk/",
@@ -114,76 +226,12 @@
    "published": "2026-12-22T10:30:38+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "The NFL playoff format means two strong NFC North teams will hit the road, and that's OK",
-   "link": "https://www.nytimes.com/athletic/7881322/2026/12/22/nfl-playoff-format-home-field-seeding/",
-   "source": "The Athletic",
-   "summary": "The NFL rewards all division winners, no matter their record, with a home game. That isn't the problem some people think it is.",
-   "published": "2026-12-22T10:30:04+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Who are the 2026-27 NBA season’s most disappointing players so far?",
-   "link": "https://www.nytimes.com/athletic/7880719/2026/12/22/nba-disappointments-knicks-bucks-punishment/",
-   "source": "The Athletic",
-   "summary": "Among the highlights (or lowlights): the defending champions in New York and a Hornets duo that has yet to dial in.",
-   "published": "2026-12-22T10:22:38+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL Week 16 power rankings: Lions, Seahawks, Panthers climb as we hand out holiday gifts",
-   "link": "https://www.nytimes.com/athletic/7881192/2026/12/22/nfl-power-rankings-week-16-lions-seahawks-panthers-holiday/",
-   "source": "The Athletic",
-   "summary": "The Lions are roaring after their big win Sunday night, the Browns are falling back and we hand out holiday gifts to every NFL team.",
-   "published": "2026-12-22T10:15:00+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Why the Knicks should consider shaking up their core sooner than recent NBA champs",
-   "link": "https://www.nytimes.com/athletic/7877117/2026/12/22/knicks-trade-rumors-mikal-bridges-og-anunoby-nba-champions/",
-   "source": "The Athletic",
-   "summary": "New York looks to be on the same path as recent NBA champions, except there is still time to buck the trend and, maybe, start a new one.",
-   "published": "2026-12-22T10:13:20+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Man Utd target Watkins has 'no interest' in Premier League return",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
-   "published": "2026-12-22T10:12:36+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "Moments after heartbreaking loss, Tennessee’s QB delivered ultimate leadership moment",
    "link": "https://www.nytimes.com/athletic/7882382/2026/12/22/tennessee-qb-leadership-george-macintyre-cfp-loss-iowa/",
    "source": "The Athletic",
    "summary": "The reaction to the drop was devastating to witness. But after the game, a leadership moment happened that you might have missed.",
    "published": "2026-12-22T10:00:48+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Which Premier League players are close to yellow-card suspensions?",
-   "link": "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "A total of 26 players are at risk of a one-match ban in the 2026-27 Premier League.",
-   "published": "2026-12-22T09:54:29+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
-   "published": "2026-12-22T09:37:14+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "What's on Scottish Premiership managers' Christmas lists?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwy884l0m8n8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Managers across the Scottish Premiership will be hoping Santa is kind this year as a bizarre season reaches the halfway stage - but what’s on their Christmas lists?",
-   "published": "2026-12-22T09:15:18+00:00"
   },
   {
    "sport": "College Football",
@@ -208,57 +256,23 @@
    "source": "CBS Sports",
    "summary": "The full schedule for the 2026-27 college football bowl season",
    "published": "2026-12-21T23:04:43+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Bryce Underwood's fall at Michigan: How No. 1 recruit went from program savior to transfer portal",
-   "link": "https://www.cbssports.com/college-football/news/bryce-underwood-michigan-timeline-no-1-recruit-transfer-portal/",
-   "source": "CBS Sports",
-   "summary": "Early promise faded amid coaching changes, a midseason benching and disastrous losses to Ohio State, bringing a turbulent chapter to an end",
-   "published": "2026-12-21T22:42:23+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Kevin Durant ‘shocked’ by Nike terminating lifetime contract over rival U18 league",
-   "link": "https://www.nytimes.com/athletic/7882049/2026/12/21/kevin-durant-nike-contract-terminated/",
-   "source": "The Athletic",
-   "summary": "Durant was just the third athlete that Nike signed to a lifetime contract after Michael Jordan and LeBron James.",
-   "published": "2026-12-21T22:32:51+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
-   "link": "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/",
-   "source": "CBS Sports",
-   "summary": "Nike parted ways with Durant on Monday, just three years into a lifetime contract signed in 2023",
-   "published": "2026-12-21T22:30:34+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Bryce Underwood, Michigan's 7-figure QB, plans to enter transfer portal",
-   "link": "https://www.nytimes.com/athletic/7831082/2026/12/21/bryce-underwood-michigan-quarterback-transfer-portal/",
-   "source": "The Athletic",
-   "summary": "Underwood was the No. 1 prospect in the Class of 2025 as a senior at Belleville High School, located about 20 miles from Ann Arbor.",
-   "published": "2026-12-21T20:15:53+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Miami WR Cooper Barkate offers funny response to viral sideline flirting clip: 'Not what it looks like!!'",
-   "link": "https://www.cbssports.com/college-football/news/cooper-barkate-miami-sideline-flirting-clip-cfp-texas-tech/",
-   "source": "CBS Sports",
-   "summary": "An interaction between Barkate and a woman on Miami's sidelines went viral, and the receiver set the record straight",
-   "published": "2026-12-21T20:14:18+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "No time to waste: College Football Playoff first-round losers face major roster questions in 2027",
-   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-first-round-losers-offseason-questions-2027/",
-   "source": "CBS Sports",
-   "summary": "From quarterback battles to retaining top playmakers, Boise State, Indiana, Tennessee and Texas Tech face critical decisions this offseason",
-   "published": "2026-12-21T18:55:27+00:00"
   }
  ],
  "videos": [
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "n-KRCu7gXVQ",
+   "title": "Rui Hachimura on playing off Jokic and Murray’s gravity",
+   "published": "2026-12-22T15:25:49+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "6sDSSj4FvWU",
+   "title": "NBA on Fire - 2026/27 - Episode 9",
+   "published": "2026-12-22T14:49:53+00:00"
+  },
   {
    "sport": "NBA",
    "channel": "NBA",
@@ -274,18 +288,11 @@
    "published": "2026-12-22T07:20:54+00:00"
   },
   {
-   "sport": "NBA",
-   "channel": "NBA",
-   "id": "UDqRsJTSwss",
-   "title": "EXTENDED: PACERS at LAKERS | FULL GAME HIGHLIGHTS | December 21, 2026",
-   "published": "2026-12-22T06:56:17+00:00"
-  },
-  {
-   "sport": "NBA",
-   "channel": "NBA",
-   "id": "VVlx5idakIg",
-   "title": "Luka made sure to get some sweat on Thiero, who is not playing tonight 😂",
-   "published": "2026-12-22T06:23:31+00:00"
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "YelMVNIj-kw",
+   "title": "So hyped for his guy ❤️",
+   "published": "2026-12-22T15:00:34+00:00"
   },
   {
    "sport": "NFL",
@@ -309,11 +316,11 @@
    "published": "2026-12-22T04:56:23+00:00"
   },
   {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "3D13FM2lLLs",
-   "title": "Top 5 Plays of Week 15!",
-   "published": "2026-12-22T04:51:30+00:00"
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "44SjJSH0oWk",
+   "title": "David Silva, Gerrard, Kane, Drogba 🤝😮‍💨",
+   "published": "2026-12-22T13:01:29+00:00"
   },
   {
    "sport": "Soccer",
@@ -337,11 +344,11 @@
    "published": "2026-12-21T17:00:10+00:00"
   },
   {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "AajgdVh6jD4",
-   "title": "90 Minutes of WILD Added Time Moments in the Premier League!",
-   "published": "2026-12-21T12:45:39+00:00"
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "BGHxfTFV0-Y",
+   "title": "Can College Football REALLY Cap Coaching Salaries? | College GameDay Podcast",
+   "published": "2026-12-22T13:00:38+00:00"
   },
   {
    "sport": "College Football",
@@ -363,13 +370,6 @@
    "id": "wbB3mC1QVvc",
    "title": "Hour 3: Archbishop Joseph Marino joins the show!",
    "published": "2026-12-22T00:02:18+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "Gkx_5F1X3MI",
-   "title": "The kicker had something to say 😳",
-   "published": "2026-12-21T23:38:20+00:00"
   }
  ]
 }
