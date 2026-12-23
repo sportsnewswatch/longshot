@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-23T06:51:06.177667+00:00",
+ "updated": "2026-12-23T09:44:02.988486+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "Celtic's Trusty attracting MLS interest - gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9lyylxr23d4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Celtic defender attracting American interest as wait for new Dundee manager goes on.",
+   "published": "2026-12-23T09:08:01+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Podcast: A manager isn't just for Christmas",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pvrvgl?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Hired, Fired and Under Pressure: management in the Scottish Premiership.",
+   "published": "2026-12-23T08:00:00+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "published": "2026-12-23T07:07:41+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+   "published": "2026-12-23T06:57:24+00:00"
+  },
   {
    "sport": "College Football",
    "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
@@ -194,14 +226,6 @@
    "published": "2026-12-22T21:18:22+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Ipswich close to appointing England assistant Barry",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
-   "published": "2026-12-22T20:19:51+00:00"
-  },
-  {
    "sport": "NFL",
    "title": "Ravens WR Rashod Bateman placed on NFL exempt list following domestic violence indictment",
    "link": "https://www.cbssports.com/nfl/news/ravens-wr-rashod-bateman-nfl-exempt-list-domestic-violence-indictment/",
@@ -210,36 +234,12 @@
    "published": "2026-12-22T19:58:47+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Man Utd consider move for England striker Toney",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
-   "published": "2026-12-22T19:46:42+00:00"
-  },
-  {
    "sport": "NFL",
    "title": "When tanking goes wrong: How the Chargers-Dolphins winner could win again at the 2027 NFL Draft",
    "link": "https://www.cbssports.com/nfl/news/when-tanking-goes-wrong-chargers-dolphins-2027-nfl-draft/",
    "source": "CBS Sports",
    "summary": "History is littered with teams that won meaningless games and landed franchise-changing players.",
    "published": "2026-12-22T19:42:51+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Kerr to rejoin Chelsea - just six months after leaving",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
-   "published": "2026-12-22T19:28:20+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Six medical professionals convicted over Diego Maradona's death",
-   "link": "https://www.cbssports.com/soccer/news/six-medical-professionals-convicted-over-diego-maradona-death-trial-verdict/",
-   "source": "CBS Sports",
-   "summary": "Maradona died in Nov. 2020 aged 60, days after undergoing surgery to remove a blood clot from his brain",
-   "published": "2026-12-22T19:23:48+00:00"
   },
   {
    "sport": "NFL",
@@ -259,6 +259,62 @@
   }
  ],
  "videos": [
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "sg4bd04NB1I",
+   "title": "NBA's Nightly Recap | December 22, 2026",
+   "published": "2026-12-23T07:57:59+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "ibcnQzGi3fQ",
+   "title": "EXTENDED: MAVERICKS at WARRIORS | FULL GAME HIGHLIGHTS | December 22, 2026",
+   "published": "2026-12-23T07:50:18+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "_Gap-owys7I",
+   "title": "NBA's Top 5 Plays of the Night | December 22, 2026",
+   "published": "2026-12-23T06:47:02+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "LtWkCuNb1U4",
+   "title": "EXTENDED: PISTONS at THUNDER | FULL GAME HIGHLIGHTS | December 22, 2026",
+   "published": "2026-12-23T06:33:49+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "vutq1g97xgE",
+   "title": "All the love for Cade Klubnik after his first career TD pass 🥹",
+   "published": "2026-12-23T03:00:13+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "bUukRoy4Hmc",
+   "title": "Tyler Linderbaum put on the burners",
+   "published": "2026-12-23T02:00:25+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "7pujF4COcW0",
+   "title": "Marquee Matchups for the Holidays! + Nick Shook Joins the Show | The NFL Report",
+   "published": "2026-12-23T01:19:23+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "8xWs1nzxU3k",
+   "title": "Cam Little had been waiting for that one",
+   "published": "2026-12-23T01:00:37+00:00"
+  },
   {
    "sport": "Soccer",
    "channel": "Premier League",
@@ -286,6 +342,34 @@
    "id": "U7rUvIZA3tE",
    "title": "This Zion Suzuki Triple Save 🤯",
    "published": "2026-12-22T00:01:31+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "CzoQYHf56Yw",
+   "title": "Arizona State Sun Devils vs. Washington Huskies | Full Game Highlights | ESPN College Football",
+   "published": "2026-12-23T05:14:16+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "VWinYwKkhcE",
+   "title": "BYU HC Kalani Sitake on facing Georgia and his friend Kirby Smart in CFP Quarterfinal | SportsCenter",
+   "published": "2026-12-23T04:04:28+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "trQ9NGNVIhg",
+   "title": "College Football Playoff first round 🔥 BEST PLAYS & MOMENTS | ESPN College Football",
+   "published": "2026-12-23T03:28:53+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "PYx4Czgfv5o",
+   "title": "Georgia Southern’s celly 🔥",
+   "published": "2026-12-23T02:05:22+00:00"
   }
  ]
 }
