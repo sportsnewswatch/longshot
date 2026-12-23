@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-23T00:43:37.804639+00:00",
+ "updated": "2026-12-23T03:42:50.665180+00:00",
  "items": [
+  {
+   "sport": "NBA",
+   "title": "Derrick Rose, Diana Taurasi, Shawn Kemp highlight 2027 Hall of Fame candidates",
+   "link": "https://www.nytimes.com/athletic/7885028/2026/12/22/derrick-rose-diana-taurasi-shawn-kemp-highlight-2027-hall-of-fame-candidates/",
+   "source": "The Athletic",
+   "summary": "Rose is the youngest player ever awarded the NBA Most Valuable Player award, which he received in 2011 at the age of 22.",
+   "published": "2026-12-23T02:48:39+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL makes flex scheduling move for Week 17: 49ers booted out of Sunday night, two Saturday games announced",
+   "link": "https://www.cbssports.com/nfl/news/nfl-flex-scheduling-week-17-two-saturday-games-announced/",
+   "source": "CBS Sports",
+   "summary": "The NFL's best team just got flexed out of Sunday night",
+   "published": "2026-12-23T02:46:52+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "UNC working to hire Ole Miss football GM Austin Thomas in same role: Source",
+   "link": "https://www.nytimes.com/athletic/7885020/2026/12/22/unc-austin-thomas-football-ole-miss-gm/",
+   "source": "The Athletic",
+   "summary": "Thomas has been in Oxford for a year as president of football operations and general manager. He became the SEC's first GM in 2016 at LSU.",
+   "published": "2026-12-23T02:45:22+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL Week 16 picks and score predictions: Jets shock Patriots, Rams pull off Christmas stunner over Seahawks",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/",
+   "source": "CBS Sports",
+   "summary": "John Breech makes his Week 16 NFL predictions, including a Christmas Day upset in Seattle, a playoff-clinching win for Chicago and a revenge victory for Buffalo",
+   "published": "2026-12-23T02:34:15+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+   "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+   "source": "CBS Sports",
+   "summary": "The full schedule for the 2026-27 college football bowl season",
+   "published": "2026-12-23T01:52:49+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "CFP first-round TV ratings rose slightly, thanks largely to Iowa-Tennessee thriller",
+   "link": "https://www.nytimes.com/athletic/7884758/2026/12/22/cfp-first-round-tv-ratings-iowa-tennessee/",
+   "source": "The Athletic",
+   "summary": "Iowa's win at Tennessee drew 14.1 million viewers, the second-most-watched game of the season, but other games offered mixed news.",
+   "published": "2026-12-23T01:03:49+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Gennaro Gattuso's comeback reaches new heights with Lazio's 2-1 Supercoppa Italiana win over Inter",
+   "link": "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter/",
+   "source": "CBS Sports",
+   "summary": "Lazio defeated Inter 2-1 to win the Supercoppa Italiana, highlighting Gattuso's return to the elite ranks of Italian soccer",
+   "published": "2026-12-23T00:42:47+00:00"
+  },
   {
    "sport": "College Football",
    "title": "NCAA says most Class of 2022 athletes eligible, one-time transfer rules apply once Trump signs PCSA",
@@ -16,6 +72,14 @@
    "source": "BBC Sport",
    "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
    "published": "2026-12-23T00:14:21+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Bucks fire GM Jon Horst just days after Gary Trent Jr. salary cap circumvention punishment",
+   "link": "https://www.cbssports.com/nba/news/bucks-fire-gm-jon-horst-gary-trent-jr-salary-cap-circumvention/",
+   "source": "CBS Sports",
+   "summary": "As part of the NBA's punishment, Horst was suspended through Aug. 31 for 'proposing, negotiating, and entering into the prohibited agreement on behalf of the Bucks'",
+   "published": "2026-12-23T00:07:59+00:00"
   },
   {
    "sport": "NBA",
@@ -35,14 +99,6 @@
   },
   {
    "sport": "NFL",
-   "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Arizona State-Washington, Thunder-Pistons",
-   "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-arizona-state-washington-thunder-pistons/",
-   "source": "CBS Sports",
-   "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA, NFL betting on Tuesday",
-   "published": "2026-12-22T23:38:13+00:00"
-  },
-  {
-   "sport": "College Football",
    "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Arizona State-Washington, Thunder-Pistons",
    "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-arizona-state-washington-thunder-pistons/",
    "source": "CBS Sports",
@@ -106,22 +162,6 @@
    "published": "2026-12-22T22:54:50+00:00"
   },
   {
-   "sport": "NBA",
-   "title": "NBA approves Las Vegas expansion team: What to know about 31st team, from expansion draft to where fees go",
-   "link": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-draft-roster-fees/",
-   "source": "CBS Sports",
-   "summary": "Las Vegas is getting a team and Seattle is still on the clock, so what does that mean for everyone else?",
-   "published": "2026-12-22T22:40:14+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Winners and losers of the NBA's expansion to Las Vegas: Seattle, LeBron James, the new team in the East, more",
-   "link": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-winners-losers/",
-   "source": "CBS Sports",
-   "summary": "The owners are getting rich(er), the players get more job opportunities and we may finally get an NBA Cup that makes sense",
-   "published": "2026-12-22T22:38:35+00:00"
-  },
-  {
    "sport": "NFL",
    "title": "Week 16 NFL odds, picks, predictions: Computer model backs Browns and Falcons",
    "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-bets-week-16-2026/",
@@ -136,14 +176,6 @@
    "source": "The Athletic",
    "summary": "Ole Miss has also reached out to the NCAA to gauge the status of Pruitt, who was fired from Tennessee for cause in January 2021.",
    "published": "2026-12-22T22:13:25+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-   "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-   "source": "CBS Sports",
-   "summary": "The full schedule for the 2026-27 college football bowl season",
-   "published": "2026-12-22T21:57:15+00:00"
   },
   {
    "sport": "Soccer",
@@ -168,14 +200,6 @@
    "source": "BBC Sport",
    "summary": "Sunderland want to re-sign Amad Diallo, Victor Osimhen is interested in joining Manchester United, Johan Manzambi is attracting clubs across Europe, plus more.",
    "published": "2026-12-22T21:18:22+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Texas A&M WR Mario Craver to enter transfer portal: Dynamic pass-catcher will be one of top players on market",
-   "link": "https://www.cbssports.com/college-football/news/texas-a-m-wr-mario-craver-transfer-portal/",
-   "source": "CBS Sports",
-   "summary": "Craver was a breakout star in 2025, but Texas A&M struggled to get him the ball in 2026",
-   "published": "2026-12-22T20:43:56+00:00"
   },
   {
    "sport": "Soccer",
@@ -232,88 +256,64 @@
    "source": "CBS Sports",
    "summary": "The Bears, Lions, Vikings, Giants and Broncos can all clinch playoff berths in Week 16, while the Bills and 49ers have a chance to secure home-field advantage throughout the…",
    "published": "2026-12-22T19:15:50+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL best bets Week 16: 2 spread plays, including on Seahawks-Rams",
-   "link": "https://www.nytimes.com/athletic/7884049/2026/12/22/nfl-best-bets-week-16-seahawks-raiders/",
-   "source": "The Athletic",
-   "summary": "Austin Mock has a pair of favorites in his best bets for NFL Week 16.",
-   "published": "2026-12-22T19:01:21+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Super Bowl odds: NFL playoff stakes in Packers-Bears, Bills-Broncos, Christmas games",
-   "link": "https://www.nytimes.com/athletic/7883971/2026/12/22/super-bowl-odds-nfl-playoffs-packers-bears-bills-broncos-christmas/",
-   "source": "The Athletic",
-   "summary": "The holiday packs a punch with all three games featuring teams jockeying for postseason positioning.",
-   "published": "2026-12-22T18:47:29+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Six members of Maradona's medical team guilty of contributing to his death",
-   "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-   "published": "2026-12-22T17:58:06+00:00"
   }
  ],
  "videos": [
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "osZYsJjTk6g",
-   "title": "The “best Christmas ever” for this young Thunder fan 🥹 (via aprildawnnn/TT)",
-   "published": "2026-12-22T21:47:02+00:00"
+   "id": "TB6Jau0jWUo",
+   "title": "Immanuel Quickley ERUPTS for 40 PTS vs Wizards | December 22, 2026",
+   "published": "2026-12-23T03:03:08+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "WriFZprVfI4",
-   "title": "This mic’d up moment from Christmas Day 2015 between JJ Redick and DeAndre Jordan 😆",
-   "published": "2026-12-22T19:03:49+00:00"
+   "id": "GSw2fMCh63I",
+   "title": "RAPTORS at WIZARDS | FULL GAME HIGHLIGHTS | December 22, 2026",
+   "published": "2026-12-23T02:59:15+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "Vw2qjantuzs",
-   "title": "Jokić & Steph: RANGE THAT KNOWS NO BOUNDS 🎯",
-   "published": "2026-12-22T19:01:27+00:00"
+   "id": "36uwpu1vnoQ",
+   "title": "SGA shows off the handle and the nice footwork",
+   "published": "2026-12-23T02:12:01+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "3sVjZm3PZK8",
-   "title": "Lakers EPIC 13-PT 4TH QTR Christmas Day Comeback UNCUT | 25th Anniversary",
-   "published": "2026-12-22T19:00:35+00:00"
+   "id": "eoXwi5gDm1w",
+   "title": "Jamal Crawford calls out Chet Holmgren’s velvet tracksuit 😂",
+   "published": "2026-12-23T01:47:15+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "38EB1mLwQZ8",
-   "title": "GAME OF THE WEEK! Detroit Lions vs. Minnesota Vikings FULL GAME | NFL 2026 Season Week 15",
-   "published": "2026-12-23T00:00:23+00:00"
+   "id": "vutq1g97xgE",
+   "title": "All the love for Cade Klubnik after his first career TD pass 🥹",
+   "published": "2026-12-23T03:00:13+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "ij35e75Selg",
-   "title": "Nikola the football fan 🤝",
-   "published": "2026-12-23T00:00:14+00:00"
+   "id": "bUukRoy4Hmc",
+   "title": "Tyler Linderbaum put on the burners",
+   "published": "2026-12-23T02:00:25+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "U_YjrFL6IMY",
-   "title": "teammate had to check on him 🫶",
-   "published": "2026-12-22T23:00:34+00:00"
+   "id": "7pujF4COcW0",
+   "title": "Marquee Matchups for the Holidays! + Nick Shook Joins the Show | The NFL Report",
+   "published": "2026-12-23T01:19:23+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "yCdKPm6tS1g",
-   "title": "a true leader 👏",
-   "published": "2026-12-22T22:00:09+00:00"
+   "id": "8xWs1nzxU3k",
+   "title": "Cam Little had been waiting for that one",
+   "published": "2026-12-23T01:00:37+00:00"
   },
   {
    "sport": "Soccer",
@@ -346,30 +346,30 @@
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "zwyZtiCLIug",
-   "title": "He’s ready for battle 😤 #cfb #football",
-   "published": "2026-12-22T22:26:01+00:00"
+   "id": "trQ9NGNVIhg",
+   "title": "College Football Playoff first round 🔥 BEST PLAYS & MOMENTS | ESPN College Football",
+   "published": "2026-12-23T03:28:53+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "d4s606-e95k",
-   "title": "Puerto Rico Bowl: Delaware Fightin' Blue Hens vs. Miami RedHawks | Full Game Highlights | ESPN CFB",
-   "published": "2026-12-22T22:25:11+00:00"
+   "id": "PYx4Czgfv5o",
+   "title": "Georgia Southern’s celly 🔥",
+   "published": "2026-12-23T02:05:22+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "7Kopvgov28k",
-   "title": "Arch Manning’s big decision",
-   "published": "2026-12-22T21:30:25+00:00"
+   "id": "sE3u9EEaK2k",
+   "title": "Toledo Rockets vs. Georgia Southern Eagles | Full Game Highlights | ESPN College Football",
+   "published": "2026-12-23T01:49:10+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "Pfu3RynTbEw",
-   "title": "Scoop Smith is a baller 🔥",
-   "published": "2026-12-22T19:36:20+00:00"
+   "id": "ecuGvSFRChE",
+   "title": "How did he make this catch 😱",
+   "published": "2026-12-23T00:50:09+00:00"
   }
  ]
 }
