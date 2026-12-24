@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-24T06:51:36.035518+00:00",
+ "updated": "2026-12-24T09:44:43.902350+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "Serie A interest in Hibs forward Elding - gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckr55m4r3rd4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Serie A club covet Hibs' top scorer and Celtic goalkeeper could be on the move...",
+   "published": "2026-12-24T08:57:43+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "EFL preview: Boro going up? McClaren going down?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "BBC Sport picks five key talking points from the EFL for Boxing Day.",
+   "published": "2026-12-24T08:26:09+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "What I’m hearing about the NFL’s quarterback crisis, hot seats in Philly and Daniel Jones’ future",
+   "link": "https://www.nytimes.com/athletic/7886700/2026/12/24/nfl-rumors-news-week-16/",
+   "source": "The Athletic",
+   "summary": "Plus, the Saints apparently have a plan and the top 10 Christmas songs.",
+   "published": "2026-12-24T08:00:51+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Podcast: Previewing the festive fixtures",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pvv45v?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Can Rangers stay top? Plus Celtic's midfield dilemma and Edinburgh derby pressure.",
+   "published": "2026-12-24T08:00:00+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
+   "published": "2026-12-24T07:57:18+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Triumph, heartache & towels - Welsh football's year",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "BBC Sport Wales takes a light-hearted look back at the big moments in Welsh football in 2026.",
+   "published": "2026-12-24T07:40:37+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "San Diego State vs. UNLV Hawaii Bowl odds, picks, parlay: Former Mountain West rivals clash on Christmas Eve",
+   "link": "https://www.cbssports.com/betting/news/san-diego-state-vs-unlv-hawaii-bowl-odds-picks-parlay-former-mountain-west-rivals-clash-on-christmas-eve/",
+   "source": "CBS Sports",
+   "summary": "Odds, spread, prediction and opt-out news as Jackson Arnold and Rebels face short-handed Aztecs",
+   "published": "2026-12-24T06:35:59+00:00"
+  },
   {
    "sport": "Soccer",
    "title": "Who am I? Plus today's other quizzes",
@@ -114,22 +170,6 @@
    "published": "2026-12-23T21:55:19+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Rogers joins Bellingham in receiving council's highest honour",
-   "link": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers.",
-   "published": "2026-12-23T21:40:37+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Man Utd push for January Nunez deal - Thursday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring…",
-   "published": "2026-12-23T21:39:20+00:00"
-  },
-  {
    "sport": "NFL",
    "title": "Eagles QB Joe Milton suffers high ankle sprain, out for rest of season",
    "link": "https://www.nytimes.com/athletic/7879429/2026/12/23/eagles-joe-milton-high-ankle-sprain-injury-2/",
@@ -152,14 +192,6 @@
    "source": "CBS Sports",
    "summary": "The Eagles are shutting down their star running back after multiple stingers derailed what became one of the least productive seasons of his career",
    "published": "2026-12-23T21:28:40+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "West Brom 'great escape' hero Hoult dies aged 54",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
-   "published": "2026-12-23T21:14:42+00:00"
   },
   {
    "sport": "NBA",
@@ -186,14 +218,6 @@
    "published": "2026-12-23T20:30:16+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "NWSL holiday wish list: What the league should be hoping to find under the tree",
-   "link": "https://www.cbssports.com/soccer/news/nwsl-holiday-wish-list-what-league-find-under-tree/",
-   "source": "CBS Sports",
-   "summary": "Happy holidays! Here's our NWSL wish list for 2027 and beyond.",
-   "published": "2026-12-23T20:30:12+00:00"
-  },
-  {
    "sport": "NFL",
    "title": "Raiders, QB Aidan O'Connell agree to 3-year, $20 million extension: Source",
    "link": "https://www.nytimes.com/athletic/7886459/2026/12/23/aidan-oconnell-contract-raiders-extension/",
@@ -208,22 +232,6 @@
    "source": "The Athletic",
    "summary": "Dan Campbell also offered injury updates on offensive linemen Penei Sewell and Cade Mays.",
    "published": "2026-12-23T19:54:21+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
-   "published": "2026-12-23T19:20:34+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Agent's Take: The Machiavellian approach Lamar Jackson should take on his contract negotiations",
-   "link": "https://www.cbssports.com/nfl/news/agents-take-lamar-jackson-baltimore-ravens-contract-negotations-2027/",
-   "source": "CBS Sports",
-   "summary": "Jackson has almost all of the leverage entering this offseason, and he should use it to his advantage",
-   "published": "2026-12-23T19:14:03+00:00"
   },
   {
    "sport": "College Football",
@@ -248,17 +256,37 @@
    "source": "CBS Sports",
    "summary": "With the portal opening next month, some big names at quarterback are beginning to emerge",
    "published": "2026-12-23T18:20:51+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "College football bowl predictions: The Athletic staff picks winners for all 40 games",
-   "link": "https://www.nytimes.com/athletic/7863809/2026/12/23/bowl-predictions-pick-em/",
-   "source": "The Athletic",
-   "summary": "The Athletic's staff picks every game during college football bowl season.",
-   "published": "2026-12-23T18:01:43+00:00"
   }
  ],
  "videos": [
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "z02duggh2zQ",
+   "title": "NBA's Top 10 Plays of the Night | December 23, 2026",
+   "published": "2026-12-24T07:17:04+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "6-AtpTMOmNs",
+   "title": "The Celtics Are ROLLING ☘️ | 10-Game Win Streak Highlights 🔥",
+   "published": "2026-12-24T07:14:36+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "pK1x94H5xkw",
+   "title": "Kevin Durant, Alperen Sengun & Amen Thompson PUT ON A SHOW | December 23, 2026",
+   "published": "2026-12-24T06:42:54+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "ZegesaEAi0Y",
+   "title": "Cooper Flagg BECOMES THE YOUNGEST PLAYER EVER to Record 35+ PTS & 15+ AST | December 23, 2026",
+   "published": "2026-12-24T06:38:24+00:00"
+  },
   {
    "sport": "NFL",
    "channel": "NFL",
@@ -286,6 +314,62 @@
    "id": "a4aVZ5lvYYI",
    "title": "Week 15 Mic'd Up! \"That thing's expensive\" | Game Day All Access",
    "published": "2026-12-23T22:59:29+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "HtzlH8UZLH8",
+   "title": "Dan Burn Asked The Referee If He Could... 😅",
+   "published": "2026-12-23T18:00:16+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "8_qUmTl0QRU",
+   "title": "YOUR Boxing Day Game Plan 🎄| FPL Pod 2026/27",
+   "published": "2026-12-23T17:01:38+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "YtibWj1I_eU",
+   "title": "Bruno Fernandes Rabona 🤤",
+   "published": "2026-12-23T15:00:14+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "iY9nmOs-PAY",
+   "title": "Alex Scott Names the FASTEST Player He's Played With",
+   "published": "2026-12-23T14:01:10+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "VVaSwmD7iU4",
+   "title": "Liberty Flames vs. New Mexico Lobos | Frisco Bowl Highlights | ESPN College Football",
+   "published": "2026-12-24T05:49:23+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "znforQV0-Nw",
+   "title": "THE MOMENT THE LOBOS WON THE FRISCO BOWL 💦",
+   "published": "2026-12-24T05:40:42+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "GuC0ys3FL1A",
+   "title": "Poinsettia Bowl 🏈 Stanford Cardinal vs. Oregon State Beavers | Full Game Highlights | ESPN CFB",
+   "published": "2026-12-24T04:49:01+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "n2KUH0aMk7E",
+   "title": "Armed Forces Bowl 🏈 UTSA vs. Air Force | Full Game Highlights | ESPN College Football",
+   "published": "2026-12-24T02:05:35+00:00"
   }
  ]
 }
