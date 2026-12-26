@@ -1,29 +1,125 @@
 {
- "updated": "2026-12-25T21:29:24.447028+00:00",
+ "updated": "2026-12-26T00:42:59.570882+00:00",
  "items": [
   {
    "sport": "NBA",
-   "title": "Gary Trent Jr. waived by Bucks after cap circumvention penalty, plans to sign with Trail Blazers",
+   "title": "LeBron and Bronny James share court, add to NBA history with Christmas Day matchup",
+   "link": "https://www.nytimes.com/athletic/7887691/2026/12/25/lebron-james-bronny-lakers-sixers-christmas/",
+   "source": "The Athletic",
+   "summary": "LeBron and Bronny James made Christmas Day history Thursday, but their NBA journeys look very different.",
+   "published": "2026-12-26T00:35:13+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL Christmas betting guide: Best bets, player props, anytime TD scorers for holiday games",
+   "link": "https://www.cbssports.com/nfl/news/nfl-christmas-betting-guide-best-bets-player-props-anytime-td-scorers/",
+   "source": "CBS Sports",
+   "summary": "Best bets, player props and anytime touchdown scorer picks for the holiday slate",
+   "published": "2026-12-26T00:20:14+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Week 16 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for NFL Christmas Day",
+   "link": "https://www.cbssports.com/betting/news/week-16-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-nfl-christmas-day/",
+   "source": "CBS Sports",
+   "summary": "Top Week 16 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+   "published": "2026-12-26T00:05:55+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Rams vs. Seahawks odds, NFL Christmas Day predictions: Use Polymarket promo code CBSSPORTS for up to $70 bonus",
+   "link": "https://www.cbssports.com/prediction/news/rams-vs-seahawks-odds-nfl-christmas-day-predictions-use-polymarket-promo-code-cbssports-up-to-70-bonus/",
+   "source": "CBS Sports",
+   "summary": "Use the latest Polymarket promo code to make predictions for Rams vs. Seahawks on Christmas Day in NFL Week 16",
+   "published": "2026-12-25T23:57:08+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Seahawks vs. Rams, NFL on Christmas Day",
+   "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-seahawks-rams-nfl-christmas-day/",
+   "source": "CBS Sports",
+   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Christmas Day games",
+   "published": "2026-12-25T23:51:02+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Seahawks vs. Rams, NFL on Christmas Day",
+   "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-seahawks-rams-nfl-christmas-day/",
+   "source": "CBS Sports",
+   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Christmas Day games",
+   "published": "2026-12-25T23:51:02+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Rams vs. Seahawks, NFL Week 16 on Christmas Day",
+   "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-rams-vs-seahawks-nfl-week-16-christmas-day/",
+   "source": "CBS Sports",
+   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Rams vs. Seahawks on Christmas Day",
+   "published": "2026-12-25T23:30:18+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Lions clinch playoff berth thanks to Bears win over Packers on Christmas Day",
+   "link": "https://www.nytimes.com/athletic/7888445/2026/12/25/detroit-lions-clinch-playoff-berth-2026/",
+   "source": "The Athletic",
+   "summary": "The Lions control their own destiny in the race for the NFC North, but their postseason future is already secure.",
+   "published": "2026-12-25T23:24:18+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Karl-Anthony Towns took less to keep the Knicks together: 'Our book is not written yet'",
+   "link": "https://www.nytimes.com/athletic/7888385/2026/12/25/karl-anthony-towns-contract-extension-knicks-discount/",
+   "source": "The Athletic",
+   "summary": "\"We want to keep this group together,\" Karl-Anthony Towns said of his extension with the Knicks.",
+   "published": "2026-12-25T23:20:41+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Kyle Monangai injury: Bears RB carted off after Zaire Franklin yanks his leg following tackle",
+   "link": "https://www.cbssports.com/nfl/news/kyle-monangai-injury-bears-rb-carted-off-zaire-franklin-yanks-leg-tackle/",
+   "source": "CBS Sports",
+   "summary": "Chicago is reportedly worried about Monangai's MCL but believe his ACL is intact.",
+   "published": "2026-12-25T23:13:17+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Bears call out Packers LB Zaire Franklin for 'dirty' play that injured RB Kyle Monangai",
+   "link": "https://www.nytimes.com/athletic/7888383/2026/12/25/packers-zaire-franklin-kyle-monangai-bears-injury/",
+   "source": "The Athletic",
+   "summary": "The intense rivalry between the Chicago Bears and the Green Bay Packers added another layer on Christmas Day.",
+   "published": "2026-12-25T23:10:07+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Knicks kept knocking Victor Wembanyama down, but he can’t be toppled any longer",
+   "link": "https://www.nytimes.com/athletic/7888414/2026/12/25/victor-wembanyama-knicks-spurs-highlights-christmas/",
+   "source": "The Athletic",
+   "summary": "Victor Wembanyama kept turning his ankle on Karl-Anthony Towns’ contests, but he kept getting back up to bury the Knicks in crunch time.",
+   "published": "2026-12-25T23:07:26+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Gary Trent Jr. released by Bucks after NBA punishment, expected to sign with Blazers, per report",
+   "link": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-release-salary-cap-circumvention-trail-blazers/",
+   "source": "CBS Sports",
+   "summary": "Trent Jr.'s tenure with the Bucks ends after massive penalties for cap circumvention and he will now reportedly return to Portland",
+   "published": "2026-12-25T22:26:24+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Winners and losers of NBA's Christmas slate: Victor Wembanyama leads Spurs over Knicks; Celtics blow out Heat",
+   "link": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+   "source": "CBS Sports",
+   "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
+   "published": "2026-12-25T22:04:48+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Bucks waive Gary Trent Jr. after cap circumvention penalty; guard to join Trail Blazers",
    "link": "https://www.nytimes.com/athletic/7881040/2026/12/25/gary-trent-jr-waived-milwaukee-bucks-trail-blazers/",
    "source": "The Athletic",
    "summary": "Trent, 27, had his four-year, $64 million contract reduced to one year after the NBA found the Bucks circumvented the salary cap.",
    "published": "2026-12-25T21:24:35+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Bears wreck Packers’ playoff hopes, clinch postseason spot with Christmas Day win",
-   "link": "https://www.nytimes.com/athletic/7881013/2026/12/25/packers-bears-takeaways-result-score/",
-   "source": "The Athletic",
-   "summary": "The Bears wrapped up a second straight postseason trip, while Green Bay's flickering playoff chances took a serious hit.",
-   "published": "2026-12-25T21:14:20+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Bijan Robinson, Drake London, Bucky Irving to miss Falcons-Buccaneers game",
-   "link": "https://www.nytimes.com/athletic/7887716/2026/12/25/bijan-robinson-drake-london-falcons-buccaneers-out-injury/",
-   "source": "The Athletic",
-   "summary": "Atlanta will be without two of its top playmakers for an NFC South matchup against Tampa Bay.",
-   "published": "2026-12-25T20:57:37+00:00"
   },
   {
    "sport": "NBA",
@@ -34,108 +130,12 @@
    "published": "2026-12-25T20:27:10+00:00"
   },
   {
-   "sport": "NBA",
-   "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bills-Broncos, Rams-Seahawks, NFL Christmas Day",
-   "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-bills-broncos-rams-seahawks-nfl-christmas-day/",
-   "source": "CBS Sports",
-   "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Christmas Day",
-   "published": "2026-12-25T20:20:00+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bills-Broncos, Rams-Seahawks, NFL Christmas Day",
-   "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-bills-broncos-rams-seahawks-nfl-christmas-day/",
-   "source": "CBS Sports",
-   "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Christmas Day",
-   "published": "2026-12-25T20:20:00+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bills-Broncos, Rams-Seahawks, NFL Christmas Day",
    "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-bills-broncos-rams-seahawks-nfl-christmas-day/",
    "source": "CBS Sports",
    "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Christmas Day",
    "published": "2026-12-25T20:20:00+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Bills vs. Broncos picks, odds, prediction, time: Betting preview, best bets for NFL Christmas Day, Week 16",
-   "link": "https://www.cbssports.com/betting/news/bills-broncos-picks-odds-prediction-time-betting-preview-best-bets-nfl-christmas-day-week-16/",
-   "source": "CBS Sports",
-   "summary": "Here's everything bettors need to know for a big AFC Bills vs. Broncos battle on Christmas Day in NFL Week 16",
-   "published": "2026-12-25T20:18:34+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Winners and losers of NBA's Christmas slate: Victor Wembanyama leads the Spurs to victory over Knicks",
-   "link": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
-   "source": "CBS Sports",
-   "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
-   "published": "2026-12-25T20:06:52+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Bills vs. Broncos, NFL Week 16 on Christmas Day",
-   "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-bills-vs-broncos-nfl-week-16-christmas-day/",
-   "source": "CBS Sports",
-   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Bills vs. Broncos on Christmas Day",
-   "published": "2026-12-25T20:00:11+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "What we learned on NBA Christmas: Victor Wembanyama, Spurs show Knicks they've grown up",
-   "link": "https://www.nytimes.com/athletic/7888227/2026/12/25/nba-christmas-results-scores-takeaways/",
-   "source": "The Athletic",
-   "summary": "San Antonio squandered a 16-point lead but managed to beat the Knicks 93-91 in the first of five NBA games on Christmas Day.",
-   "published": "2026-12-25T19:56:12+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL odds, picks: Brinson's best bets, player props, NFL Week 16 anytime TD scorers for Christmas Day showdowns",
-   "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-best-bets-player-props-nfl-week-16-anytime-td-scorers-for-christmas-day-showdowns/",
-   "source": "CBS Sports",
-   "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for an exciting Christmas Day NFL tripleheader",
-   "published": "2026-12-25T19:30:16+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL Christmas betting guide: Best bets, player props, anytime TD scorers for holiday games",
-   "link": "https://www.cbssports.com/nfl/news/nfl-christmas-betting-guide-best-bets-player-props-anytime-td-scorers/",
-   "source": "CBS Sports",
-   "summary": "Best bets, player props and anytime touchdown scorer picks for the holiday slate",
-   "published": "2026-12-25T17:48:36+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL Week 16 picks: Our experts face off on Packers at Bears, Bills at Broncos and more",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-expert-picks-packers-bears-bills-broncos-more/",
-   "source": "CBS Sports",
-   "summary": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
-   "published": "2026-12-25T17:28:23+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Packers-Bears, Bills-Broncos, Seahawks-Rams, NFL",
-   "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-packers-bears-bills-broncos-seahawks-rams-nfl/",
-   "source": "CBS Sports",
-   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Christmas Day games",
-   "published": "2026-12-25T17:07:37+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Knicks vs. Spurs odds, picks, NBA Christmas Day: Use Polymarket promo code CBSSPORTS for up to $70 bonus",
-   "link": "https://www.cbssports.com/prediction/news/knicks-vs-spurs-odds-picks-nba-christmas-day-use-polymarket-promo-code-cbssports-up-to-70-bonus/",
-   "source": "CBS Sports",
-   "summary": "New York and San Antonio face off in the NBA on Christmas Day, and you can make picks for the game at Polymarket",
-   "published": "2026-12-25T15:46:30+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on Christmas",
-   "link": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-bonuses-top-online-betting-apps-sportsbooks-christmas-day/",
-   "source": "CBS Sports",
-   "summary": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-   "published": "2026-12-25T14:15:22+00:00"
   },
   {
    "sport": "Soccer",
@@ -262,13 +262,6 @@
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "lB16GGsVQH4",
-   "title": "Jayson Tatum MIC’D UP with Deuce: “YOU’LL NEVER BE ABLE TO GUARD ME” 😂",
-   "published": "2026-12-25T21:17:47+00:00"
-  },
-  {
-   "sport": "NBA",
-   "channel": "NBA",
    "id": "zIs9AmappoI",
    "title": "NBA CHRISTMAS DAY SCOREBOARD!",
    "published": "2026-12-25T21:13:03+00:00"
@@ -276,44 +269,51 @@
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "dJxsJm5ZzyA",
-   "title": "Tatum impacting both ends! 20 pts at the half 🔥",
-   "published": "2026-12-25T21:01:45+00:00"
+   "id": "7L2WLPZ9O94",
+   "title": "VJ Edgecombe takes off for the tomahawk slam! 😤",
+   "published": "2026-12-26T00:11:01+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "l1NrDCAsU14",
-   "title": "Tyrese Maxey making his younger self proud by playing in an NBA Christmas Day matchup in LA! 👏",
-   "published": "2026-12-25T20:49:44+00:00"
+   "id": "uwOSDhIGKWY",
+   "title": "EXTENDED: HEAT at CELTICS | FULL GAME HIGHLIGHTS | December 25, 2026",
+   "published": "2026-12-26T00:09:24+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "4QWykOEq8nU",
+   "title": "LeBron James passes Oscar Robertson for the most Christmas Day assists",
+   "published": "2026-12-26T00:04:21+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "A95JAZ82n7g",
-   "title": "Micah Parsons having himself a game",
-   "published": "2026-12-25T19:48:24+00:00"
+   "id": "LB8-uL1bhrE",
+   "title": "JOSH ALLEN TO KHALIL SHAKIR. CLUTCH!!! 🥶",
+   "published": "2026-12-26T00:26:06+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "2ctO3WAuXVE",
-   "title": "Golly",
-   "published": "2026-12-25T19:28:41+00:00"
+   "id": "OATFgZPwozs",
+   "title": "4th quarter Bo 👀",
+   "published": "2026-12-26T00:24:40+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "vcBeRE9ZGsY",
-   "title": "Can't guard Golden",
-   "published": "2026-12-25T19:26:56+00:00"
+   "id": "TKQsFIRGEHs",
+   "title": "Allen and Shakir are in lockstep with TD connection!",
+   "published": "2026-12-26T00:23:17+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "n2Yf1k39OoA",
-   "title": "Bears defense pick off Jordan Love",
-   "published": "2026-12-25T18:56:17+00:00"
+   "id": "J9Qmp9Ltvds",
+   "title": "Ben Johnson gave us all the perfect Christmas gift 😂",
+   "published": "2026-12-26T00:23:16+00:00"
   },
   {
    "sport": "Soccer",
