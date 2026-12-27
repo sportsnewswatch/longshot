@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-27T06:41:47.276256+00:00",
+ "updated": "2026-12-27T09:29:47.234521+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "Chiakha ready for move amid links to Celtic - gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Injury issues for Celtic as linked striker says he is ready to move away from Norway...",
+   "published": "2026-12-27T08:40:07+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Five WSL players we should all know about for 2027",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
+   "published": "2026-12-27T08:35:14+00:00"
+  },
   {
    "sport": "Soccer",
    "title": "Who am I? Plus today's other quizzes",
@@ -138,22 +154,6 @@
    "published": "2026-12-26T22:37:47+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Contentious Hull equaliser earns draw with Liverpool",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for…",
-   "published": "2026-12-26T22:37:30+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across…",
-   "published": "2026-12-26T22:37:25+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Cade Cunningham to miss at least 2 more weeks, will be ineligible for end-of-season awards",
    "link": "https://www.nytimes.com/athletic/7889937/2026/12/26/cade-cunningham-detroit-pistons-nba-awards-injury/",
@@ -262,6 +262,20 @@
   {
    "sport": "NBA",
    "channel": "NBA",
+   "id": "Rmol06OZu10",
+   "title": "NBA's Nightly Recap | December 26, 2026",
+   "published": "2026-12-27T07:45:12+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
+   "id": "t7gK2ZXr5vw",
+   "title": "NBA's Top 10 Plays of the Night | December 26, 2026",
+   "published": "2026-12-27T06:56:26+00:00"
+  },
+  {
+   "sport": "NBA",
+   "channel": "NBA",
    "id": "IwC7gVRl1Zg",
    "title": "GRIZZLIES at CLIPPERS | FULL GAME HIGHLIGHTS | December 26, 2026",
    "published": "2026-12-27T06:11:43+00:00"
@@ -274,18 +288,88 @@
    "published": "2026-12-27T05:33:20+00:00"
   },
   {
-   "sport": "NBA",
-   "channel": "NBA",
-   "id": "6mh5-DZuIFE",
-   "title": "EXTENDED: SUNS at MAVERICKS | FULL GAME HIGHLIGHTS | December 26, 2026",
-   "published": "2026-12-27T05:21:39+00:00"
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "4dhTlCtpeNw",
+   "title": "“Appreciate y’all.” 😅",
+   "published": "2026-12-27T05:04:16+00:00"
   },
   {
-   "sport": "NBA",
-   "channel": "NBA",
-   "id": "FH12hzwu8yY",
-   "title": "Gradey Dick Takes Flight for the One-Handed Transition Slam😤",
-   "published": "2026-12-27T04:21:42+00:00"
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "fsiG70SsX90",
+   "title": "all love 💜",
+   "published": "2026-12-27T05:02:56+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "Und6KgNjUcM",
+   "title": "Washington Commanders vs Minnesota Vikings Game Highlights | 2026 NFL Season Week 16",
+   "published": "2026-12-27T04:20:27+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "DTO2y7GfoHY",
+   "title": "THIS GAME COULD CHANGE EVERYTHING IN THE NFC! Commanders Vs Vikings Week 16 Ending",
+   "published": "2026-12-27T04:18:31+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "HlGrfMl75hc",
+   "title": "Szoboszlai's Hair Is OFF LIMITS 😂",
+   "published": "2026-12-27T09:00:14+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "cQEwc-XOQY8",
+   "title": "Haaland’s Movement Is SCARY! 🤯",
+   "published": "2026-12-26T23:59:30+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "z1Q5GgpKUaw",
+   "title": "Unai Emery Punches The Air In Celebration 🤩",
+   "published": "2026-12-26T22:00:27+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "Ig0Vyf5J3zc",
+   "title": "INCREDIBLE Premier League Boxing Day Goals",
+   "published": "2026-12-26T09:01:23+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "Sdc8elctagA",
+   "title": "Cactus Bowl 🌵 Minnesota Golden Gophers vs. UCF Knights | Full Game Highlights | ESPN CFB",
+   "published": "2026-12-27T04:04:41+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "hvLeekOh5Uk",
+   "title": "68 Ventures Bowl 🏈 Marshall vs. Central Michigan | Full Game Highlights | ESPN CFB",
+   "published": "2026-12-27T02:10:49+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "7dEkPFaHDN0",
+   "title": "The best part of the Duke’s Mayo Bowl 🔥",
+   "published": "2026-12-27T00:20:02+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "D6tMNernAgk",
+   "title": "Bill had enough 😤",
+   "published": "2026-12-27T00:19:25+00:00"
   }
  ]
 }
