@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-28T07:07:42.438652+00:00",
+ "updated": "2026-12-28T09:52:28.398634+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "'Kuhn among Celtic wing targets' - gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq144nv5y74ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Celtic are reportedly considering a move to bring back Nicolas Kuhn from Como, while former Rangers midfielder Ianis Hagi could sign for Europa League opponents Marseille.",
+   "published": "2026-12-28T09:40:40+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "'Player farming' and loyalty bonuses - inside football's loan market",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Loans have become big business for clubs in the Premier League.",
+   "published": "2026-12-28T08:46:22+00:00"
+  },
   {
    "sport": "NFL",
    "title": "Giants vs. Lions expert predictions: Why Detroit is our 27-20 pick on Monday Night Football",
@@ -138,22 +154,6 @@
    "published": "2026-12-27T23:21:05+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
-   "published": "2026-12-27T23:01:46+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Should Arsenal's goal have been ruled out for handball?",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace.",
-   "published": "2026-12-27T23:01:18+00:00"
-  },
-  {
    "sport": "College Football",
    "title": "North Carolina’s GM search hits setback as Austin Thomas opts to stay at Ole Miss",
    "link": "https://www.nytimes.com/athletic/7892305/2026/12/27/ole-miss-austin-thomas-north-carolina-gm-search/",
@@ -262,58 +262,114 @@
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "mRmVsW7TsZs",
-   "title": "Aaron Gordon goes showtime on the break",
-   "published": "2026-12-28T03:18:35+00:00"
+   "id": "m1cOZp_ecvI",
+   "title": "NBA's Nightly Recap | December 27, 2026",
+   "published": "2026-12-28T06:08:05+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "u3umfk0YRFc",
-   "title": "Steph Curry drains the deep three 💧",
-   "published": "2026-12-28T02:38:55+00:00"
+   "id": "BTVw62wS30s",
+   "title": "The Nembhard brothers shared an NBA court for the first time and had to swap jerseys after 👏",
+   "published": "2026-12-28T05:50:52+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "3wLMIdemjSE",
-   "title": "Carter Bryant took off for this poster! 🔥",
-   "published": "2026-12-28T02:16:56+00:00"
+   "id": "VWOm_D_kt1A",
+   "title": "NBA's Top 10 Plays of the Night | December 27, 2026",
+   "published": "2026-12-28T05:46:58+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "iCL-g3tZlfU",
-   "title": "Steph showing Kuminga love in his return to Chase Center 🤝",
-   "published": "2026-12-28T02:06:58+00:00"
+   "id": "BwXpPeBEZj0",
+   "title": "Insane ending between Timberwolves and Warriors",
+   "published": "2026-12-28T05:44:33+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "3lDTR9rVmyY",
-   "title": "and that’s seven from 50+ yards 💪",
-   "published": "2026-12-28T03:18:39+00:00"
+   "id": "TpU9VlhFA5c",
+   "title": "Jaguars vs. Cowboys Week 16 SNF Recap | NFL Daily",
+   "published": "2026-12-28T07:05:33+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "XJLCGTF4Mpc",
-   "title": "George Pickens cannot be serious with this catch 😳",
-   "published": "2026-12-28T03:09:46+00:00"
+   "id": "NedkF2zVDsE",
+   "title": "Jacksonville Jaguars vs Dallas Cowboys Game Highlights | 2026 NFL Season Week 16",
+   "published": "2026-12-28T05:00:20+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "7UM1qQvDuxE",
-   "title": "Pickens MOSSES the defender for a TD!",
-   "published": "2026-12-28T02:59:21+00:00"
+   "id": "dqEHbQ9i1bI",
+   "title": "Best Plays From Sunday! | 2026 NFL Season Week 16",
+   "published": "2026-12-28T04:51:09+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "8-5lxX3rPHo",
-   "title": "clutch connection 🎯",
-   "published": "2026-12-28T02:56:09+00:00"
+   "id": "aL6Y0lpkkF0",
+   "title": "One Play. Gotta Have It. DAK WHAT YA GOT?! Jaguars vs Cowboys Week 16 WILD Finish",
+   "published": "2026-12-28T04:47:31+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "q2NAxZXM52w",
+   "title": "EVERY Goal from Matchweek 17 | 2026/27 Premier League Highlights",
+   "published": "2026-12-28T00:00:18+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "TBhhf48vm7A",
+   "title": "Emi Martinez Saved It FROM THE GROUND! 😱",
+   "published": "2026-12-27T23:59:28+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "rRC4kkJ7J4c",
+   "title": "Kobbie Mainoo Dispossessed? NEVER. 😤",
+   "published": "2026-12-27T22:34:06+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "rvMgv2oBfvA",
+   "title": "Accidental Skill or Pure Genius? 😅",
+   "published": "2026-12-27T14:30:01+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "JE7USLUbvng",
+   "title": "Quarterfinal College Football Playoff Previews & Predictions | Always College Football",
+   "published": "2026-12-27T21:00:07+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "Sdc8elctagA",
+   "title": "Cactus Bowl 🌵 Minnesota Golden Gophers vs. UCF Knights | Full Game Highlights | ESPN CFB",
+   "published": "2026-12-27T04:04:41+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "hvLeekOh5Uk",
+   "title": "68 Ventures Bowl 🏈 Marshall vs. Central Michigan | Full Game Highlights | ESPN CFB",
+   "published": "2026-12-27T02:10:49+00:00"
+  },
+  {
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "7dEkPFaHDN0",
+   "title": "The best part of the Duke’s Mayo Bowl 🔥",
+   "published": "2026-12-27T00:20:02+00:00"
   }
  ]
 }
