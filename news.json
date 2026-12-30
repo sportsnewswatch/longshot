@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-30T03:45:57.703392+00:00",
+ "updated": "2026-12-30T06:54:20.270972+00:00",
  "items": [
+  {
+   "sport": "NBA",
+   "title": "LeBron James says Draymond Green would be 'an asset to any team' trying to win a title",
+   "link": "https://www.nytimes.com/athletic/7897829/2026/12/30/lebron-james-draymond-green-trade-buyout-76ers-reaction/",
+   "source": "The Athletic",
+   "summary": "\"We’ll see what happens, but he could be an asset to any team that is trying to win a championship,\" James said.",
+   "published": "2026-12-30T06:44:43+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cvwyypj4wzy6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "published": "2026-12-30T06:15:54+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Rose Bowl forecast 'soggy for kickoff and rainy for the game' as atmospheric river looms",
+   "link": "https://www.nytimes.com/athletic/7897770/2026/12/30/rose-bowl-forecast-rain-atmospheric-river-texas-wake-forest/",
+   "source": "The Athletic",
+   "summary": "The heaviest bands of rain are forecast between shortly after midnight Friday and Friday afternoon. Kickoff is set for 5 p.m. local time.",
+   "published": "2026-12-30T06:05:01+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Kentucky QB Kenny Minchey plans to enter transfer portal ahead of Wildcats' bowl matchup vs. Penn State",
+   "link": "https://www.cbssports.com/college-football/news/kenny-minchey-kentucky-transfer-rumors-will-stein-notre-dame/",
+   "source": "CBS Sports",
+   "summary": "The Kentucky signal caller transferred in from Notre Dame ahead of the 2026 season",
+   "published": "2026-12-30T05:52:03+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Luke Wafle returning to USC for 2027 season after pondering transfer portal entry",
+   "link": "https://www.cbssports.com/college-football/news/luke-wafles-portal-decision-lincoln-riley/",
+   "source": "CBS Sports",
+   "summary": "The five-star freshman initially had planned on joining the free agency market next month",
+   "published": "2026-12-30T05:51:26+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Luke Wafle reverses field, says he wants to return to USC",
+   "link": "https://www.nytimes.com/athletic/7897695/2026/12/30/luke-wafle-usc-staying-transfer/",
+   "source": "The Athletic",
+   "summary": "Wafle, the best player on USC’s defense in 2026, posted 46 tackles, including 12 1/2 TFLs and six sacks.",
+   "published": "2026-12-30T05:42:09+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "LeBron James ties Gary Payton for fifth on the NBA's steals list",
+   "link": "https://www.nytimes.com/athletic/7897728/2026/12/30/lebron-james-ties-gary-payton-nba-steals/",
+   "source": "The Athletic",
+   "summary": "LeBron James continued his attack on NBA career leaderboards Tuesday night.",
+   "published": "2026-12-30T05:34:40+00:00"
+  },
   {
    "sport": "College Football",
    "title": "Penn State vs. Kentucky Music City Bowl picks: Odds, spread and opt-out news amid Kenny Minchey portal drama",
@@ -32,14 +88,6 @@
    "source": "CBS Sports",
    "summary": "The full schedule for the 2026-27 college football bowl season",
    "published": "2026-12-30T02:22:44+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Texas Tech finalizing deal to hire Seth Doege of Arizona as new offensive coordinator: Source",
-   "link": "https://www.nytimes.com/athletic/7897401/2026/12/29/texas-tech-seth-doege-offensive-coordinator-hire/",
-   "source": "The Athletic",
-   "summary": "Doege will return to Lubbock to take over an offense that ranked No. 3 in scoring in the Big 12 this season.",
-   "published": "2026-12-30T02:02:00+00:00"
   },
   {
    "sport": "NBA",
@@ -90,14 +138,6 @@
    "published": "2026-12-29T23:33:19+00:00"
   },
   {
-   "sport": "College Football",
-   "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Houston-Oregon, Spurs-Grizzlies, college football, NBA",
-   "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-houston-oregon-spurs-grizzlies-college-football-nba/",
-   "source": "CBS Sports",
-   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Tuesday's games",
-   "published": "2026-12-29T23:33:19+00:00"
-  },
-  {
    "sport": "Soccer",
    "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
    "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
@@ -138,28 +178,12 @@
    "published": "2026-12-29T23:03:00+00:00"
   },
   {
-   "sport": "College Football",
-   "title": "Ranking the best 10 QB matchups in CFP history ahead Heisman finalist showdown in Fiesta Bowl",
-   "link": "https://www.cbssports.com/college-football/news/best-college-football-playoff-qb-matchups-all-time-ranking-devon-dampier-darian-mensah/",
-   "source": "CBS Sports",
-   "summary": "The College Football Playoff has had no shortage of star QB matchups, and this week will provide another",
-   "published": "2026-12-29T23:02:18+00:00"
-  },
-  {
    "sport": "Soccer",
    "title": "Everton left to rue missed chances in goalless draw against Man City",
    "link": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "summary": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match…",
    "published": "2026-12-29T22:58:30+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Kenny Minchey tells Kentucky he intends to enter transfer portal: Source",
-   "link": "https://www.nytimes.com/athletic/7897143/2026/12/29/kenny-minchey-transfer-portal-kentucky-notre-dame/",
-   "source": "The Athletic",
-   "summary": "Minchey reportedly signed a two-year contract with Kentucky after transferring from Notre Dame last year.",
-   "published": "2026-12-29T22:50:05+00:00"
   },
   {
    "sport": "NFL",
@@ -194,30 +218,6 @@
    "published": "2026-12-29T22:32:54+00:00"
   },
   {
-   "sport": "NBA",
-   "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
-   "link": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/",
-   "source": "CBS Sports",
-   "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
-   "published": "2026-12-29T22:32:38+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Wrexham didn't need to lose our cool - Parkinson on Blackburn defeat",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm9wwpnj72r0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Phil Parkinson is disappointed that Wrexham lost their cool in a narrow 1-0 defeat to Blackburn Rovers that ends their six-game home unbeaten run.",
-   "published": "2026-12-29T22:32:16+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Warriors made the trade they hoped they wouldn’t have to make. Now the question is health",
-   "link": "https://www.nytimes.com/athletic/7896961/2026/12/29/anthony-davis-trade-warriors-steph-curry-health/",
-   "source": "The Athletic",
-   "summary": "The Warriors went all in to give Steph Curry another shot at playoff relevance. Will it pay off?",
-   "published": "2026-12-29T22:31:05+00:00"
-  },
-  {
    "sport": "NFL",
    "title": "Could Jaxson Dart return this season due to J.J. McCarthy's injury? John Harbaugh addresses QB's future",
    "link": "https://www.cbssports.com/nfl/news/could-jaxson-dart-return-for-giants-due-to-j-j-mccarthys-injury-john-harbaugh-speaks/",
@@ -235,14 +235,6 @@
   },
   {
    "sport": "NFL",
-   "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Houston-Oregon, Heat-Mavericks, college football",
-   "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-houston-oregon-heat-mavericks-college-football/",
-   "source": "CBS Sports",
-   "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA, NFL betting on Tuesday",
-   "published": "2026-12-29T21:50:14+00:00"
-  },
-  {
-   "sport": "NFL",
    "title": "Should Giants explore QB market? Aaron Rodgers, Tua Tagovailoa among possibilities after J.J. McCarthy injury",
    "link": "https://www.cbssports.com/nfl/news/giants-explore-qb-market-aaron-rodgers-tua-tagovailoa-j-j-mccarthy-injury/",
    "source": "CBS Sports",
@@ -256,6 +248,14 @@
    "source": "CBS Sports",
    "summary": "The Giants will turn to Winston against the Cowboys after McCarthy fractured his thumb in Monday night's loss to the Lions",
    "published": "2026-12-29T21:01:33+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Lions get positive Brian Branch update; status for Bears game remains TBD",
+   "link": "https://www.nytimes.com/athletic/7896199/2026/12/29/lions-brian-branch-injury/",
+   "source": "The Athletic",
+   "summary": "Branch remains in concussion protocol but the evaluation of his back injury came back good.",
+   "published": "2026-12-29T20:23:26+00:00"
   }
  ],
  "videos": [
