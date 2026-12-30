@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-30T06:54:20.270972+00:00",
+ "updated": "2026-12-30T09:44:10.708443+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "Santos' Diogenes missing after fatal boat accident",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.",
+   "published": "2026-12-30T08:23:09+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Listen: Relegation roulette and Premiership predictions for 2027",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pwm908?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Six teams, three points and some bold Premiership predictions for 2027.",
+   "published": "2026-12-30T08:00:00+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+   "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+   "source": "CBS Sports",
+   "summary": "The full schedule for the 2026-27 college football bowl season",
+   "published": "2026-12-30T07:49:40+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.",
+   "published": "2026-12-30T07:43:30+00:00"
+  },
   {
    "sport": "NBA",
    "title": "LeBron James says Draymond Green would be 'an asset to any team' trying to win a title",
@@ -82,14 +114,6 @@
    "published": "2026-12-30T02:26:24+00:00"
   },
   {
-   "sport": "College Football",
-   "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-   "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-   "source": "CBS Sports",
-   "summary": "The full schedule for the 2026-27 college football bowl season",
-   "published": "2026-12-30T02:22:44+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Paul Pierce gets last laugh with Draymond Green after Anthony Davis trade",
    "link": "https://www.nytimes.com/athletic/7897421/2026/12/29/paul-pierce-draymond-green-warriors-celtics-anthony-davis-trade-farewell-tour/",
@@ -155,7 +179,7 @@
   },
   {
    "sport": "Soccer",
-   "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+   "title": "Leeds fans dreaming of Europe after hammering Hull to reach top four",
    "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
@@ -178,14 +202,6 @@
    "published": "2026-12-29T23:03:00+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Everton left to rue missed chances in goalless draw against Man City",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match…",
-   "published": "2026-12-29T22:58:30+00:00"
-  },
-  {
    "sport": "NFL",
    "title": "Ben Johnson 'not happy' with Zaire Franklin-Kyle Monangai incident",
    "link": "https://www.nytimes.com/athletic/7897138/2026/12/29/ben-johnson-zaire-franklin-kyle-monangai-bears/",
@@ -194,28 +210,12 @@
    "published": "2026-12-29T22:48:57+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Brighton miss chance to establish place in Premier League title race with draw at Tottenham",
-   "link": "https://www.cbssports.com/soccer/news/brighton-miss-chance-premier-league-title-race-draw-at-tottenham/",
-   "source": "CBS Sports",
-   "summary": "The Seagulls looked like title challengers for a half against Spurs and may regret not taking all three points",
-   "published": "2026-12-29T22:41:12+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Use Caesars promo code CBSSPORTSBR250 to get $250 bonus bets for Tuesday NBA player props, picks, predictions",
    "link": "https://www.cbssports.com/betting/news/use-caesars-promo-code-cbssportsbr250-250-bonus-bets-tuesday-nba-player-props-picks-predictions/",
    "source": "CBS Sports",
    "summary": "We go over the best player prop bets for Tuesday's NBA games with insights from the SportsLine model",
    "published": "2026-12-29T22:36:38+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Chelsea open to selling Fofana - Wednesday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
-   "published": "2026-12-29T22:32:54+00:00"
   },
   {
    "sport": "NFL",
@@ -262,58 +262,58 @@
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "YJUtzPoC2v8",
-   "title": "When MJ scored 51 at age 38 🤯",
-   "published": "2026-12-29T23:40:01+00:00"
+   "id": "3i0dgNqLFV4",
+   "title": "NBA's Nightly Recap | December 29, 2026",
+   "published": "2026-12-30T07:34:52+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "6FjXbvFGg3c",
-   "title": "Which player doing their teammate’s celly this year was your favorite??",
-   "published": "2026-12-29T23:24:25+00:00"
+   "id": "zU4W0A4xFEs",
+   "title": "EXTENDED: ROCKETS at LAKERS | FULL GAME HIGHLIGHTS | December 29, 2026",
+   "published": "2026-12-30T07:27:33+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "xNFZ1lAp1P0",
-   "title": "The 5 WILDEST ENDINGS OF 2026 🤯",
-   "published": "2026-12-29T21:00:33+00:00"
+   "id": "SOWZJ7esEbk",
+   "title": "EXTENDED: HEAT at MAVERICKS | FULL GAME HIGHLIGHTS | December 29, 2026",
+   "published": "2026-12-30T06:50:28+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "nE6Oj-lPXxw",
-   "title": "TOP 10 ASSISTS OF 2026 👀",
-   "published": "2026-12-29T20:41:49+00:00"
+   "id": "BiXRazeZiW8",
+   "title": "NBA's Top 10 Plays of the Night | December 29, 2026",
+   "published": "2026-12-30T06:50:15+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "g8NZD9QyR9Y",
-   "title": "That time Jason Kelce never gave up 😂 #probowlgames",
-   "published": "2026-12-30T00:00:11+00:00"
+   "id": "oqYvn4YAqCw",
+   "title": "enemies become best friends at pro bowl 🤝",
+   "published": "2026-12-30T03:00:18+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "xidzh2rGDPI",
-   "title": "WHO gave Micah the scooter!!! 😂🛵 #probowlgames",
-   "published": "2026-12-30T00:00:07+00:00"
+   "id": "4L01ISgtAsQ",
+   "title": "Remember when team AFC CHEATED at the pro bowl games 😂",
+   "published": "2026-12-30T02:00:16+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "9N0sX1FnXaU",
-   "title": "GAME OF THE WEEK! Buffalo Bills vs. Denver Broncos FULL GAME | NFL 2026 Season Week 16",
-   "published": "2026-12-29T22:00:31+00:00"
+   "id": "fHV60CknXTo",
+   "title": "When @JennaBandy21 proved she had hands like Ray Lewis at Pro Bowl games",
+   "published": "2026-12-30T01:00:06+00:00"
   },
   {
    "sport": "NFL",
    "channel": "NFL",
-   "id": "dbDqjEPOZYs",
-   "title": "a dawg 😤",
-   "published": "2026-12-29T22:00:30+00:00"
+   "id": "XPubJADc4yU",
+   "title": "J.J. McCarthy Update + Week 17 Preview | NFL Report",
+   "published": "2026-12-30T00:52:45+00:00"
   },
   {
    "sport": "Soccer",
@@ -346,30 +346,30 @@
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "qpQsdCZ5z5g",
-   "title": "Hour 3: Rose Bowl Talk",
-   "published": "2026-12-30T00:25:27+00:00"
+   "id": "Kzn-6gulT3Q",
+   "title": "Alamo Bowl 🏈 Houston Cougars vs. Oregon Ducks | Full Game Highlights | ESPN College Football",
+   "published": "2026-12-30T05:57:05+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "-Z_PTl078h4",
-   "title": "East Carolina Pirates vs. South Carolina Gamecocks | Full Game Highlights | ESPN College Football",
-   "published": "2026-12-29T23:05:35+00:00"
+   "id": "Ws2iY5gTFrE",
+   "title": "Pop-Tarts Bowl: Oklahoma State Cowboys vs. Clemson Tigers | Full Game Highlights | ESPN CFB",
+   "published": "2026-12-30T02:26:40+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "rx9egpZ1KVs",
-   "title": "Can Notre Dame handle a level of physicality it hasn't seen this season?",
-   "published": "2026-12-29T23:00:06+00:00"
+   "id": "DiM7Ys8kOBY",
+   "title": "Way to hold on to the ball 😤",
+   "published": "2026-12-30T01:50:08+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "YZxaI4b5rZY",
-   "title": "Hour 2: Adam Rittenberg Joins the Show!",
-   "published": "2026-12-29T22:57:35+00:00"
+   "id": "o3etCrZ2oWY",
+   "title": "Hour 4: More Callers!",
+   "published": "2026-12-30T00:46:32+00:00"
   }
  ]
 }
