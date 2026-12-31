@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-31T00:40:08.503098+00:00",
+ "updated": "2026-12-31T03:44:13.128653+00:00",
  "items": [
+  {
+   "sport": "NBA",
+   "title": "Jayson Tatum, Celtics clinch first undefeated month since 1959 as win streak reaches 13",
+   "link": "https://www.nytimes.com/athletic/7899667/2026/12/30/jayson-tatum-celtics-undefeated-month-bill-russell-nba/",
+   "source": "The Athletic",
+   "summary": "With a 15-point victory against the Chicago Bulls on Wednesday night, Boston wrapped up the second perfect month in franchise history.",
+   "published": "2026-12-31T03:24:53+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Rose Bowl plans unchanged despite Rose Parade's first-ever weather delay",
+   "link": "https://www.nytimes.com/athletic/7899622/2026/12/30/rose-bowl-parade-weather-delay-plans/",
+   "source": "The Athletic",
+   "summary": "An atmospheric river could bring up to 10 inches of rain to some areas of Southern California, including Pasadena.",
+   "published": "2026-12-31T01:02:06+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "2027 Rose Bowl Game weather update: Parade postponed amid severe storm threat, CFP game still on",
+   "link": "https://www.cbssports.com/college-football/news/rose-bowl-2027-weather-forecast-rain-texas-wake-forest/",
+   "source": "CBS Sports",
+   "summary": "Rain has only impacted the Rose Bowl three times in the game's illustrious history",
+   "published": "2026-12-31T01:01:39+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "What's next for Warriors, Wizards after blockbuster Anthony Davis trade?",
+   "link": "https://www.cbssports.com/nba/news/anthony-davis-trade-whats-next-warriors-wizards/",
+   "source": "CBS Sports",
+   "summary": "Thanks to an early execution, both teams now have more than a month to keep making moves before the trade deadline",
+   "published": "2026-12-31T00:58:39+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
+   "published": "2026-12-31T00:58:09+00:00"
+  },
   {
    "sport": "NFL",
    "title": "NFL faces first-of-its-kind scheduling conundrum if these Week 17 scenarios play out",
@@ -58,22 +98,6 @@
    "published": "2026-12-30T23:59:26+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "Use DraftKings promo code to get $150 in bonus bets for Miami vs. Utah, College Football Playoff",
-   "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-miami-vs-utah-college-football-playoff/",
-   "source": "CBS Sports",
-   "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for Utah vs. Miami College Football Playoff quarterfinal betting in the Fiesta Bowl on…",
-   "published": "2026-12-30T23:58:27+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Use DraftKings promo code to get $150 in bonus bets for Miami vs. Utah, College Football Playoff",
-   "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-miami-vs-utah-college-football-playoff/",
-   "source": "CBS Sports",
-   "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for Utah vs. Miami College Football Playoff quarterfinal betting in the Fiesta Bowl on…",
-   "published": "2026-12-30T23:58:27+00:00"
-  },
-  {
    "sport": "Soccer",
    "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
    "link": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
@@ -86,16 +110,8 @@
    "title": "Man Utd starting to play like a Pochettino team - Hart",
    "link": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in…",
+   "summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win…",
    "published": "2026-12-30T23:56:18+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "How Arsenal keep finding different ways to win",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Stephen Warnock brakes down what Arsenal are doing so well that is making them so difficult to beat this season on Match of the Day.",
-   "published": "2026-12-30T23:55:58+00:00"
   },
   {
    "sport": "College Football",
@@ -154,14 +170,6 @@
    "published": "2026-12-30T22:58:07+00:00"
   },
   {
-   "sport": "College Football",
-   "title": "College Football Playoff schedule: Bracket, scores, games, times, locations for 2026-27 CFP quarterfinals",
-   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-quarterfinals-scores-results-2026-27/",
-   "source": "CBS Sports",
-   "summary": "Breaking down the schedule for the 12-team College Football Playoff bracket",
-   "published": "2026-12-30T22:55:59+00:00"
-  },
-  {
    "sport": "NFL",
    "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 in bonus bets for Utah vs. Miami, College Football Playoff",
    "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-utah-vs-miami-college-football-playoff/",
@@ -210,6 +218,14 @@
    "published": "2026-12-30T21:27:17+00:00"
   },
   {
+   "sport": "NFL",
+   "title": "Packers LB Zaire Franklin fined $17,911 for play that injured Bears RB Kyle Monangai",
+   "link": "https://www.nytimes.com/athletic/7899080/2026/12/30/zaire-franklin-kyle-monangai-injury-packers-bears/",
+   "source": "The Athletic",
+   "summary": "Franklin's fine is in line with the typical punishment for unnecessary roughness penalties. He will not face a suspension.",
+   "published": "2026-12-30T20:47:36+00:00"
+  },
+  {
    "sport": "NBA",
    "title": "Today's top games to watch, best bets, odds: Miami vs. Utah CFP Quarterfinal, Knicks vs. Jazz and more",
    "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-miami-vs-utah-cfp-quarterfinal-knicks-vs-jazz-and-more/",
@@ -240,136 +256,36 @@
    "source": "CBS Sports",
    "summary": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
    "published": "2026-12-30T17:03:06+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "What's next for Warriors, Wizards after blockbuster Anthony Davis trade?",
-   "link": "https://www.cbssports.com/nba/news/anthony-davis-trade-whats-next-warriors-wizards/",
-   "source": "CBS Sports",
-   "summary": "Thanks to an early execution, both teams now have more than a month to keep making moves before the trade deadline",
-   "published": "2026-12-30T16:30:13+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Use Caesars promo code CBSSPORTSBR250 to get $250 bonus bets on Wednesday NBA player props, picks, predictions",
-   "link": "https://www.cbssports.com/betting/news/use-caesars-promo-code-cbssportsbr250-to-get-250-bonus-bets-wednesday-nba-player-props-picks-predictions/",
-   "source": "CBS Sports",
-   "summary": "We go over the best player prop bets for Wednesday's NBA games using insights from the SportsLine model",
-   "published": "2026-12-30T16:29:39+00:00"
   }
  ],
  "videos": [
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "4VxGk_zE2VA",
-   "title": "TOP 10 DEFENSIVE PLAYS OF 2026 🔒",
-   "published": "2026-12-30T21:45:41+00:00"
+   "id": "gemiy0LiVR0",
+   "title": "WIZARDS at RAPTORS | FULL GAME HIGHLIGHTS | December 30, 2026",
+   "published": "2026-12-31T03:26:44+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "tFPtmBs9w0o",
-   "title": "TOP 10 HANDLES OF 2026 🍿",
-   "published": "2026-12-30T17:53:24+00:00"
+   "id": "lFfoPahCnVA",
+   "title": "Tatum Beat THREE Defenders, Knew Hauser Was Cash Before It Even Went In 🤯🔥",
+   "published": "2026-12-31T03:25:31+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "L_01MQ8irs0",
-   "title": "We’ve got a pretty good idea by Year 24 😂 Happy 42nd birthday to LeBron!",
-   "published": "2026-12-30T17:52:25+00:00"
+   "id": "NQHfXD-MYtw",
+   "title": "Jaylen Brown Had NO BUSINESS Making This Shot… 😳🔥",
+   "published": "2026-12-31T03:22:03+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "chPXn0DtmLQ",
-   "title": "42 years ago today, LeBron James was born...Happy birthday, LeBron 🎂",
-   "published": "2026-12-30T17:52:10+00:00"
-  },
-  {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "DIq2UlLn22w",
-   "title": "Week 17 Playoff Bracket Revealed: Who’s In, Who’s out according to Next Gen Stats",
-   "published": "2026-12-31T00:13:12+00:00"
-  },
-  {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "yTMu7CNOitw",
-   "title": "Not George Kittle saying Dodge twice 😅 #probowlgames",
-   "published": "2026-12-30T23:00:17+00:00"
-  },
-  {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "J-m-2Mg14aE",
-   "title": "Week 16 Mic'd Up! \"This is your show\" | Game Day All Access",
-   "published": "2026-12-30T22:16:31+00:00"
-  },
-  {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "GWCpW2oaWpM",
-   "title": "Buffalo Bills vs Miami Dolphins | 2026 Week 17 Game Preview",
-   "published": "2026-12-30T22:00:33+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "0mVk4xpkgUw",
-   "title": "Rashford Finishes BEAUTIFUL Man Utd Move! 🔥",
-   "published": "2026-12-31T00:09:30+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "aFv4kBudQSc",
-   "title": "Calvert-Lewin: Expert Number 9️⃣",
-   "published": "2026-12-30T18:01:02+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "GobqvsWhBGs",
-   "title": "Man Utd Football Straight From Rio de Janeiro 🇧🇷",
-   "published": "2026-12-30T16:01:26+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "0GxMHQ4_jzY",
-   "title": "Keep An Eye On Aaron Ramsey 👀",
-   "published": "2026-12-30T12:21:25+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "21Jeg93h_-4",
-   "title": "Miami vs. Utah: Who has the edge to reach the Semifinals? | Countdown to CFP Quarterfinals",
-   "published": "2026-12-31T00:33:10+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "XdccEQ7s0AU",
-   "title": "Hour 4: Callers!",
-   "published": "2026-12-31T00:28:41+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "NAUhYUKqjzY",
-   "title": "He was heated 😬",
-   "published": "2026-12-31T00:10:27+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "oawvZAi7_pg",
-   "title": "Pete Thamel reports Legree will be a \"coveted commodity\" in the transfer portal 👀",
-   "published": "2026-12-31T00:10:13+00:00"
+   "id": "azkvUkoa2Kw",
+   "title": "PELICANS at PISTONS | FULL GAME HIGHLIGHTS | December 30, 2026",
+   "published": "2026-12-31T02:44:59+00:00"
   }
  ]
 }
