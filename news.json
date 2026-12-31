@@ -1,291 +1,305 @@
 {
- "updated": "2026-12-31T13:57:57.098491+00:00",
+ "updated": "2026-12-31T21:13:43.519549+00:00",
  "items": [
   {
-   "sport": "Soccer",
-   "title": "Teen phenom Max Dowman commits to Arsenal with long-term contract",
-   "link": "https://www.cbssports.com/soccer/news/teen-phenom-max-dowman-commits-to-arsenal-with-long-term-contract/",
-   "source": "CBS Sports",
-   "summary": "Dowman, one of soccer's outstanding young prospects, has signed a senior contract on his 17th birthday that could keep him at Arsenal until 2031",
-   "published": "2026-12-31T13:51:33+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
-   "link": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/",
-   "source": "CBS Sports",
-   "summary": "We have easy locks like Giannis Antetokounmpo and Jayson Tatum, but who else rounds out the field?",
-   "published": "2026-12-31T13:46:49+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "2027 NBA All-Star Game: Picking the full roster for the Western Conference",
-   "link": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-western-conference-picks/",
-   "source": "CBS Sports",
-   "summary": "Victor Wembanyama and Luka Dončić are easy; what should the rest of the field look like?",
-   "published": "2026-12-31T13:45:20+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Utah rallies past Miami in Fiesta Bowl to reach CFP semifinals; NFL Week 17 expert picks",
-   "link": "https://www.cbssports.com/college-football/news/utah-rallies-past-miami-in-fiesta-bowl-to-reach-cfp-semifinals-nfl-week-17-expert-picks/",
-   "source": "CBS Sports",
-   "summary": "Plus, we have CFP quarterfinal previews for New Year's Day",
-   "published": "2026-12-31T13:42:17+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Giants pursued Daniel Jones reunion before Falcons elevated him to active roster: Source",
-   "link": "https://www.nytimes.com/athletic/7900566/2026/12/31/giants-daniel-jones-qb-reunion-falcons/",
+   "sport": "College Football",
+   "title": "Entire Nebraska, Florida teams penalized after scuffle spills out onto ReliaQuest Bowl field",
+   "link": "https://www.nytimes.com/athletic/7901224/2026/12/31/nebraska-florida-reliaquest-bowl-scuffle-penalized/",
    "source": "The Athletic",
-   "summary": "Jones declined the Giants’ interest and elected to stick with the Falcons.",
-   "published": "2026-12-31T13:35:55+00:00"
+   "summary": "The Huskers scored 14 points in the final 3:13 of game time to beat the No. 19 Gators after a fourth-quarter scuffle broke out in Tampa.",
+   "published": "2026-12-31T21:10:37+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Wizards have so far been unable to expand Anthony Davis trade with Warriors",
+   "link": "https://www.nytimes.com/athletic/7900797/2026/12/31/wizards-warriors-trade-draymond-green-anthony-davis-status/",
+   "source": "The Athletic",
+   "summary": "Washington has attempted to expand the deal with the Warriors but have been unsuccessful so far.",
+   "published": "2026-12-31T20:58:13+00:00"
   },
   {
    "sport": "Soccer",
-   "title": "Mackay brought belief back to Blackburn",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6gmm84yxd83o?at_medium=RSS&at_campaign=rss",
+   "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "BBC Radio Lancashire's Andy Bayes reflects on the life of ex-Blackburn Rovers manager Don Mackay, who has died aged 86.",
-   "published": "2026-12-31T13:25:23+00:00"
+   "summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
+   "published": "2026-12-31T20:39:11+00:00"
   },
   {
    "sport": "NBA",
-   "title": "How will Anthony Davis fit with Steph Curry and the Warriors? Let's go by the numbers",
-   "link": "https://www.nytimes.com/athletic/7900070/2026/12/31/anthony-davis-steph-curry-draymond-green-trade-fit-warriors-wizards/",
-   "source": "The Athletic",
-   "summary": "Adding Anthony Davis to the Warriors' starting five could make Golden State a contender again.",
-   "published": "2026-12-31T12:51:11+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Most important NFL Week 17 games: NFC East, AFC wild card battles take center stage",
-   "link": "https://www.cbssports.com/nfl/news/most-important-nfl-week-17-games-nfc-east-afc-wild-card/",
+   "title": "Today's top games to watch, best bets, odds: Bengals vs Ravens TNF, Texas Bowl, Winter Classic and more",
+   "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-bengals-vs-ravens-tnf-texas-bowl-winter-classic-and-more/",
    "source": "CBS Sports",
-   "summary": "The Commanders can put pressure on the injured Giants with a win over the Jaguars on Saturday",
-   "published": "2026-12-31T12:49:43+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "'Make or break' - Championship transfer window preview",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "BBC Sport correspondents covering all 24 clubs in the Championships discuss their hopes and fears leading into the January transfer window.",
-   "published": "2026-12-31T12:49:00+00:00"
+   "summary": "Find best bets and props for the biggest games in sports on New Year's Eve from the SportsLine Projection Model and top CBS Sports experts",
+   "published": "2026-12-31T20:36:17+00:00"
   },
   {
    "sport": "NFL",
-   "title": "Week 17 Super Bowl stock report: Chiefs build compelling resume with win over 49ers, Broncos' luck runs out",
-   "link": "https://www.cbssports.com/nfl/news/week-17-super-bowl-stock-report-chiefs-over-49ers-broncos-luck-runs-out/",
+   "title": "Today's top games to watch, best bets, odds: Bengals vs Ravens TNF, Texas Bowl, Winter Classic and more",
+   "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-bengals-vs-ravens-tnf-texas-bowl-winter-classic-and-more/",
    "source": "CBS Sports",
-   "summary": "We assess the NFL title race after Week 16 and identify four upcoming games that could reshape the Super Bowl picture",
-   "published": "2026-12-31T12:48:57+00:00"
+   "summary": "Find best bets and props for the biggest games in sports on New Year's Eve from the SportsLine Projection Model and top CBS Sports experts",
+   "published": "2026-12-31T20:36:17+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "In Week 17, it wouldn't shock me if ... Rams keep playoff hopes alive, David Bailey makes history",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-17-wouldnt-shock-me-rams-playoff-hopes-david-bailey-history/",
+   "sport": "College Football",
+   "title": "Today's top games to watch, best bets, odds: Bengals vs Ravens TNF, Texas Bowl, Winter Classic and more",
+   "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-bengals-vs-ravens-tnf-texas-bowl-winter-classic-and-more/",
    "source": "CBS Sports",
-   "summary": "From more playoff jockeying to some standout performances, Week 17 has the chance to surprise us",
-   "published": "2026-12-31T12:47:29+00:00"
+   "summary": "Find best bets and props for the biggest games in sports on New Year's Eve from the SportsLine Projection Model and top CBS Sports experts",
+   "published": "2026-12-31T20:36:17+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "2027 New Year's resolutions for every NFL team: Super Bowl or bust for 49ers, Cowboys need overhaul",
-   "link": "https://www.cbssports.com/nfl/news/2027-new-years-resolutions-nfl-team-super-bowl-49ers-cowboys/",
+   "sport": "College Football",
+   "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+   "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
    "source": "CBS Sports",
-   "summary": "The biggest goal for all 32 franchises as they flip the calendar",
-   "published": "2026-12-31T12:45:58+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Arsenal's Dowman signs first professional contract",
-   "link": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
-   "published": "2026-12-31T12:01:21+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "NFL Week 17 chaos guide: Results that would make Week 18 must-see",
-   "link": "https://www.nytimes.com/athletic/7898672/2026/12/31/nfl-week-17-chaos-guide-the-results-that-would-make-week-18-must-see/",
-   "source": "The Athletic",
-   "summary": "The entire NFL playoff field could be set after Week 17. Here are the results to root for to prevent that.",
-   "published": "2026-12-31T12:00:53+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Man Utd have clicked under Pochettino - Mainoo",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
-   "published": "2026-12-31T12:00:37+00:00"
+   "summary": "The full schedule for the 2026-27 college football bowl season",
+   "published": "2026-12-31T20:31:10+00:00"
   },
   {
    "sport": "NBA",
-   "title": "This Week in Sports Trivia: Dec. 31, 2026",
-   "link": "https://www.nytimes.com/athletic/7898603/2026/12/31/this-week-in-sports-trivia-december-31-2026/",
-   "source": "The Athletic",
-   "summary": "How closely were you following the sports news this week? Find out and test your knowledge by taking The Athletic's weekly quiz.",
-   "published": "2026-12-31T12:00:17+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "This Week in Sports Trivia: Dec. 31, 2026",
-   "link": "https://www.nytimes.com/athletic/7898603/2026/12/31/this-week-in-sports-trivia-december-31-2026/",
-   "source": "The Athletic",
-   "summary": "How closely were you following the sports news this week? Find out and test your knowledge by taking The Athletic's weekly quiz.",
-   "published": "2026-12-31T12:00:17+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "This Week in Sports Trivia: Dec. 31, 2026",
-   "link": "https://www.nytimes.com/athletic/7898603/2026/12/31/this-week-in-sports-trivia-december-31-2026/",
-   "source": "The Athletic",
-   "summary": "How closely were you following the sports news this week? Find out and test your knowledge by taking The Athletic's weekly quiz.",
-   "published": "2026-12-31T12:00:17+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Utah championship doubts have always been real. It's time to believe the Utes belong",
-   "link": "https://www.nytimes.com/athletic/7900403/2026/12/31/utah-cfp-national-title-miami/",
-   "source": "The Athletic",
-   "summary": "Utah is no stranger to big postseason wins. This time, though, the Utes' journey will continue toward the big one.",
-   "published": "2026-12-31T11:27:13+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Is the Peach Bowl a Georgia home game? Bulldogs have proximity and familiarity advantage vs. BYU",
-   "link": "https://www.nytimes.com/athletic/7899758/2026/12/31/georgia-byu-peach-bowl-mercedes-benz/",
-   "source": "The Athletic",
-   "summary": "Regardless of which team the crowd will favor, Bulldogs players could benefit from their experience in the stadium.",
-   "published": "2026-12-31T11:25:29+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Portal Buzz: How the PCSA will affect the transfer market, plus a lackluster QB crop",
-   "link": "https://www.nytimes.com/athletic/7898519/2026/12/31/college-football-transfer-portal-qbs-pcsa/",
-   "source": "The Athletic",
-   "summary": "Will the extended portal window create a second wave of transfers? Will more players sign multiyear contracts?",
-   "published": "2026-12-31T11:08:00+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "What were the most-read Scottish sport stories of 2026?",
-   "link": "https://www.bbc.co.uk/sport/articles/cxddd927jg13o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "With a packed year for Scottish sport coming to an end, BBC Scotland looks back at our most-read stories of 2026.",
-   "published": "2026-12-31T11:04:13+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Dante Moore is back. Kenny Minchey isn’t. Where all Power 4 teams stand at quarterback",
-   "link": "https://www.nytimes.com/athletic/7894406/2026/12/31/college-football-transfer-portal-quarterbacks-power-4/",
-   "source": "The Athletic",
-   "summary": "The crop of available quarterbacks isn't as strong as last season, but there are a lot of teams that need to find a starting signal caller.",
-   "published": "2026-12-31T11:02:27+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Everything we learned from DJ Moore’s touchdown catch against the Broncos",
-   "link": "https://www.nytimes.com/athletic/7898035/2026/12/31/broncos-bills-dj-moore-brandon-jones-coverage/",
-   "source": "The Athletic",
-   "summary": "Denver's coverage on a late Buffalo touchdown pass generated spirited social media discussion. When we do that in good faith, we all learn.",
-   "published": "2026-12-31T11:00:48+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Does Notre Dame's hyper-efficient offense have a championship gear? It's time to find out",
-   "link": "https://www.nytimes.com/athletic/7899479/2026/12/31/notre-dame-offense-mike-denbrock-cj-carr/",
-   "source": "The Athletic",
-   "summary": "Notre Dame’s offense hasn’t needed to pitch a perfect game to make the CFP. But the Irish might need one to win it.",
-   "published": "2026-12-31T11:00:25+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Should Draymond Green join LeBron James in Philly? Here are the pros and cons",
-   "link": "https://www.nytimes.com/athletic/7900272/2026/12/31/draymond-green-76ers-philadelphia-lebron-buyout-analysis/",
-   "source": "The Athletic",
-   "summary": "James said Green would be \"an asset to any team\" trying to win a title.",
-   "published": "2026-12-31T10:59:12+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Can Utah go 16-0? How it's tackling a CFP grind past Utes greats didn't get the chance to",
-   "link": "https://www.nytimes.com/athletic/7900094/2026/12/31/utah-undefeated-fiesta-bowl-cfp-miami/",
-   "source": "The Athletic",
-   "summary": "Utah is the only unbeaten team at 14-0 after its Fiesta Bowl triumphant. Here's how it's managing a season unlike any other it's had before.",
-   "published": "2026-12-31T10:55:34+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Victor Wembanyama's remarkable 2026: Remembering the Spurs star's top moments",
-   "link": "https://www.nytimes.com/athletic/7899713/2026/12/31/victor-wembanyama-spurs-2026-moments/",
-   "source": "The Athletic",
-   "summary": "The evolution of Wembanyama as an NBA superstar can be traced in 15 moments through the 2026 calendar year.",
-   "published": "2026-12-31T10:52:17+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "CBS marks 58-year Sun Bowl tradition as No. 15 UCLA meets depleted SMU on New Year's Eve: Odds, prediction",
-   "link": "https://www.cbssports.com/betting/news/cbs-marks-58-year-sun-bowl-tradition-as-no-15-ucla-meets-depleted-smu-on-new-years-eve-odds-prediction/",
+   "title": "Use Caesars promo code CBSSPORTSBR250 to get $250 bonus bets on NBA player props, New Year's Eve picks",
+   "link": "https://www.cbssports.com/betting/news/use-caesars-promo-code-cbssportsbr250-to-get-250-bonus-bets-on-nba-player-props-new-years-eve-picks/",
    "source": "CBS Sports",
-   "summary": "Quarterback Kevin Jennings is questionable for the Mustangs, who will be without several top offensive weapons regardless vs. the solidly favored Bruins on Thursday",
-   "published": "2026-12-31T10:14:14+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Maguire penalty award at Arsenal was incorrect - panel",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
-   "published": "2026-12-31T10:02:13+00:00"
+   "summary": "We go over the best player prop bets for Thursday's NBA games using insights from the SportsLine model",
+   "published": "2026-12-31T20:23:09+00:00"
   },
   {
    "sport": "NBA",
-   "title": "The best sporting events we watched in 2026, from the Olympics to NBA Finals",
-   "link": "https://www.nytimes.com/athletic/7865994/2026/12/31/best-sports-games-2026-knicks-olympics-world-cup/",
-   "source": "The Athletic",
-   "summary": "Curses were broken. First-time champs were crowned. There was a World Cup and the Winter Olympics. It was an exceptional year for sports.",
-   "published": "2026-12-31T10:00:04+00:00"
+   "title": "Lakers' $12.5 billion sale moves closer to completion with signing of definitive purchase agreement",
+   "link": "https://www.cbssports.com/nba/news/lakers-sale-ownership-josh-kushner-bob-iger-mark-walter-jeanie-buss/",
+   "source": "CBS Sports",
+   "summary": "An NBA vote on whether to formally approve the sale is slated for early 2027",
+   "published": "2026-12-31T20:11:54+00:00"
   },
   {
    "sport": "Soccer",
-   "title": "Oxford appoint Appleton as interim head coach",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6899g1g44zpo?at_medium=RSS&at_campaign=rss",
+   "title": "Everton to open talks with Espanyol striker Fernandez",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "Oxford United appoint former boss Michael Appleton as their interim head coach.",
-   "published": "2026-12-31T09:37:39+00:00"
+   "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+   "published": "2026-12-31T20:03:49+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Where to watch Notre Dame vs. Iowa: TV channel, kickoff time, odds, prediction for 2027 Cotton Bowl",
+   "link": "https://www.cbssports.com/college-football/news/notre-dame-iowa-where-to-watch-tv-channel-stream-kickoff-time-cotton-bowl-2027/",
+   "source": "CBS Sports",
+   "summary": "A showdown featuring two elite defenses goes down at AT&T Stadium in the College Football Playoff quarterfinals on New Year's Day",
+   "published": "2026-12-31T19:52:24+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Black football pioneer Stacey dies aged 82",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
+   "published": "2026-12-31T19:48:17+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "How does Jake Dickert's absence impact Wake Forest vs. Texas? Betting experts are split",
+   "link": "https://www.nytimes.com/athletic/7901147/2026/12/31/jake-dickert-wake-forest-college-football-playoff/",
+   "source": "The Athletic",
+   "summary": "This isn't the first time a head coach has left one school for another in the middle of the postseason. Here's how the market is reacting.",
+   "published": "2026-12-31T19:47:54+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Where to watch Georgia vs. BYU: TV channel, kickoff time, odds, prediction for Peach Bowl",
+   "link": "https://www.cbssports.com/college-football/news/georgia-byu-where-to-watch-tv-channel-stream-kickoff-time-peach-bowl-2027/",
+   "source": "CBS Sports",
+   "summary": "The Bulldogs are looking to break a troubling quarterfinal trend against the Cougars",
+   "published": "2026-12-31T19:42:57+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Jeanie Buss will no longer be Lakers' governor. What that means for her and the team",
+   "link": "https://www.nytimes.com/athletic/7845454/2026/12/31/jeanie-buss-lakers-sale-governor-change/",
+   "source": "The Athletic",
+   "summary": "The sale will end nearly five decades of Buss family control over the Los Angeles Lakers.",
+   "published": "2026-12-31T19:12:10+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "The men's footballers who could be on the move in January",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+   "published": "2026-12-31T19:07:30+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Falcons release former first-round pick James Pearce Jr. after team altercation, per reports",
+   "link": "https://www.cbssports.com/nfl/news/falcons-release-rusher-james-pearce-jr-after-altercation/",
+   "source": "CBS Sports",
+   "summary": "A fight at practice with Za'Darius Smith and an eight-game suspension to start the 2026 season abruptly ended the former first-round pick's tenure in Atlanta",
+   "published": "2026-12-31T19:00:13+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Lakers sale to Kushner group advances as Jeanie Buss agrees to drop suit against family",
+   "link": "https://www.nytimes.com/athletic/7900780/2026/12/31/los-angeles-lakers-sale-agreement-kushner-buss-family/",
+   "source": "The Athletic",
+   "summary": "Josh Kushner, according to sources, will replace Buss as governor once the the NBA’s Board of Governors approves the deal.",
+   "published": "2026-12-31T18:29:33+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "The Bounce: Does NBA All-Star voting still make sense?",
+   "link": "https://www.nytimes.com/athletic/7900984/2026/12/31/nba-all-star-voting-the-bounce/",
+   "source": "The Athletic",
+   "summary": "Zach Harper catches you up on the latest NBA news in our newsletter.",
+   "published": "2026-12-31T18:15:55+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "A year to forget for Italian soccer: Leadership turmoil, World Cup heartbreak, new hopes",
+   "link": "https://www.cbssports.com/soccer/news/a-year-to-forget-for-italian-soccer-leadership-turmoil-world-cup-heartbreak-new-hopes/",
+   "source": "CBS Sports",
+   "summary": "Italy missed a third straight World Cup but also faced multiple challenges off the pitch",
+   "published": "2026-12-31T17:46:38+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "New Year's resolutions for every college football team ranked in the final CFP Top 25 heading into 2027",
+   "link": "https://www.cbssports.com/college-football/news/college-football-new-year-resolutions-every-team-2027/",
+   "source": "CBS Sports",
+   "summary": "Every squad's primary focus approaching the transfer portal cycle and a busy offseason",
+   "published": "2026-12-31T17:43:11+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Texas A&M QB Marcel Reed expected to enter transfer portal after disappointing 2026",
+   "link": "https://www.cbssports.com/college-football/news/marcel-reed-transfer-portal-texas-a-m/",
+   "source": "CBS Sports",
+   "summary": "Reed was a three-year starter for the Aggies and took them to the College Football Playoff in 2025",
+   "published": "2026-12-31T17:30:17+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Football Daily",
+   "link": "https://www.bbc.co.uk/sounds/play/m0035ynj?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Rick & Lloyd ask an ex-player, a journalist, and a tactics analyst for their predictions.",
+   "published": "2026-12-31T17:26:00+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "January transfer window preview: Antonio Nusa and Folarin Balogun, plus Arsenal, Manchester United and more",
+   "link": "https://www.cbssports.com/soccer/news/january-transfer-window-preview-antonio-nusa-folarin-balogun-arsenal-manchester-united/",
+   "source": "CBS Sports",
+   "summary": "With the calendar about to flip to January, the soccer world is about to go shopping. Here's what we're hearing on the latest January transfer rumors",
+   "published": "2026-12-31T17:25:07+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL on CBS breaks nearly 20-year-old record: Chiefs-49ers game becomes most-watched Sunday game in NFL history",
+   "link": "https://www.cbssports.com/nfl/news/cbs-breaks-nearly-20-year-old-record-chiefs-49ers-most-watched-sunday-game-history/",
+   "source": "CBS Sports",
+   "summary": "More than 34 million viewers tuned in to see Kansas City's defense shut down Brock Purdy, eclipsing a regular-season benchmark set by the Patriots and Cowboys in 2007",
+   "published": "2026-12-31T17:23:03+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Falcons release James Pearce Jr. after multiple fights with teammate Za’Darius Smith",
+   "link": "https://www.nytimes.com/athletic/7900922/2026/12/31/falcons-james-pearce-suspension-saints-discipline/",
+   "source": "The Athletic",
+   "summary": "Pearce has refused multiple requests to speak to the media since returning from his suspension in November.",
+   "published": "2026-12-31T17:21:09+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Ravens-Bengals, Baylor-Mizzou, more on New Year's Eve",
+   "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-ravens-bengals-baylor-mizzou-more-on-new-years-eve/",
+   "source": "CBS Sports",
+   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday's games",
+   "published": "2026-12-31T17:18:23+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "What to know for NFL's Week 17: Bengals-Ravens picks for New Year's Eve, plus Pro Bowl rosters",
+   "link": "https://www.cbssports.com/nfl/news/pick-six-bengals-ravens-picks-pro-bowl-rosters-week-17-what-to-know/",
+   "source": "CBS Sports",
+   "summary": "Here's everything you need to know about the NFL for Dec. 31",
+   "published": "2026-12-31T17:12:57+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Pro Bowl roster snubs: Panthers historic trio ignored; Jordan Love, rookies deserved more love",
+   "link": "https://www.cbssports.com/nfl/news/nfl-pro-bowl-roster-snubs-panthers-bryce-young-chuba-hubbard-rookies/",
+   "source": "CBS Sports",
+   "summary": "Carolina's high-powered trio got bypassed despite historic numbers, while passing leader Jordan Love was among several stars left off the revamped all-star celebration",
+   "published": "2026-12-31T17:06:53+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Seven bold soccer predictions for 2027: Ballon d'Or, Manchester City's future, Women's World Cup and more",
+   "link": "https://www.cbssports.com/soccer/news/seven-bold-soccer-predictions-for-2027-ballon-dor-manchester-city-womens-world-cup-and-more/",
+   "source": "CBS Sports",
+   "summary": "CBS Sports' soccer staff shares predictions for what the beautiful game will look like in 2027",
+   "published": "2026-12-31T17:05:55+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Use FanDuel promo code to get $150 bonus bets for NFL Ravens vs. Bengals, NFL Thursday Night Football",
+   "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-for-nfl-ravens-vs-bengals-nfl-thursday-night-football/",
+   "source": "CBS Sports",
+   "summary": "Sign up to wager on Thursday Night Football and more with the latest FanDuel promo code to get your bonus bets",
+   "published": "2026-12-31T17:03:09+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on December 31",
+   "link": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-for-top-online-betting-apps-sportsbooks-on-december-31/",
+   "source": "CBS Sports",
+   "summary": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+   "published": "2026-12-31T15:58:15+00:00"
   }
  ],
  "videos": [
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "vaqYq6vmN9k",
-   "title": "NBA's Nightly Recap | December 30, 2026",
-   "published": "2026-12-31T07:52:25+00:00"
+   "id": "OdMI3lB5rRE",
+   "title": "SPURS at HORNETS | FULL GAME HIGHLIGHTS | December 31, 2026",
+   "published": "2026-12-31T20:49:10+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "yt6l8w6Jea8",
-   "title": "Devin Booker on Staying Locked In When the Game Gets Tough",
-   "published": "2026-12-31T06:31:17+00:00"
+   "id": "NJ2vVraQ8nA",
+   "title": "Straight to the rim for Wemby 🫣",
+   "published": "2026-12-31T20:17:07+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "AGF-zIvNwKU",
-   "title": "EXTENDED: ROCKETS at WARRIORS | FULL GAME HIGHLIGHTS | December 30, 2026",
-   "published": "2026-12-31T06:28:13+00:00"
+   "id": "DAni9q2b1zg",
+   "title": "Schröder really wanted to win this jump ball vs Wemby 😂",
+   "published": "2026-12-31T19:15:17+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "BRN-g34ZldY",
-   "title": "NBA's Top 10 Plays of the Night | December 30, 2026",
-   "published": "2026-12-31T06:23:09+00:00"
+   "id": "qFd1tWmjm2o",
+   "title": "Wemby cuts to the rim and throws down the big one-hand jam 💪",
+   "published": "2026-12-31T19:12:09+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "9VEGGVt64U0",
+   "title": "Your 2027 NFC Pro Bowl Quarterbacks 💪",
+   "published": "2026-12-31T20:00:20+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "EpsvPki0CqQ",
+   "title": "Your 2027 AFC Pro Bowl Quarterbacks 😤",
+   "published": "2026-12-31T19:05:59+00:00"
   },
   {
    "sport": "NFL",
@@ -302,18 +316,25 @@
    "published": "2026-12-31T00:13:12+00:00"
   },
   {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "yTMu7CNOitw",
-   "title": "Not George Kittle saying Dodge twice 😅 #probowlgames",
-   "published": "2026-12-30T23:00:17+00:00"
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "wQEBT-MRuVk",
+   "title": "The BEST Premier League Goals Of 2026",
+   "published": "2026-12-31T18:01:27+00:00"
   },
   {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "J-m-2Mg14aE",
-   "title": "Week 16 Mic'd Up! \"This is your show\" | Game Day All Access",
-   "published": "2026-12-30T22:16:31+00:00"
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "GDzRMiNxU7s",
+   "title": "Use Your Last Chip Before They Reset! | FPL Podcast 2026/27",
+   "published": "2026-12-31T15:26:01+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "LQCWPySU9uU",
+   "title": "Liverpool Were One Step Ahead 👀",
+   "published": "2026-12-31T15:09:37+00:00"
   },
   {
    "sport": "Soccer",
@@ -323,53 +344,32 @@
    "published": "2026-12-31T12:00:24+00:00"
   },
   {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "t1tKs2NYfUo",
-   "title": "One Premier League Wonderkid For EVERY Position",
-   "published": "2026-12-31T11:16:45+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "RvCe0LTOcsw",
-   "title": "Wirtz Does The Ozil Bounce 🤤",
-   "published": "2026-12-31T09:00:37+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "Czmqy_hln3M",
-   "title": "EVERY Goal from Matchweek 18 | 2026/27 Premier League Highlights",
-   "published": "2026-12-31T01:17:30+00:00"
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "jf8UqnzQGs8",
+   "title": "ReliaQuest Bowl: Florida vs.  Nebraska | Full Game Highlights | ESPN College Football",
+   "published": "2026-12-31T20:59:07+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "t3yl7EyHQRM",
-   "title": "Will weather ruin Texas' chances against Wake Forest? 🌧️ #CFB #Texas #wakeforest  #CollegeFootball",
-   "published": "2026-12-31T13:30:38+00:00"
+   "id": "al6KQltNbf8",
+   "title": "Who will win Texas vs. Wake Forest? ‘I trust Gio Lopez more than I trust Arch’ - David | First Take",
+   "published": "2026-12-31T16:56:04+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "4kd2YVWfdU4",
-   "title": "Can BYU Shock Georgia? Breaking Down EVERY New Year's Day CFP Matchup!",
-   "published": "2026-12-31T13:00:15+00:00"
+   "id": "dNqP9GY9Dq4",
+   "title": "Paul Finebaum ‘feels that Notre Dame has all the pieces’ to potentially beat Georgia 👀 | First Take",
+   "published": "2026-12-31T16:32:06+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "0SQXC1-I8jk",
-   "title": "Utah advances to CFP Semifinals 🔥 + What went wrong for Miami? | SportsCenter",
-   "published": "2026-12-31T05:14:47+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "Ny36d5wxHJ0",
-   "title": "Respect 🤝",
-   "published": "2026-12-31T04:32:15+00:00"
+   "id": "sL1WDY-SdFs",
+   "title": "Will Utah win it all? 👀",
+   "published": "2026-12-31T15:40:24+00:00"
   }
  ]
 }
