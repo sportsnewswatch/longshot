@@ -1,6 +1,94 @@
 {
- "updated": "2027-01-02T05:03:41.192879+00:00",
+ "updated": "2027-01-02T13:08:31.785654+00:00",
  "items": [
+  {
+   "sport": "Soccer",
+   "title": "Benitez appointed as Ipswich boss",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.",
+   "published": "2027-01-02T12:48:39+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Fleetwood fired Neal for 'discriminatory behaviour'",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq988prwx7p4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "League Two club Fleetwood Town say they sacked midfielder Harrison Neal for \"alleged discriminatory behaviour\".",
+   "published": "2027-01-02T12:29:50+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Ipswich reject Forest's bid for defender Davis",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Ipswich Town reject Nottingham Forest's bid of more than £20m for defender Leif Davis.",
+   "published": "2027-01-02T11:11:40+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "NFL Week 17 schedule rankings: 5 weekend games that could decide this season's awards",
+   "link": "https://www.nytimes.com/athletic/7895351/2027/01/02/nfl-week-17-schedule-mvp-award-race/",
+   "source": "The Athletic",
+   "summary": "Several award races are close and competitive. Can Jaxon Smith-Njigba become the first wide receiver to win NFL MVP?",
+   "published": "2027-01-02T10:30:56+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "The Giants want Aaron Rodgers. Will he say yes?",
+   "link": "https://www.nytimes.com/athletic/7902750/2027/01/02/aaron-rodgers-giants-john-harbaugh-joe-schoen/",
+   "source": "The Athletic",
+   "summary": "It's not clear what Aaron Rodgers will decide to do, but the Giants are hoping he joins them in time for a playoff run.",
+   "published": "2027-01-02T10:00:30+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell.",
+   "published": "2027-01-02T09:26:07+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "What I’m Hearing: Cowboys’ frustrations with Pickens, Shedeur’s future, NFL coaching buzz",
+   "link": "https://www.nytimes.com/athletic/7902922/2027/01/02/nfl-news-rumors-pickens-shedeur-nfl-coaches/",
+   "source": "The Athletic",
+   "summary": "Plus, Mike McCarthy's path to a second season in Pittsburgh, the Saints' plans to reshuffle, and more.",
+   "published": "2027-01-02T07:00:22+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "published": "2027-01-02T06:37:08+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
+   "published": "2027-01-02T06:33:31+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Texas A&M QB Marcel Reed expected to enter transfer portal after disappointing 2026",
+   "link": "https://www.cbssports.com/college-football/news/marcel-reed-transfer-portal-texas-a-m/",
+   "source": "CBS Sports",
+   "summary": "Reed was a three-year starter for the Aggies and took them to the College Football Playoff in 2025",
+   "published": "2027-01-02T05:04:42+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "How to watch 2027 Rose Parade: Dolly Parton tribute, TV info after postponement",
+   "link": "https://www.nytimes.com/athletic/7898539/2027/01/02/rose-parade-2027-how-to-watch-tv-channel/",
+   "source": "The Athletic",
+   "summary": "After delays, the tradition continues: The 138th Rose Parade precedes the matchup between Texas and Wake Forest in the Rose Bowl.",
+   "published": "2027-01-02T05:01:14+00:00"
+  },
   {
    "sport": "NBA",
    "title": "Steve Kerr '100 percent on board' with Anthony Davis trade, but indebted to Draymond Green",
@@ -66,22 +154,6 @@
    "published": "2027-01-02T00:48:42+00:00"
   },
   {
-   "sport": "College Football",
-   "title": "Kirk Ferentz didn't need validation, but Iowa's CFP run proved his timeless formula still works",
-   "link": "https://www.cbssports.com/college-football/news/kirk-ferentz-iowa-cfp-run-timeless-formula-still-works/",
-   "source": "CBS Sports",
-   "summary": "A Cotton Bowl loss to Notre Dame ended an 11-win campaign, but reaching the College Football Playoff proved the Hawkeyes' old-school blueprint can still thrive in the modern era",
-   "published": "2027-01-02T00:47:51+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "CFP quarterfinal winners and losers: Mother Nature created a mess for Rose Bowl fans",
-   "link": "https://www.nytimes.com/athletic/7902845/2027/01/01/college-football-playoff-winners-losers-quarterfinals/",
-   "source": "The Athletic",
-   "summary": "Plus: The Big Ten's very bad year ended with one fake punt too many.",
-   "published": "2027-01-02T00:47:04+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Warriors GM Mike Dunleavy goes scorched earth on Kristaps Porziņģis: 'He left us high and dry'",
    "link": "https://www.cbssports.com/nba/news/warriors-mike-dunleavy-kristaps-porzingis/",
@@ -91,10 +163,18 @@
   },
   {
    "sport": "Soccer",
+   "title": "Cesc Fabregas: Arsenal, Chelsea & his managerial ambitions",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pvfhf4?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "How was it leaving La Masia for London at 16, and where did he play his best football?",
+   "published": "2027-01-02T00:00:00+00:00"
+  },
+  {
+   "sport": "Soccer",
    "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
    "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
-   "summary": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+   "summary": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
    "published": "2027-01-01T23:51:39+00:00"
   },
   {
@@ -106,52 +186,12 @@
    "published": "2027-01-01T23:22:13+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
-   "published": "2027-01-01T23:17:56+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "My family received death threats - Calvert-Lewin",
-   "link": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
-   "published": "2027-01-01T23:00:55+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Everton have been in more difficult positions before - Moyes",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the…",
-   "published": "2027-01-01T22:55:23+00:00"
-  },
-  {
    "sport": "NFL",
    "title": "Lions LB Jack Campbell says he has 'full movement and mobility in all extremities'",
    "link": "https://www.nytimes.com/athletic/7902773/2027/01/01/detroit-lions-jack-campbell-update-movement/",
    "source": "The Athletic",
    "summary": "Campbell's news comes exactly two months after he was left motionless in a game against Minnesota and hospitalized with a neck injury.",
    "published": "2027-01-01T22:53:54+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "I'm happy to have Calvert-Lewin - Farke",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
-   "published": "2027-01-01T22:46:49+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Leeds beat struggling Everton to jump into top four",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
-   "published": "2027-01-01T22:39:12+00:00"
   },
   {
    "sport": "NFL",
@@ -170,22 +210,6 @@
    "published": "2027-01-01T21:35:05+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "Giants claim QB Carson Wentz off waivers, place J.J. McCarthy on IR",
-   "link": "https://www.nytimes.com/athletic/7902426/2027/01/01/new-york-giants-carson-wentz-waivers-vikings/",
-   "source": "The Athletic",
-   "summary": "The Giants added Wentz after failing to convince Falcons quarterback Daniel Jones to return to New York.",
-   "published": "2027-01-01T21:18:36+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles",
-   "link": "https://www.cbssports.com/betting/news/nfl-odds-lines-spreads-picks-predictions-best-bets-today-week-17-2026/",
-   "source": "CBS Sports",
-   "summary": "SportsLine's advanced model has simulated every game on the Week 17 NFL schedule 10,000 times and locked in its NFL best bets today",
-   "published": "2027-01-01T21:16:39+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Warriors GM says Kristaps Porziņģis left team 'high and dry' with a 'lowbrow move'",
    "link": "https://www.nytimes.com/athletic/7902680/2027/01/01/warriors-gm-porzingis-comments-contract-health-nba/",
@@ -194,36 +218,12 @@
    "published": "2027-01-01T21:16:04+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "Jaguars vs. Commanders prediction: Washington chases playoff spot, can they pull off upset?",
-   "link": "https://www.cbssports.com/nfl/news/jaguars-vs-commanders-prediction-how-to-watch-washington-chases-playoff-spot/",
-   "source": "CBS Sports",
-   "summary": "The Jaguars look to remain perfect at home while the Commanders hope to catch the Giants in the NFC East",
-   "published": "2027-01-01T21:05:38+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
-   "published": "2027-01-01T20:17:58+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Will Warriors give Anthony Davis an extension? AD is not a 'rental,' GM says",
    "link": "https://www.nytimes.com/athletic/7902630/2027/01/01/warriors-anthony-davis-introduced-debut-nets-dunleavy/",
    "source": "The Athletic",
    "summary": "Davis, acquired for Draymond Green, Moses Moody and Kristaps Porziņģis, is expected to practice Friday.",
    "published": "2027-01-01T20:08:57+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
-   "published": "2027-01-01T19:08:26+00:00"
   },
   {
    "sport": "NBA",
@@ -262,30 +262,44 @@
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "Dy8fZYc3n64",
-   "title": "Anthony Davis's FULL Warriors Introductory Press Conference",
-   "published": "2027-01-01T21:28:50+00:00"
+   "id": "VLoOXjgOePA",
+   "title": "NBA's Nightly Recap | January 1, 2027",
+   "published": "2027-01-02T07:18:51+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "oWEhZ9YrVk4",
-   "title": "Anthony Davis is not taking any days off 🙌🤣",
-   "published": "2027-01-01T21:24:21+00:00"
+   "id": "0uOOv7e-21o",
+   "title": "EXTENDED: 76ERS at BUCKS | FULL GAME HIGHLIGHTS | January 1, 2027",
+   "published": "2027-01-02T06:21:50+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "kpEDjcxm1oo",
-   "title": "Anthony Davis is excited to be a Warrior and is ready to play ‼️👏",
-   "published": "2027-01-01T21:12:19+00:00"
+   "id": "z1h-OHoxeF8",
+   "title": "NBA's Top 10 Plays of the Night | January 1, 2027",
+   "published": "2027-01-02T06:21:39+00:00"
   },
   {
    "sport": "NBA",
    "channel": "NBA",
-   "id": "XFu-gdtSnwM",
-   "title": "Anthony Davis is excited to join the Warriors and play alongside Steph Curry ‼️🔥",
-   "published": "2027-01-01T21:11:26+00:00"
+   "id": "DhhcWHRK5S4",
+   "title": "Paul George was COOKING with 33 PTS vs Jazz | January 1, 2027",
+   "published": "2027-01-02T05:28:49+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "of14d0KUEPY",
+   "title": "What will Bill do this week?",
+   "published": "2027-01-02T00:00:27+00:00"
+  },
+  {
+   "sport": "NFL",
+   "channel": "NFL",
+   "id": "ztKce7TVeb8",
+   "title": "Every Pro Bowl Starter's Best Play of 2026 | NFL 2026 Season",
+   "published": "2027-01-01T22:00:09+00:00"
   },
   {
    "sport": "NFL",
@@ -302,18 +316,25 @@
    "published": "2027-01-01T20:00:29+00:00"
   },
   {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "t9srcx70uvU",
-   "title": "Sexy Dexy helped seal the AFC North title 💪",
-   "published": "2027-01-01T18:00:11+00:00"
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "PvtpbH3bwYY",
+   "title": "The BEST Premier League Saves Of 2026",
+   "published": "2027-01-02T10:01:34+00:00"
   },
   {
-   "sport": "NFL",
-   "channel": "NFL",
-   "id": "FpGkFSltLIA",
-   "title": "Cam vs. the Legion of Boom (Panthers vs. Seahawks 2014 NFC Divisional) | Throwback Game of the Week",
-   "published": "2027-01-01T17:00:14+00:00"
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "6iIutcjwwmw",
+   "title": "Bouncing It Over The Keeper 😲",
+   "published": "2027-01-02T08:01:38+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "channel": "Premier League",
+   "id": "NM6ff2JcyG4",
+   "title": "Winning 3-0 And STILL Defending Like This 👏",
+   "published": "2027-01-02T00:03:27+00:00"
   },
   {
    "sport": "Soccer",
@@ -323,53 +344,32 @@
    "published": "2027-01-01T18:23:12+00:00"
   },
   {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "TehOuwvx55Q",
-   "title": "Barcola's ELECTRIC Style ⚡️",
-   "published": "2027-01-01T17:31:34+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "_yNHva6MPSA",
-   "title": "How Well Does Elliot Stroud Know His Hull City Teammates? 🤔",
-   "published": "2027-01-01T16:01:33+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "channel": "Premier League",
-   "id": "zg4VWTLRZOo",
-   "title": "We Saw That, Erling 👀",
-   "published": "2027-01-01T14:18:06+00:00"
+   "sport": "College Football",
+   "channel": "ESPN College Football",
+   "id": "rQgMxlwHcgE",
+   "title": "Changed the momentum of the game",
+   "published": "2027-01-02T04:08:03+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "u9ZqmoDNgZI",
-   "title": "Marcus Freeman’s reaction 😅",
-   "published": "2027-01-01T21:01:10+00:00"
+   "id": "xW77WQyFDlA",
+   "title": "College Football Playoff STARS Are Stepping Up!",
+   "published": "2027-01-02T03:51:30+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "u2mFm5thW6I",
-   "title": "Iowa after the pick-six on Notre Dame 👀",
-   "published": "2027-01-01T21:00:27+00:00"
+   "id": "ge9sqyrSXTw",
+   "title": "🚨 Utah vs. Notre Dame Is SET! Georgia Awaits Rose Bowl Winner as ONE Spot Remains! | The Wrap Up",
+   "published": "2027-01-02T03:39:08+00:00"
   },
   {
    "sport": "College Football",
    "channel": "ESPN College Football",
-   "id": "t6PfH1EZPx8",
-   "title": "CFP Quarterfinal: Iowa vs. Notre Dame | Full Game Highlights | ESPN College Football",
-   "published": "2027-01-01T20:59:41+00:00"
-  },
-  {
-   "sport": "College Football",
-   "channel": "ESPN College Football",
-   "id": "atpAYcKqhpc",
-   "title": "Hazmat suits to brush the water 🤯",
-   "published": "2027-01-01T19:37:00+00:00"
+   "id": "k4ZOCB1aNAc",
+   "title": "Pat McAfee gives Gunner Stockton & Georgia their flowers after their CFP quarterfinal win over BYU 🤝",
+   "published": "2027-01-02T02:08:06+00:00"
   }
  ]
 }
