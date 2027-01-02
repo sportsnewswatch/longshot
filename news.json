@@ -1,21 +1,181 @@
 {
- "updated": "2027-01-01T21:36:25.916122+00:00",
+ "updated": "2027-01-02T05:03:41.192879+00:00",
  "items": [
   {
+   "sport": "NBA",
+   "title": "Steve Kerr '100 percent on board' with Anthony Davis trade, but indebted to Draymond Green",
+   "link": "https://www.nytimes.com/athletic/7903160/2027/01/01/steve-kerr-steph-curry-anthony-davis-trade-draymond-green-warriors/",
+   "source": "The Athletic",
+   "summary": "\"That part of the era is over and that’s sad, but this is life,\" the Warriors coach said.",
+   "published": "2027-01-02T04:35:26+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Georgia wasn't at its best against BYU. That's why it's still the national title favorite",
+   "link": "https://www.nytimes.com/athletic/7903100/2027/01/01/georgia-byu-peach-bowl-playoff-title-favorite/",
+   "source": "The Athletic",
+   "summary": "Kirby Smart's offense sputtered in the Peach Bowl, but the defense and special teams showed why the Bulldogs are the favorite to win it all.",
+   "published": "2027-01-02T03:00:34+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "The king didn't miss: Georgia handled BYU without it's 'A' game, and that's bad for the rest of the CFP field",
+   "link": "https://www.cbssports.com/college-football/news/georgia-byu-a-game-cfp-field/",
+   "source": "CBS Sports",
+   "summary": "The Bulldogs showed everyone why they are the consensus favorite to win the College Football Playoff National Championship later this month",
+   "published": "2027-01-02T02:56:22+00:00"
+  },
+  {
    "sport": "NFL",
-   "title": "Giants claim QB Carson Wentz off waivers from Vikings: Source",
+   "title": "Week 17 injury report: 49ers' Christian McCaffrey ruled out with kidney injury, Rams' Myles Garrett also out",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-17-injury-report-inactives-49ers-christian-mccaffrey-myles-garrett/",
+   "source": "CBS Sports",
+   "summary": "Here's a full breakdown of what players are out and who's questionable for the Week 17 slate",
+   "published": "2027-01-02T02:55:17+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "BYU played No. 1 Georgia, No. 2 Utah and No. 3 Notre Dame. The Bulldogs are different",
+   "link": "https://www.nytimes.com/athletic/7903077/2027/01/01/byu-georgia-notre-dame-utah-cfp/",
+   "source": "The Athletic",
+   "summary": "The Cougars are the only team in the country that has played the first three squads to make this year's CFP semifinals.",
+   "published": "2027-01-02T02:47:02+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Georgia star DT Elijah Griffin feared to have suffered season-ending injury in CFP win over BYU, per report",
+   "link": "https://www.cbssports.com/college-football/news/elijah-griffin-injury-update-georgia-lower-body-season-ending/",
+   "source": "CBS Sports",
+   "summary": "The sophomore defensive tackle may miss the rest of the College Football Playoff for the top-seeded Bulldogs",
+   "published": "2027-01-02T01:44:43+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "2026 College Football Playoff bracket: Schedule for field with scores, dates, kickoff times in quarterfinals",
+   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-quarterfinal-scores-2026-27/",
+   "source": "CBS Sports",
+   "summary": "How the 11 games of the 12-team College Football Playoff are set up as the postseason begins",
+   "published": "2027-01-02T01:11:14+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "College Football Playoff schedule: Bracket, scores, games, times, locations for 2026-27 CFP quarterfinals",
+   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-quarterfinals-scores-results-2026-27/",
+   "source": "CBS Sports",
+   "summary": "Breaking down the schedule for the 12-team College Football Playoff bracket",
+   "published": "2027-01-02T00:48:42+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "Kirk Ferentz didn't need validation, but Iowa's CFP run proved his timeless formula still works",
+   "link": "https://www.cbssports.com/college-football/news/kirk-ferentz-iowa-cfp-run-timeless-formula-still-works/",
+   "source": "CBS Sports",
+   "summary": "A Cotton Bowl loss to Notre Dame ended an 11-win campaign, but reaching the College Football Playoff proved the Hawkeyes' old-school blueprint can still thrive in the modern era",
+   "published": "2027-01-02T00:47:51+00:00"
+  },
+  {
+   "sport": "College Football",
+   "title": "CFP quarterfinal winners and losers: Mother Nature created a mess for Rose Bowl fans",
+   "link": "https://www.nytimes.com/athletic/7902845/2027/01/01/college-football-playoff-winners-losers-quarterfinals/",
+   "source": "The Athletic",
+   "summary": "Plus: The Big Ten's very bad year ended with one fake punt too many.",
+   "published": "2027-01-02T00:47:04+00:00"
+  },
+  {
+   "sport": "NBA",
+   "title": "Warriors GM Mike Dunleavy goes scorched earth on Kristaps Porziņģis: 'He left us high and dry'",
+   "link": "https://www.cbssports.com/nba/news/warriors-mike-dunleavy-kristaps-porzingis/",
+   "source": "CBS Sports",
+   "summary": "Porziņģis signed a $40 million contract extension with the Warriors before stepping away to focus on his health",
+   "published": "2027-01-02T00:06:26+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+   "published": "2027-01-01T23:51:39+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Lions' Jack Campbell provides notable update, says he's working to return from neck injury",
+   "link": "https://www.cbssports.com/nfl/news/lions-jack-campbell-neck-injury-update-full-mobility/",
+   "source": "CBS Sports",
+   "summary": "Campbell is two months removed from a scary in-game injury",
+   "published": "2027-01-01T23:22:13+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+   "published": "2027-01-01T23:17:56+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "My family received death threats - Calvert-Lewin",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+   "published": "2027-01-01T23:00:55+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Everton have been in more difficult positions before - Moyes",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the…",
+   "published": "2027-01-01T22:55:23+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Lions LB Jack Campbell says he has 'full movement and mobility in all extremities'",
+   "link": "https://www.nytimes.com/athletic/7902773/2027/01/01/detroit-lions-jack-campbell-update-movement/",
+   "source": "The Athletic",
+   "summary": "Campbell's news comes exactly two months after he was left motionless in a game against Minnesota and hospitalized with a neck injury.",
+   "published": "2027-01-01T22:53:54+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "I'm happy to have Calvert-Lewin - Farke",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
+   "published": "2027-01-01T22:46:49+00:00"
+  },
+  {
+   "sport": "Soccer",
+   "title": "Leeds beat struggling Everton to jump into top four",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "summary": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
+   "published": "2027-01-01T22:39:12+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Kevin Stefanski feels 'really comfortable' with Falcons' decision to release James Pearce Jr.",
+   "link": "https://www.nytimes.com/athletic/7902663/2027/01/01/falcons-james-pearce-zadarius-smith-kevin-stefanski/",
+   "source": "The Athletic",
+   "summary": "Pearce was cut Thursday after he fought teammate Za’Darius Smith twice on Wednesday.",
+   "published": "2027-01-01T21:35:30+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Giants claim Carson Wentz off waivers: New York adds QB depth behind Jameis Winston",
+   "link": "https://www.cbssports.com/nfl/news/giants-claims-carson-wentz-off-waivers-new-york-qb-depth-jameis-winston/",
+   "source": "CBS Sports",
+   "summary": "The Giants chose Wentz over Aaron Rodgers as their depth chart option behind Jameis Winston after injuries to Jaxon Dart, J.J. McCarthy",
+   "published": "2027-01-01T21:35:05+00:00"
+  },
+  {
+   "sport": "NFL",
+   "title": "Giants claim QB Carson Wentz off waivers, place J.J. McCarthy on IR",
    "link": "https://www.nytimes.com/athletic/7902426/2027/01/01/new-york-giants-carson-wentz-waivers-vikings/",
    "source": "The Athletic",
    "summary": "The Giants added Wentz after failing to convince Falcons quarterback Daniel Jones to return to New York.",
    "published": "2027-01-01T21:18:36+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Big Ten's CFP title streak is over, but don't shovel dirt on the conference just yet",
-   "link": "https://www.cbssports.com/college-football/news/big-ten-cfp-title-streak-dont-shovel-dirt-on-conference-yet/",
-   "source": "CBS Sports",
-   "summary": "For the first time since 2022, a team outside the Big Ten will win the national championship",
-   "published": "2027-01-01T21:17:13+00:00"
   },
   {
    "sport": "NFL",
@@ -42,62 +202,6 @@
    "published": "2027-01-01T21:05:38+00:00"
   },
   {
-   "sport": "College Football",
-   "title": "Notre Dame vs. Utah: Sugar Bowl preview as (3) Irish, (2) Utes get set for heavyweight clash in CFP semifinals",
-   "link": "https://www.cbssports.com/college-football/news/notre-dame-utah-sugar-bowl-2027-preview-odds-college-football-playoff-semifinals/",
-   "source": "CBS Sports",
-   "summary": "The College Football Playoff semifinal will send either Utah or Notre Dame to the CFP National Championship on Jan. 25",
-   "published": "2027-01-01T21:00:14+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "Georgia vs. BYU prediction, pick, odds, spread: Top-seeded Bulldogs draw Cougars in Peach Bowl",
-   "link": "https://www.cbssports.com/college-football/news/georgia-byu-prediction-picks-odds-peach-bowl-cfp-quarterfinal-2026/",
-   "source": "CBS Sports",
-   "summary": "(1) Georgia takes on (8) BYU in Atlanta with a trip to the College Football Playoff semifinals on the line",
-   "published": "2027-01-01T20:54:03+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "CFP semifinals first look: What to know about Notre Dame vs. Utah in the Sugar Bowl",
-   "link": "https://www.nytimes.com/athletic/7902586/2027/01/01/cfp-bracket-semifinals-schedule-bowls/",
-   "source": "The Athletic",
-   "summary": "The first CFP semifinal is set with Utah taking on Notre Dame on Jan. 15. The Orange Bowl semifinal will be finalized Saturday.",
-   "published": "2027-01-01T20:53:43+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "College Football Playoff schedule: Bracket, scores, games, times, locations for 2026-27 CFP quarterfinals",
-   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-quarterfinals-scores-results-2026-27/",
-   "source": "CBS Sports",
-   "summary": "Breaking down the schedule for the 12-team College Football Playoff bracket",
-   "published": "2027-01-01T20:44:22+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "2026 College Football Playoff bracket: Schedule for field with scores, dates, kickoff times in quarterfinals",
-   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-quarterfinal-scores-2026-27/",
-   "source": "CBS Sports",
-   "summary": "How the 11 games of the 12-team College Football Playoff are set up as the postseason begins",
-   "published": "2027-01-01T20:42:00+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "What's next for Iowa? Hawkeyes return key stars, but may face tougher path to CFP in 2027",
-   "link": "https://www.cbssports.com/college-football/news/iowa-whats-next-college-football-playoff-loss-notre-dame/",
-   "source": "CBS Sports",
-   "summary": "The Hawkeyes gave Notre Dame all it could handle in the CFP quarterfinals and will get a number of key players back, but a challenging 2027 schedule awaits",
-   "published": "2027-01-01T20:41:50+00:00"
-  },
-  {
-   "sport": "College Football",
-   "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-   "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-   "source": "CBS Sports",
-   "summary": "The full schedule for the 2026-27 college football bowl season",
-   "published": "2027-01-01T20:41:11+00:00"
-  },
-  {
    "sport": "Soccer",
    "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
@@ -106,28 +210,12 @@
    "published": "2027-01-01T20:17:58+00:00"
   },
   {
-   "sport": "NFL",
-   "title": "Bears TE Sam Roush played with lacerated kidney vs. Packers in Week 16, placed on injured reserve",
-   "link": "https://www.cbssports.com/nfl/news/bears-te-sam-roush-lacerated-kidney-packers-week-16-injured-reserve/",
-   "source": "CBS Sports",
-   "summary": "Chicago's rookie third-round tight end powered through a serious injury before being placed on injured reserve",
-   "published": "2027-01-01T20:10:52+00:00"
-  },
-  {
    "sport": "NBA",
-   "title": "Warriors introduce Anthony Davis, who is expected to debut Saturday vs. Nets",
+   "title": "Will Warriors give Anthony Davis an extension? AD is not a 'rental,' GM says",
    "link": "https://www.nytimes.com/athletic/7902630/2027/01/01/warriors-anthony-davis-introduced-debut-nets-dunleavy/",
    "source": "The Athletic",
    "summary": "Davis, acquired for Draymond Green, Moses Moody and Kristaps Porziņģis, is expected to practice Friday.",
    "published": "2027-01-01T20:08:57+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Lions coach Dan Campbell says Jahmyr Gibbs is 'good to go' for NFC North showdown vs. Bears",
-   "link": "https://www.cbssports.com/nfl/news/lions-coach-dan-campbell-jahmyr-gibbs-good-to-go-nfc-north-bears/",
-   "source": "CBS Sports",
-   "summary": "Gibbs sat out Thursday's practice but Detroit's head coach said it was just precautionary",
-   "published": "2027-01-01T19:13:22+00:00"
   },
   {
    "sport": "Soccer",
@@ -136,54 +224,6 @@
    "source": "BBC Sport",
    "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
    "published": "2027-01-01T19:08:26+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Bears to put Sam Roush on IR after TE played through lacerated kidney in win vs. Packers",
-   "link": "https://www.nytimes.com/athletic/7902509/2027/01/01/chicago-bears-sam-roush-lacerated-kidney/",
-   "source": "The Athletic",
-   "summary": "Roush, who was hospitalized with the injury, is the team’s fourth tight end to land on IR this season.",
-   "published": "2027-01-01T18:26:53+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Will Cowboys' CeeDee Lamb play vs. Giants? An update on WR's status in concussion protocol",
-   "link": "https://www.cbssports.com/nfl/news/will-cowboys-ceedee-lamb-play-vs-giants-status-update/",
-   "source": "CBS Sports",
-   "summary": "On Friday, Cowboys head coach Brian Schottenheimer gave an update on Lamb",
-   "published": "2027-01-01T18:07:21+00:00"
-  },
-  {
-   "sport": "NFL",
-   "title": "Aaron Glenn quiet on Geno Smith amid injury status. Should Cade Klubnik start Week 17 regardless?",
-   "link": "https://www.cbssports.com/nfl/news/aaron-glenn-geno-smith-injury-status-cade-klubnik-start/",
-   "source": "CBS Sports",
-   "summary": "The Jets know Smith isn't their long-term answer at quarterback. They should get more information about how Klubnik factors into their plans at the position",
-   "published": "2027-01-01T17:53:29+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
-   "published": "2027-01-01T16:52:59+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "How to watch Serie A on Paramount+: Fiorentina vs. Lazio, Bologna vs. Juventus and more",
-   "link": "https://www.cbssports.com/soccer/news/how-to-watch-serie-a-on-paramount-fiorentina-vs-lazio-bologna-vs-juventus-and-more/",
-   "source": "CBS Sports",
-   "summary": "Serie A is back for the first weekend of 2027",
-   "published": "2027-01-01T16:36:49+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-   "published": "2027-01-01T15:44:39+00:00"
   },
   {
    "sport": "NBA",
@@ -202,30 +242,6 @@
    "published": "2027-01-01T14:39:11+00:00"
   },
   {
-   "sport": "Soccer",
-   "title": "January transfer window: Shopping lists for Arsenal, PSG, Real Madrid and more Champions League contenders",
-   "link": "https://www.cbssports.com/soccer/news/january-transfer-window-shopping-lists-arsenal-psg-real-madrid-champions-league-contenders/",
-   "source": "CBS Sports",
-   "summary": "Europe's biggest clubs are about to look for reinforcements as they seek Champions League glory",
-   "published": "2027-01-01T14:21:10+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "Charlton sign former Brighton winger March",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Charlton Athletic sign former Brighton winger Solly March on a short-term deal.",
-   "published": "2027-01-01T13:16:30+00:00"
-  },
-  {
-   "sport": "Soccer",
-   "title": "We discussed following legends - Maresca on Moyes chat",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do…",
-   "published": "2027-01-01T12:50:54+00:00"
-  },
-  {
    "sport": "NBA",
    "title": "Mavericks, Hawks both in a better place after 'cyborg' Zaccharie Risacher trade",
    "link": "https://www.nytimes.com/athletic/7900699/2027/01/01/zaccharie-risacher-mavericks-hawks-trade-nba/",
@@ -240,22 +256,6 @@
    "source": "The Athletic",
    "summary": "December gave us game winners and monster jams. Let's relive the best of the best.",
    "published": "2027-01-01T11:05:31+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "Meet the man who earned Pat Riley's trust and built the Heat into a global brand",
-   "link": "https://www.nytimes.com/athletic/7806321/2027/01/01/miami-heat-mccullough-pat-riley-vice-city/",
-   "source": "The Athletic",
-   "summary": "Michael McCullough had 20 pages of ideas to turn the Heat into Florida's team. He's spent the past 30 years making his dream a reality.",
-   "published": "2027-01-01T11:00:40+00:00"
-  },
-  {
-   "sport": "NBA",
-   "title": "One-of-one sports card draft: Which of the most expensive in 2026 will fare best in 2027?",
-   "link": "https://www.nytimes.com/athletic/7901158/2027/01/01/one-of-one-sports-card-draft-ohtani-flagg-wembanyama/",
-   "source": "The Athletic",
-   "summary": "Shohei Ohtani, Victor Wembanyama, Cooper Flagg, Aaron Judge, Kobe Bryant and LeBron James all had 1/1 cards sell for big money in 2026.",
-   "published": "2027-01-01T10:35:45+00:00"
   }
  ],
  "videos": [
